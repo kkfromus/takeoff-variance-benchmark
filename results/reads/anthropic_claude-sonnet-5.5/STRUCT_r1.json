@@ -1,0 +1,260 @@
+{
+ "sheet_id": "STRUCT",
+ "model": "anthropic/claude-sonnet-5.5",
+ "read": 1,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.130428,
+ "secs": 20.1,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "HP12x53 PILE TYPICAL",
+   "description": "HP12x53 steel H-piles under end bent 1, cut off at elev. 527.80",
+   "trade": "structural/foundations",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    3,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.14,
+     "y": 0.28,
+     "what": "pile at left"
+    },
+    {
+     "x": 0.23,
+     "y": 0.28,
+     "what": "pile at centre"
+    },
+    {
+     "x": 0.315,
+     "y": 0.28,
+     "what": "pile at right"
+    }
+   ],
+   "not_counted": "piles shown again in sections A-A, B-B and C-C",
+   "confidence": "medium",
+   "notes": "Pile length is not shown. The piles are battered 3:12 in section C-C."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "15-#5V1 & 15-#5U3 SPA AT 12\" IN BACKWALL = 14'-0\"",
+   "description": "Backwall vertical bars #5V1 and #5U3 (stirrup/U), 15 each at 12\" spacing",
+   "trade": "reinforcing",
+   "measure": "count",
+   "quantity": 30,
+   "quantity_range": [
+    30,
+    30
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.23,
+     "y": 0.09,
+     "what": "callout"
+    }
+   ],
+   "not_counted": "section tags #5V1 and #5U3",
+   "confidence": "medium",
+   "notes": "15 #5V1 plus 15 #5U3. Bar lengths are not given."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "4-#6H1 / #6H1 TOP & BOT",
+   "description": "Longitudinal #6 bars in the end bent beam, 4 across the elevation and top and bottom in the sections",
+   "trade": "reinforcing",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.1,
+     "y": 0.14,
+     "what": "4-#6H1 callout"
+    },
+    {
+     "x": 0.1,
+     "y": 0.33,
+     "what": "4-#6H1 SPA callout"
+    }
+   ],
+   "not_counted": "section tags",
+   "confidence": "low",
+   "notes": "Bar length is about 14'-4\" by the 14'-8\" overall dimension less cover, but that is not stated."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "#5H2 / #5H3 / #5H7 / #5U1 / #5U4 / #5U5 / #4U2 horizontal and stirrup bars",
+   "description": "End bent beam and backwall reinforcing: 3-#5H2 EF at 8\" OC, 5-#5H3 EF at 7\" max, and stirrups",
+   "trade": "reinforcing",
+   "measure": "lump",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LS",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.06,
+     "y": 0.25,
+     "what": "3-#5H2 EF"
+    },
+    {
+     "x": 0.22,
+     "y": 0.19,
+     "what": "5-#5H3 EF"
+    }
+   ],
+   "not_counted": "section tags",
+   "confidence": "low",
+   "notes": "Total counts and lengths are not stated."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "Wing wall reinforcing: #8H6, #6H5, #6V2, #6F1",
+   "description": "Wing wall bars: 2-#8H6 (match grade) and 4 more at 3\" cts., 6-#6H5 at 8\" EF, 1-#6H5 EF, 10-#6V2 at 12\" each face, 1-#6V2 EF, 7-#6F1 at 8\" max",
+   "trade": "reinforcing",
+   "measure": "lump",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LS",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.72,
+     "y": 0.2,
+     "what": "wing elevation E-E"
+    },
+    {
+     "x": 0.5,
+     "y": 0.2,
+     "what": "typical section thru wing"
+    }
+   ],
+   "not_counted": "repeats in the typical section",
+   "confidence": "low",
+   "notes": "The wing is 13'-0\" long, with a 3'-0\" high end."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "(2) L3\"x3\"x3/8\" x 6'-0\"",
+   "description": "Galvanized steel angle at the front face of the backwall, 2 pieces at 6'-0\" each",
+   "trade": "misc metals",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.34,
+     "y": 0.51,
+     "what": "Detail B"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Each angle carries 7 studs, 3 1/8\" x 1/2\" dia at 11\" OC, giving 14 in total."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "(2) PL 3/8\" x 4\" x 6'-0\" and (2) COVER PL 1/4\" x 9\" x 6'-0\"",
+   "description": "Galvanized plates at the deck end, 2 bearing plates and 2 cover plates",
+   "trade": "misc metals",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Plates at the deck end may belong to the bridge supplier",
+   "evidence": [
+    {
+     "x": 0.45,
+     "y": 0.52,
+     "what": "Detail B"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": "7 studs per plate, 14 in total."
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "BASE PL FOR RAILING POST",
+   "description": "Base plates for the railing post on the wing wall top",
+   "trade": "misc metals",
+   "measure": "count",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "unclear",
+   "scope_reason": "Handrail is supplied by the bridge manufacturer; the number of plates is not shown",
+   "evidence": [
+    {
+     "x": 0.53,
+     "y": 0.08,
+     "what": "typical wing section"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": ""
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "END BENT 1 concrete",
+   "description": "Concrete end bent: 3'x3' beam about 14'-8\" long, with backwall and corbel, plus wing wall 16\" thick x 13'-0\" long",
+   "trade": "concrete",
+   "measure": "lump",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LS",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.22,
+     "y": 0.2,
+     "what": "elevation"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": "Volume is not given. It could be derived from the dimensions."
+  }
+ ],
+ "raw": null
+}

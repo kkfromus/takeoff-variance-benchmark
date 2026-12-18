@@ -1,0 +1,502 @@
+{
+ "sheet_id": "ELEC",
+ "model": "google/gemini-4-hydrogen",
+ "read": 2,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.131526,
+ "secs": 93.6,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "W2",
+   "description": "Rectangular luminaire, type W2 (per Sheet E600 schedule, not on this sheet)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 32,
+   "quantity_range": [
+    32,
+    32
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.39,
+     "y": 0.288,
+     "what": "W2 luminaire in Office 108 (6 total in 108)"
+    },
+    {
+     "x": 0.474,
+     "y": 0.288,
+     "what": "W2 luminaire in Office 107 (6 total in 107)"
+    },
+    {
+     "x": 0.56,
+     "y": 0.288,
+     "what": "W2 luminaire in Office 106 (6 total in 106)"
+    },
+    {
+     "x": 0.644,
+     "y": 0.29,
+     "what": "W2 luminaire in Office 105 (8 total in 105)"
+    },
+    {
+     "x": 0.718,
+     "y": 0.595,
+     "what": "W2 luminaire in Office 121 (6 total in 121)"
+    }
+   ],
+   "not_counted": "none",
+   "confidence": "high",
+   "notes": "26 in Offices 105-108 and 6 in Office 121."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "W2E",
+   "description": "Rectangular emergency luminaire, type W2E (per Sheet E600 schedule, not on this sheet)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.684,
+     "y": 0.595,
+     "what": "W2E half-shaded rectangular luminaire in Office 121"
+    },
+    {
+     "x": 0.719,
+     "y": 0.72,
+     "what": "W2E half-shaded rectangular luminaire in Office 121"
+    }
+   ],
+   "not_counted": "none",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "D1",
+   "description": "Round downlight luminaire, type D1 (per Sheet E600 schedule, not on this sheet)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.729,
+     "y": 0.416,
+     "what": "D1 round luminaire in east corridor/overhang near 1st Sergeant 104"
+    },
+    {
+     "x": 0.729,
+     "y": 0.482,
+     "what": "D1 round luminaire in east corridor/overhang near CO Office 103"
+    }
+   ],
+   "not_counted": "none",
+   "confidence": "high",
+   "notes": "Located within Keynote 3 dashed area."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "D1E",
+   "description": "Round emergency downlight luminaire, type D1E (per Sheet E600 schedule, not on this sheet)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.73,
+     "y": 0.549,
+     "what": "D1E round emergency luminaire in east corridor/overhang near Lobby 101"
+    },
+    {
+     "x": 0.529,
+     "y": 0.82,
+     "what": "D1E round luminaire at south exterior stoop of Kitchen 118"
+    }
+   ],
+   "not_counted": "none",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "{LD6}",
+   "description": "Lighting control device/zone controller tagged {LD6} (meaning per Sheet E000/E600, not on this sheet)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.433,
+     "y": 0.323,
+     "what": "{LD6} tag in Office 108"
+    },
+    {
+     "x": 0.517,
+     "y": 0.323,
+     "what": "{LD6} tag in Office 107"
+    },
+    {
+     "x": 0.605,
+     "y": 0.323,
+     "what": "{LD6} tag in Office 106"
+    },
+    {
+     "x": 0.667,
+     "y": 0.323,
+     "what": "{LD6} tag in Office 105"
+    }
+   ],
+   "not_counted": "none",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "{LD6D}",
+   "description": "Lighting control device/zone controller tagged {LD6D} (meaning per Sheet E000/E600, not on this sheet)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.687,
+     "y": 0.611,
+     "what": "{LD6D} tag in Office 121"
+    }
+   ],
+   "not_counted": "none",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "OC",
+   "description": "Ceiling-mounted occupancy sensor symbol (circle with OC)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.411,
+     "y": 0.322,
+     "what": "OC symbol in Office 108"
+    },
+    {
+     "x": 0.495,
+     "y": 0.322,
+     "what": "OC symbol in Office 107"
+    },
+    {
+     "x": 0.581,
+     "y": 0.322,
+     "what": "OC symbol in Office 106"
+    },
+    {
+     "x": 0.684,
+     "y": 0.322,
+     "what": "OC symbol in Office 105"
+    },
+    {
+     "x": 0.697,
+     "y": 0.644,
+     "what": "OC symbol in north half of Office 121"
+    },
+    {
+     "x": 0.714,
+     "y": 0.75,
+     "what": "OC symbol in south half of Office 121"
+    }
+   ],
+   "not_counted": "none",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "LS",
+   "description": "Daylight/light sensor symbol (circle with LS) in daylight zone",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.705,
+     "y": 0.674,
+     "what": "LS symbol in Office 121 daylight zone"
+    }
+   ],
+   "not_counted": "none",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "2B",
+   "description": "Wall-mounted lighting control station (square with 2B)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.395,
+     "y": 0.374,
+     "what": "2B switch station in Office 108"
+    },
+    {
+     "x": 0.453,
+     "y": 0.374,
+     "what": "2B switch station in Office 107"
+    },
+    {
+     "x": 0.536,
+     "y": 0.374,
+     "what": "2B switch station in Office 106"
+    },
+    {
+     "x": 0.622,
+     "y": 0.374,
+     "what": "2B switch station in Office 105"
+    },
+    {
+     "x": 0.662,
+     "y": 0.617,
+     "what": "2B switch station in Office 121 (north door)"
+    },
+    {
+     "x": 0.662,
+     "y": 0.696,
+     "what": "2B switch station in Office 121 (south door)"
+    }
+   ],
+   "not_counted": "none",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "S (with 3 subscript)",
+   "description": "3-way toggle switch with wall switch lockout (Brady 065392 basis of design) per Keynote 4",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.35,
+     "y": 0.555,
+     "what": "3-way toggle switch at Assembly 112 west wall (Keynote 4)"
+    },
+    {
+     "x": 0.35,
+     "y": 0.558,
+     "what": "3-way toggle switch at Assembly 112 west wall (Keynote 4)"
+    },
+    {
+     "x": 0.652,
+     "y": 0.536,
+     "what": "3-way toggle switch at Assembly 112 east wall (Keynote 4)"
+    },
+    {
+     "x": 0.652,
+     "y": 0.54,
+     "what": "3-way toggle switch at Assembly 112 east wall (Keynote 4)"
+    }
+   ],
+   "not_counted": "existing halftoned switches elsewhere in building",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "S (with 4 subscript)",
+   "description": "4-way toggle switch with wall switch lockout (Brady 065392 basis of design) per Keynote 4",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.53,
+     "y": 0.693,
+     "what": "4-way toggle switch at Assembly 112 south wall (Keynote 4)"
+    }
+   ],
+   "not_counted": "none",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "S",
+   "description": "New toggle switch (unlabeled pole/type) adjacent to Keynote 4 3-way switches in Assembly 112",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.35,
+     "y": 0.561,
+     "what": "Dark S symbol below the two S3 switches at Assembly 112 west wall"
+    },
+    {
+     "x": 0.652,
+     "y": 0.544,
+     "what": "Dark S symbol below the two S3 switches at Assembly 112 east wall"
+    }
+   ],
+   "not_counted": "existing halftoned S switches",
+   "confidence": "medium",
+   "notes": "Drawn in dark linework as part of the new switch banks at Keynote 4."
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "S (with 3 subscript)",
+   "description": "3-way toggle switch (extend existing conduit and conductors to new switch) per Keynote 5",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.329,
+     "y": 0.631,
+     "what": "3-way toggle switch at Storage 113 south wall (Keynote 5)"
+    }
+   ],
+   "not_counted": "none",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "1",
+   "description": "Re-circuit existing luminaire to new switches per Keynote 1",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.44,
+     "y": 0.493,
+     "what": "Keynote 1 callout on existing troffer in Assembly 112"
+    },
+    {
+     "x": 0.564,
+     "y": 0.493,
+     "what": "Keynote 1 callout on existing troffer in Assembly 112"
+    }
+   ],
+   "not_counted": "Keynote 1 in keynote list",
+   "confidence": "high",
+   "notes": "Existing luminaires remain; scope is re-circuiting to new Keynote 4 switches."
+  }
+ ],
+ "raw": null
+}

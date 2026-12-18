@@ -1,0 +1,388 @@
+{
+ "sheet_id": "ELEC",
+ "model": "google/gemini-3.8-flash",
+ "read": 1,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.03836,
+ "secs": 48.2,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "W2",
+   "description": "Lighting fixture type W2, linear recessed/troffer luminaire",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 30,
+   "quantity_range": [
+    30,
+    30
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.39,
+     "y": 0.288,
+     "what": "Type W2 in Office 108"
+    },
+    {
+     "x": 0.416,
+     "y": 0.288,
+     "what": "Type W2 in Office 108"
+    },
+    {
+     "x": 0.439,
+     "y": 0.288,
+     "what": "Type W2 in Office 108"
+    },
+    {
+     "x": 0.474,
+     "y": 0.288,
+     "what": "Type W2 in Office 107"
+    },
+    {
+     "x": 0.56,
+     "y": 0.288,
+     "what": "Type W2 in Office 106"
+    },
+    {
+     "x": 0.644,
+     "y": 0.29,
+     "what": "Type W2 in Office 105"
+    },
+    {
+     "x": 0.718,
+     "y": 0.595,
+     "what": "Type W2 in Daylight Zone"
+    },
+    {
+     "x": 0.684,
+     "y": 0.636,
+     "what": "Type W2 in Daylight Zone (Office 121)"
+    },
+    {
+     "x": 0.718,
+     "y": 0.678,
+     "what": "Type W2 in Daylight Zone"
+    },
+    {
+     "x": 0.718,
+     "y": 0.761,
+     "what": "Type W2 in Daylight Zone"
+    }
+   ],
+   "not_counted": "Existing luminaires shown screened in other rooms without tags",
+   "confidence": "high",
+   "notes": "24 fixtures in Offices 105-108 (6 per office) and 6 standard W2 fixtures in Daylight Zone / Office 121 area."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "W2E",
+   "description": "Lighting fixture type W2E, linear recessed/troffer luminaire with emergency battery pack / circuit",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.684,
+     "y": 0.595,
+     "what": "Type W2E luminaire in Daylight Zone"
+    },
+    {
+     "x": 0.719,
+     "y": 0.72,
+     "what": "Type W2E luminaire in Daylight Zone"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Located in Daylight Zone (corridor/Office 121 area)."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "D1",
+   "description": "Lighting fixture type D1, recessed downlight",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.729,
+     "y": 0.416,
+     "what": "Type D1 downlight at east exterior walkway/canopy"
+    },
+    {
+     "x": 0.729,
+     "y": 0.482,
+     "what": "Type D1 downlight at east exterior walkway/canopy"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Connected to existing lighting circuit per Keynote 3."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "D1E",
+   "description": "Lighting fixture type D1E, recessed downlight with emergency circuit",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.73,
+     "y": 0.549,
+     "what": "Type D1E downlight at east exterior walkway/entry"
+    },
+    {
+     "x": 0.529,
+     "y": 0.82,
+     "what": "Type D1E exterior downlight outside Kitchen 118 / Mech 119A exit"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "1 fixture at east entrance canopy; 1 fixture outside south exterior door."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "OC",
+   "description": "Ceiling-mounted occupancy sensor",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.411,
+     "y": 0.322,
+     "what": "Occupancy sensor in Office 108"
+    },
+    {
+     "x": 0.495,
+     "y": 0.322,
+     "what": "Occupancy sensor in Office 107"
+    },
+    {
+     "x": 0.581,
+     "y": 0.322,
+     "what": "Occupancy sensor in Office 106"
+    },
+    {
+     "x": 0.684,
+     "y": 0.322,
+     "what": "Occupancy sensor in Office 105"
+    },
+    {
+     "x": 0.697,
+     "y": 0.644,
+     "what": "Occupancy sensor in Office 121"
+    },
+    {
+     "x": 0.714,
+     "y": 0.75,
+     "what": "Occupancy sensor in south corridor of Daylight Zone"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "1 in each of Offices 105-108, and 2 in Daylight Zone."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "LS",
+   "description": "Ceiling-mounted daylight / light sensor",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.705,
+     "y": 0.674,
+     "what": "Light sensor in Daylight Zone"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Controls fixtures in daylight zone."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "2B",
+   "description": "Low-voltage / digital lighting control station (2-button switch)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.395,
+     "y": 0.374,
+     "what": "2B switch station at Office 108 entry"
+    },
+    {
+     "x": 0.453,
+     "y": 0.374,
+     "what": "2B switch station at Office 107 entry"
+    },
+    {
+     "x": 0.536,
+     "y": 0.374,
+     "what": "2B switch station at Office 106 entry"
+    },
+    {
+     "x": 0.622,
+     "y": 0.374,
+     "what": "2B switch station at Office 105 entry"
+    },
+    {
+     "x": 0.662,
+     "y": 0.617,
+     "what": "2B switch station at Office 121 entry"
+    },
+    {
+     "x": 0.662,
+     "y": 0.696,
+     "what": "2B switch station in Daylight Zone corridor"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Provides local multi-level control per sequence of operation."
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "S3",
+   "description": "3-way toggle switch with wall switch lockout (Keynote 4, Brady 065392)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    3,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.356,
+     "y": 0.561,
+     "what": "Two 3-way toggle switches (S3, S3) with keynote 4 at west entry to Assembly 112"
+    },
+    {
+     "x": 0.645,
+     "y": 0.535,
+     "what": "3-way toggle switch (S3) with keynote 4 at east entry to Assembly 112"
+    }
+   ],
+   "not_counted": "Keynote text callouts",
+   "confidence": "high",
+   "notes": "Controls Assembly 112 luminaires identified by Keynote 1. Pair of S3 switches at west door (controlling separate rows/circuits) and one S3 at east door."
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "S4",
+   "description": "4-way toggle switch with wall switch lockout (Keynote 4, Brady 065392)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.529,
+     "y": 0.686,
+     "what": "4-way toggle switch (S4) with keynote 4 at south entry to Assembly 112"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Controls Assembly 112 luminaires identified by Keynote 1."
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "S3",
+   "description": "3-way toggle switch (Keynote 5)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.33,
+     "y": 0.625,
+     "what": "3-way switch S3 with keynote 5 at Storage 113 doorway"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Per Keynote 5: provide 3-way toggle switch, extend existing conduit and conductors. Refer to E101."
+  }
+ ],
+ "raw": null
+}

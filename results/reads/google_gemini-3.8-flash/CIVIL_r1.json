@@ -1,0 +1,90 @@
+{
+ "sheet_id": "CIVIL",
+ "model": "google/gemini-3.8-flash",
+ "read": 1,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.03499,
+ "secs": 56.7,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "PROPOSED HEAVY DUTY CONCRETE PAVEMENT",
+   "description": "Heavy duty concrete pavement: 6.5\" Class A Portland cement concrete (4,000 PSI) over 4\" Type 1 rolled stone base on 95% compacted subgrade, including sawed/expansion joints and dowels into existing pavement",
+   "trade": "civil",
+   "measure": "area",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "SF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.56,
+     "y": 0.58,
+     "what": "Proposed concrete pavement area highlighted in yellow"
+    }
+   ],
+   "not_counted": "Section details and joint location diagrams on left side of sheet",
+   "confidence": "high",
+   "notes": "Total area not dimensioned; scale is 1\" = 20'"
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "REMOVE CURB AND GUTTER",
+   "description": "Curb and gutter removal",
+   "trade": "demolition",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.61,
+     "y": 0.4,
+     "what": "Callout REMOVE CURB AND GUTTER along eastern perimeter"
+    },
+    {
+     "x": 0.53,
+     "y": 0.75,
+     "what": "Callout REMOVE CURB AND GUTTER at south curb radius"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Indicated at two sections along edge of proposed pavement; lengths not explicitly printed"
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "REMOVE FLUME",
+   "description": "Concrete flume removal",
+   "trade": "demolition",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.59,
+     "y": 0.59,
+     "what": "Callout REMOVE FLUME with leader to flume location on eastern edge"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  }
+ ],
+ "raw": null
+}

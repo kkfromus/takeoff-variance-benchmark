@@ -1,0 +1,448 @@
+{
+ "sheet_id": "MECH",
+ "model": "google/gemini-3.8-flash",
+ "read": 1,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.046129,
+ "secs": 35.4,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "CH-1",
+   "description": "Air-cooled chiller mounted on existing concrete pad",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New equipment per Keynote M03",
+   "evidence": [
+    {
+     "x": 0.158,
+     "y": 0.596,
+     "what": "Chiller CH-1 on exterior concrete pad (Plan 1)"
+    }
+   ],
+   "not_counted": "Detail callout in enlarged plan",
+   "confidence": "high",
+   "notes": "Keynote M03: Install chiller on existing concrete pad and connect to existing stubouts"
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "MZU-1",
+   "description": "Multi-zone air handling unit",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New equipment per Keynote M01",
+   "evidence": [
+    {
+     "x": 0.665,
+     "y": 0.411,
+     "what": "MZU-1 symbol and tag in Mech Room 38 (Plan 2)"
+    }
+   ],
+   "not_counted": "Shown in Plan 1 under enlarged detail boundary",
+   "confidence": "high",
+   "notes": "Keynote M01: Install new multi-zone air handling unit"
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "MZD-1",
+   "description": "Multi-zone damper section / zone damper assembly",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New component associated with MZU-1",
+   "evidence": [
+    {
+     "x": 0.663,
+     "y": 0.459,
+     "what": "MZD-1 tag and damper casing outline at MZU-1"
+    }
+   ],
+   "not_counted": "Shown in Plan 1 under enlarged detail boundary",
+   "confidence": "high",
+   "notes": "Multi-zone damper section serving nine supply zones"
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "CWP-1",
+   "description": "Chilled water pump (stacked above CWP-2)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New pump per Keynote M12",
+   "evidence": [
+    {
+     "x": 0.712,
+     "y": 0.394,
+     "what": "Inline pump symbol labeled CWP-1"
+    }
+   ],
+   "not_counted": "Shown in Plan 1 under enlarged detail boundary",
+   "confidence": "high",
+   "notes": "Keynote M12: CWP-1 stacked above CWP-2"
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "CWP-2",
+   "description": "Chilled water pump (base-mounted/lower pump)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New pump per Keynote M12",
+   "evidence": [
+    {
+     "x": 0.711,
+     "y": 0.403,
+     "what": "Inline pump symbol labeled CWP-2"
+    }
+   ],
+   "not_counted": "Shown in Plan 1 under enlarged detail boundary",
+   "confidence": "high",
+   "notes": "Keynote M12: CWP-1 shall be stacked above CWP-2 to facilitate access"
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "SF-1 VFD",
+   "description": "Variable frequency drive for supply fan SF-1",
+   "trade": "electrical/mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New VFD unit",
+   "evidence": [
+    {
+     "x": 0.529,
+     "y": 0.526,
+     "what": "Wall-mounted VFD symbol labeled SF-1 VFD"
+    }
+   ],
+   "not_counted": "Shown in Plan 1 under enlarged detail boundary",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "CCV",
+   "description": "Cooling coil 2-way control valve",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New automatic control valve on chilled water coil return",
+   "evidence": [
+    {
+     "x": 0.66,
+     "y": 0.493,
+     "what": "Control valve symbol on 2-1/2\" CHR pipe"
+    }
+   ],
+   "not_counted": "Shown in Plan 1 under enlarged detail boundary",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "RHCV",
+   "description": "Reheat coil control valve",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New automatic control valve on hot water reheat return",
+   "evidence": [
+    {
+     "x": 0.702,
+     "y": 0.512,
+     "what": "Control valve symbol on 1-1/2\" HWR pipe"
+    }
+   ],
+   "not_counted": "Shown in Plan 1 under enlarged detail boundary",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "PHCV",
+   "description": "Preheat coil control valve",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New automatic control valve on hot water preheat return",
+   "evidence": [
+    {
+     "x": 0.603,
+     "y": 0.524,
+     "what": "Control valve symbol on 2\" HWR pipe"
+    }
+   ],
+   "not_counted": "Shown in Plan 1 under enlarged detail boundary",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "M08",
+   "description": "Zone temperature sensor (T) with keynote M08",
+   "trade": "controls",
+   "measure": "count",
+   "quantity": 9,
+   "quantity_range": [
+    9,
+    9
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New temperature sensors per Keynote M08 (Zones 1-9)",
+   "evidence": [
+    {
+     "x": 0.177,
+     "y": 0.697,
+     "what": "Zone 1 sensor: M08 (Z1)"
+    },
+    {
+     "x": 0.141,
+     "y": 0.697,
+     "what": "Zone 2 sensor: M08 (Z2)"
+    },
+    {
+     "x": 0.129,
+     "y": 0.865,
+     "what": "Zone 3 sensor: M08 (Z3)"
+    },
+    {
+     "x": 0.259,
+     "y": 0.783,
+     "what": "Zone 4 sensor: M08 (Z4)"
+    },
+    {
+     "x": 0.295,
+     "y": 0.852,
+     "what": "Zone 5 sensor: M08 (Z5)"
+    },
+    {
+     "x": 0.296,
+     "y": 0.555,
+     "what": "Zone 6 sensor: M08 (Z6)"
+    },
+    {
+     "x": 0.328,
+     "y": 0.488,
+     "what": "Zone 7 sensor: M08 (Z7)"
+    },
+    {
+     "x": 0.434,
+     "y": 0.691,
+     "what": "Zone 8 sensor: M08 (Z8)"
+    },
+    {
+     "x": 0.416,
+     "y": 0.736,
+     "what": "Zone 9 sensor: M08 (Z9)"
+    }
+   ],
+   "not_counted": "Legend entry M08",
+   "confidence": "high",
+   "notes": "Keynote M08: Install new zone temperature sensor"
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "M07",
+   "description": "Salvaged DP sensing plate reinstallation in ceiling with new tubing",
+   "trade": "controls",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Keynote M07 installation requirement",
+   "evidence": [
+    {
+     "x": 0.215,
+     "y": 0.832,
+     "what": "Sensor symbol [S] with keynote M07 in Corridor 12"
+    }
+   ],
+   "not_counted": "Legend entry M07",
+   "confidence": "high",
+   "notes": "Keynote M07: Install salvaged DP sensing plate in ceiling; re-route new tubing to connect to DP-1 and DP-3 high side sensing ports"
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "M05",
+   "description": "Transition / mixing box with 12\"x24\" access door",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New sheet metal plenum/mixing box per Keynote M05",
+   "evidence": [
+    {
+     "x": 0.551,
+     "y": 0.449,
+     "what": "Plenum mixing box outline with keynote M05"
+    }
+   ],
+   "not_counted": "Legend entry M05; Plan 1 reference",
+   "confidence": "high",
+   "notes": "Outdoor air intake 48\"x48\", RA opening matching 40\"x24\" RA duct, outlet matching unit intake 67\"x67\""
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "M10",
+   "description": "14\"x12\" supply duct balance damper (base bid allowance)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "schedule",
+   "scope": "in_scope",
+   "scope_reason": "Explicit base bid quantity mandated by Keynote M10",
+   "evidence": [
+    {
+     "x": 0.727,
+     "y": 0.433,
+     "what": "Keynote M10 callout pointing to multi-zone supply ducts"
+    }
+   ],
+   "not_counted": "Legend entry M10",
+   "confidence": "high",
+   "notes": "Keynote M10 states: 'Base bid to include four (4) new 14\"x12\" balance dampers. Field verify duct sizes before purchase.'"
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "M13",
+   "description": "Chilled water expansion tank tight to structure above",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New expansion tank mounting per Keynote M13",
+   "evidence": [
+    {
+     "x": 0.776,
+     "y": 0.405,
+     "what": "Dashed expansion tank outline with Keynote M13 in Mech Room"
+    }
+   ],
+   "not_counted": "Legend entry M13",
+   "confidence": "high",
+   "notes": "Keynote M13: Mount chilled water expansion tank tight to structure above"
+  },
+  {
+   "item_id": "I15",
+   "label_as_printed": "M",
+   "description": "Motorized control damper with actuator (48\"x48\" OA damper and 40\"x24\" RA damper)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New control dampers per Keynote M01",
+   "evidence": [
+    {
+     "x": 0.542,
+     "y": 0.506,
+     "what": "OA damper actuator symbol [M]"
+    },
+    {
+     "x": 0.559,
+     "y": 0.466,
+     "what": "RA damper actuator symbol [M]"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Keynote M01: New 48\"x48\" outside air control damper and 40\"x24\" return air control damper"
+  }
+ ],
+ "raw": null
+}

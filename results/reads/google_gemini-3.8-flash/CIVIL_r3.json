@@ -1,0 +1,90 @@
+{
+ "sheet_id": "CIVIL",
+ "model": "google/gemini-3.8-flash",
+ "read": 3,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.017767,
+ "secs": 67.2,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "PROPOSED HEAVY DUTY CONCRETE PAVEMENT",
+   "description": "Heavy duty concrete pavement: 6.5\" Class A Portland cement concrete (4,000 psi mix) over 4\" Type I rolled stone base on 95% compacted subgrade",
+   "trade": "civil",
+   "measure": "area",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "SF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.563,
+     "y": 0.536,
+     "what": "Proposed heavy duty concrete pavement area callout and yellow shaded zone"
+    }
+   ],
+   "not_counted": "1 detail section on sheet",
+   "confidence": "high",
+   "notes": "Yellow-shaded proposed pavement area on plan; no numeric square footage printed on sheet."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "REMOVE CURB AND GUTTER",
+   "description": "Remove existing curb and gutter",
+   "trade": "demolition",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.618,
+     "y": 0.395,
+     "what": "Remove curb and gutter callout at northeast edge of proposed pavement"
+    },
+    {
+     "x": 0.547,
+     "y": 0.771,
+     "what": "Remove curb and gutter callout at south island tip of proposed pavement"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "2 callout locations indicating curb and gutter removal along proposed pavement perimeter; linear footage not explicitly dimensioned."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "REMOVE FLUME",
+   "description": "Remove existing concrete flume",
+   "trade": "demolition",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.584,
+     "y": 0.588,
+     "what": "Remove flume callout with leader pointing to curb flume"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Single flume removal called out on the east edge of the proposed pavement."
+  }
+ ],
+ "raw": null
+}

@@ -1,0 +1,455 @@
+{
+ "sheet_id": "ELEC",
+ "model": "google/gemini-3.8-flash",
+ "read": 3,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.038428,
+ "secs": 95.4,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "W2",
+   "description": "Linear luminaire type W2 (per schedule on E600)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 32,
+   "quantity_range": [
+    32,
+    32
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.39,
+     "y": 0.288,
+     "what": "Fixture W2 in Office 108"
+    },
+    {
+     "x": 0.416,
+     "y": 0.288,
+     "what": "Fixture W2 in Office 108"
+    },
+    {
+     "x": 0.474,
+     "y": 0.288,
+     "what": "Fixture W2 in Office 107"
+    },
+    {
+     "x": 0.56,
+     "y": 0.288,
+     "what": "Fixture W2 in Office 106"
+    },
+    {
+     "x": 0.644,
+     "y": 0.29,
+     "what": "Fixture W2 in Office 105"
+    },
+    {
+     "x": 0.725,
+     "y": 0.339,
+     "what": "Fixture W2 in Office 105"
+    },
+    {
+     "x": 0.718,
+     "y": 0.595,
+     "what": "Fixture W2 in Office 121"
+    },
+    {
+     "x": 0.684,
+     "y": 0.636,
+     "what": "Fixture W2 in Office 121"
+    },
+    {
+     "x": 0.718,
+     "y": 0.678,
+     "what": "Fixture W2 in Office 121"
+    },
+    {
+     "x": 0.718,
+     "y": 0.761,
+     "what": "Fixture W2 in Office 121"
+    }
+   ],
+   "not_counted": "Existing luminaires shown in background without tags",
+   "confidence": "high",
+   "notes": "26 located in Offices 105-108 and 6 located in Office 121."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "W2E",
+   "description": "Linear luminaire type W2E with emergency battery backup (per schedule on E600)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.684,
+     "y": 0.595,
+     "what": "Fixture W2E in Office 121"
+    },
+    {
+     "x": 0.719,
+     "y": 0.72,
+     "what": "Fixture W2E in Office 121"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Both located in Office 121."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "D1",
+   "description": "Downlight luminaire type D1 (per schedule on E600)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.729,
+     "y": 0.416,
+     "what": "Downlight D1 along east exterior canopy/soffit"
+    },
+    {
+     "x": 0.729,
+     "y": 0.482,
+     "what": "Downlight D1 along east exterior canopy/soffit"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Located along east exterior canopy."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "D1E",
+   "description": "Downlight luminaire type D1E with emergency battery backup (per schedule on E600)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.73,
+     "y": 0.549,
+     "what": "Downlight D1E along east exterior canopy/soffit"
+    },
+    {
+     "x": 0.529,
+     "y": 0.82,
+     "what": "Exterior downlight D1E outside south exit door"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "1 at east exterior canopy, 1 at south exterior entrance/exit."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "OC",
+   "description": "Ceiling-mounted occupancy sensor",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.411,
+     "y": 0.322,
+     "what": "Occupancy sensor in Office 108"
+    },
+    {
+     "x": 0.495,
+     "y": 0.322,
+     "what": "Occupancy sensor in Office 107"
+    },
+    {
+     "x": 0.581,
+     "y": 0.322,
+     "what": "Occupancy sensor in Office 106"
+    },
+    {
+     "x": 0.684,
+     "y": 0.322,
+     "what": "Occupancy sensor in Office 105"
+    },
+    {
+     "x": 0.697,
+     "y": 0.644,
+     "what": "Occupancy sensor in Office 121 (north zone)"
+    },
+    {
+     "x": 0.714,
+     "y": 0.75,
+     "what": "Occupancy sensor in Office 121 (south zone)"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "1 per office in 105-108, and 2 in Office 121."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "LS",
+   "description": "Ceiling-mounted daylight / light sensor",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.705,
+     "y": 0.674,
+     "what": "Light sensor symbol in Office 121 (Daylight Zone 2)"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Located in Office 121."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "{LD6}",
+   "description": "Lighting control / dimming pack controller",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.433,
+     "y": 0.323,
+     "what": "Controller tag {LD6} in Office 108"
+    },
+    {
+     "x": 0.517,
+     "y": 0.323,
+     "what": "Controller tag {LD6} in Office 107"
+    },
+    {
+     "x": 0.605,
+     "y": 0.323,
+     "what": "Controller tag {LD6} in Office 106"
+    },
+    {
+     "x": 0.667,
+     "y": 0.323,
+     "what": "Controller tag {LD6} in Office 105"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "One in each of Offices 105-108."
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "{LD6D}",
+   "description": "Lighting control / dimming pack controller with daylight dimming",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.687,
+     "y": 0.611,
+     "what": "Controller tag {LD6D} in Office 121"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Located in Office 121 (Daylight Zone 2)."
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "2B",
+   "description": "2-button low-voltage wall station switch",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.395,
+     "y": 0.374,
+     "what": "Switch 2B at entry to Office 108"
+    },
+    {
+     "x": 0.453,
+     "y": 0.374,
+     "what": "Switch 2B at entry to Office 107"
+    },
+    {
+     "x": 0.536,
+     "y": 0.374,
+     "what": "Switch 2B at entry to Office 106"
+    },
+    {
+     "x": 0.622,
+     "y": 0.374,
+     "what": "Switch 2B at entry to Office 105"
+    },
+    {
+     "x": 0.662,
+     "y": 0.617,
+     "what": "Switch 2B at north door to Office 121"
+    },
+    {
+     "x": 0.662,
+     "y": 0.696,
+     "what": "Switch 2B at west door to Office 121"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "4 in Offices 105-108 and 2 in Office 121."
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "3 (Keynote 4)",
+   "description": "3-way toggle switch with wall switch lockout (Brady 065392 or equivalent per Keynote 4)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.356,
+     "y": 0.561,
+     "what": "3-way switch S_3 with Keynote 4 at west door of Assembly 112"
+    },
+    {
+     "x": 0.645,
+     "y": 0.535,
+     "what": "3-way switch S_3 with Keynote 4 at east door of Assembly 112"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Controls Assembly 112 luminaires tagged with Keynote 1."
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "4 (Keynote 4)",
+   "description": "4-way toggle switch with wall switch lockout (Brady 065392 or equivalent per Keynote 4)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.53,
+     "y": 0.693,
+     "what": "4-way switch S_4 with Keynote 4 at south door of Assembly 112"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Controls Assembly 112 luminaires tagged with Keynote 1."
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "3 (Keynote 5)",
+   "description": "3-way toggle switch (per Keynote 5)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.33,
+     "y": 0.625,
+     "what": "3-way switch S_3 with Keynote 5 at door to Storage 113"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Connects to extended conduit and conductors per Keynote 5."
+  }
+ ],
+ "raw": null
+}

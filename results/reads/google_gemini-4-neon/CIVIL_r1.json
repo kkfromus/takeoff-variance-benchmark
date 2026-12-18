@@ -1,0 +1,247 @@
+{
+ "sheet_id": "CIVIL",
+ "model": "google/gemini-4-neon",
+ "read": 1,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.213615,
+ "secs": 120.0,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "PROPOSED HEAVY DUTY CONCRETE PAVEMENT",
+   "description": "6.5\" Class A Portland Cement Concrete (4,000 PSI mix) heavy-duty concrete pavement per Heavy Duty Concrete Pavement detail",
+   "trade": "civil",
+   "measure": "area",
+   "quantity": 13500,
+   "quantity_range": [
+    12500,
+    14500
+   ],
+   "unit": "SF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.562,
+     "y": 0.552,
+     "what": "plan callout inside yellow shaded pavement area"
+    },
+    {
+     "x": 0.655,
+     "y": 0.311,
+     "what": "north tip of shaded proposed pavement"
+    },
+    {
+     "x": 0.526,
+     "y": 0.737,
+     "what": "south curved end of shaded proposed pavement"
+    },
+    {
+     "x": 0.196,
+     "y": 0.255,
+     "what": "Heavy Duty Concrete Pavement cross-section detail"
+    }
+   ],
+   "not_counted": "1 cross-section detail title on left side of sheet",
+   "confidence": "medium",
+   "notes": "Area scaled from plan using 1\" = 20' graphic scale bar (~13,500 SF or ~1,500 SY). Proposed contours 678-683 are shown across the area."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "4\" TYPE I ROLLED STONE BASE",
+   "description": "4\" thick Type I rolled stone aggregate base beneath proposed heavy-duty concrete pavement (per Heavy Duty Concrete Pavement detail)",
+   "trade": "civil",
+   "measure": "area",
+   "quantity": 13500,
+   "quantity_range": [
+    12500,
+    14500
+   ],
+   "unit": "SF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.105,
+     "y": 0.255,
+     "what": "callouts on Heavy Duty Concrete Pavement section detail"
+    },
+    {
+     "x": 0.562,
+     "y": 0.552,
+     "what": "proposed heavy-duty concrete pavement plan area"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Area matches proposed heavy-duty concrete pavement footprint (~13,500 SF / ~1,500 SY)."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "95% COMPACTED SUBGRADE",
+   "description": "Earthwork, grading to proposed contours (678-683), and 95% subgrade compaction beneath proposed heavy-duty concrete pavement (per detail)",
+   "trade": "civil",
+   "measure": "area",
+   "quantity": 13500,
+   "quantity_range": [
+    12500,
+    14500
+   ],
+   "unit": "SF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.105,
+     "y": 0.268,
+     "what": "subgrade callout on Heavy Duty Concrete Pavement detail"
+    },
+    {
+     "x": 0.562,
+     "y": 0.552,
+     "what": "proposed pavement area with proposed contours 678-683"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Existing surface appears to be gravel parking area; excavation/grading volume cannot be determined precisely without existing/proposed spot grades."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "REMOVE CURB AND GUTTER",
+   "description": "Demolition and removal of existing concrete curb and gutter along the east and south perimeter of the proposed pavement",
+   "trade": "demolition",
+   "measure": "length",
+   "quantity": 255,
+   "quantity_range": [
+    230,
+    285
+   ],
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.686,
+     "y": 0.398,
+     "what": "east callout REMOVE CURB AND GUTTER with leader to x=0.644, y=0.402"
+    },
+    {
+     "x": 0.533,
+     "y": 0.758,
+     "what": "south callout REMOVE CURB AND GUTTER with leader to x=0.514, y=0.731"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Length scaled along the continuous east and south curb line of the proposed pavement area using the 1\" = 20' graphic scale."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "REMOVE FLUME",
+   "description": "Demolition and removal of existing concrete drainage flume along the east curb line of the proposed pavement",
+   "trade": "demolition",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.646,
+     "y": 0.538,
+     "what": "callout REMOVE FLUME with leader to flume at x=0.623, y=0.536"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "TYPE \"A\" EXPANSION JOINT",
+   "description": "Drill and epoxy 3/4\" dia smooth dowels 15\" long @ 12\" OC into existing concrete pavement with expansion cap and joint sealer per Note 1 and Type A Expansion Joint detail",
+   "trade": "civil",
+   "measure": "length",
+   "quantity": 540,
+   "quantity_range": [
+    285,
+    580
+   ],
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.145,
+     "y": 0.088,
+     "what": "Note 1 requiring contractor to dowel into existing concrete pavement per Type A Expansion Joint detail"
+    },
+    {
+     "x": 0.135,
+     "y": 0.37,
+     "what": "Type A Expansion Joint detail"
+    },
+    {
+     "x": 0.215,
+     "y": 0.562,
+     "what": "note: ALL DRILLED DOWEL BARS SHALL BE EPOXIED"
+    }
+   ],
+   "not_counted": "Type A Alternate Concrete Sill detail and schematic Joint Location Plan",
+   "confidence": "low",
+   "notes": "Exact tie-in limits are not graphically differentiated on the plan. Total pavement perimeter abutting existing concrete is ~540 LF (~285 LF along west/northwest edges plus ~255 LF along east/south edges after curb removal)."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "PAVEMENT JOINT DETAILS",
+   "description": "Sawed contraction joints (Type C without tie bar, Type CS with #4 x 30\" tie bars @ 30\" OC), keyed construction joints (Type BS), and transverse construction joints (Type D) with bituminous/joint sealer per Pavement Joint Details",
+   "trade": "civil",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.228,
+     "y": 0.37,
+     "what": "Type C & CS sawed joint detail"
+    },
+    {
+     "x": 0.135,
+     "y": 0.48,
+     "what": "Type BS keyed construction joint detail"
+    },
+    {
+     "x": 0.228,
+     "y": 0.48,
+     "what": "Type D transverse construction joint detail"
+    },
+    {
+     "x": 0.175,
+     "y": 0.85,
+     "what": "Joint Location Plan schematic and notes (10' min, 12' max spacing for 6\" slab, 15' max for 7\"+ slab)"
+    }
+   ],
+   "not_counted": "schematic joint layout in Joint Location Plan detail",
+   "confidence": "low",
+   "notes": "Joint layout is not drawn on the site plan; total linear footage depends on panel layout within the ~13,500 SF pavement area."
+  }
+ ],
+ "raw": null
+}

@@ -1,0 +1,509 @@
+{
+ "sheet_id": "FIRE",
+ "model": "anthropic/claude-sonnet-5.5",
+ "read": 1,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.137206,
+ "secs": 40.8,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "F K",
+   "description": "Key operated manual pull station at 48\" AFF (keyed note 1: remove and replace in place)",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 23,
+   "quantity_range": [
+    21,
+    25
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "remove and replace",
+   "evidence": [
+    {
+     "x": 0.078,
+     "y": 0.21,
+     "what": "F K west wing"
+    },
+    {
+     "x": 0.078,
+     "y": 0.41,
+     "what": "F K west wing"
+    },
+    {
+     "x": 0.33,
+     "y": 0.115,
+     "what": "F K"
+    },
+    {
+     "x": 0.65,
+     "y": 0.7,
+     "what": "F K"
+    },
+    {
+     "x": 0.78,
+     "y": 0.38,
+     "what": "F K east side"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "low",
+   "notes": "Roughly 23 F K symbols seen; includes the pair at the stair and two near the FACP."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "S",
+   "description": "Smoke detector (legend: smoke detector)",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 75,
+   "quantity_range": [
+    65,
+    85
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "replace existing signaling devices",
+   "evidence": [
+    {
+     "x": 0.25,
+     "y": 0.55,
+     "what": "S in room 121"
+    },
+    {
+     "x": 0.33,
+     "y": 0.45,
+     "what": "S cluster"
+    },
+    {
+     "x": 0.65,
+     "y": 0.35,
+     "what": "S in 3xx rooms"
+    }
+   ],
+   "not_counted": "legend entries",
+   "confidence": "low",
+   "notes": ""
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "S SC",
+   "description": "Smoke detector with security cover",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 19,
+   "quantity_range": [
+    16,
+    22
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "replace",
+   "evidence": [
+    {
+     "x": 0.11,
+     "y": 0.11,
+     "what": "SC in gym 207"
+    },
+    {
+     "x": 0.16,
+     "y": 0.4,
+     "what": "SC"
+    }
+   ],
+   "not_counted": "legend entry",
+   "confidence": "low",
+   "notes": ""
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "H",
+   "description": "Horn strobe (H with strobe flag, per legend), some with candela tags such as 75 or 110",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 52,
+   "quantity_range": [
+    45,
+    58
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "replace notification appliances",
+   "evidence": [
+    {
+     "x": 0.27,
+     "y": 0.06,
+     "what": "H along corridor"
+    },
+    {
+     "x": 0.65,
+     "y": 0.5,
+     "what": "H in 333"
+    }
+   ],
+   "not_counted": "legend entries",
+   "confidence": "low",
+   "notes": "Legend 'horn only' and 'heat detector' use similar H hexagons; the ones with a strobe flag are counted here. The H in a hexagon (heat detector) is counted separately in I6."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "L",
+   "description": "Strobe only",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 36,
+   "quantity_range": [
+    30,
+    42
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "replace",
+   "evidence": [
+    {
+     "x": 0.25,
+     "y": 0.2,
+     "what": "L in toilets"
+    },
+    {
+     "x": 0.5,
+     "y": 0.4,
+     "what": "L"
+    }
+   ],
+   "not_counted": "legend entries",
+   "confidence": "low",
+   "notes": "L SC variants included."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "H (hexagon)",
+   "description": "Heat detector, some marked H or WP",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 14,
+   "quantity_range": [
+    10,
+    18
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "replace",
+   "evidence": [
+    {
+     "x": 0.54,
+     "y": 0.37,
+     "what": "hex H in 314"
+    },
+    {
+     "x": 0.59,
+     "y": 0.43,
+     "what": "hex H in 333/334"
+    }
+   ],
+   "not_counted": "legend",
+   "confidence": "low",
+   "notes": "Includes 2 H WP at the top and mid plan."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "D",
+   "description": "Duct smoke detector (keyed note 2)",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 10,
+   "quantity_range": [
+    9,
+    11
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "remove and replace",
+   "evidence": [
+    {
+     "x": 0.26,
+     "y": 0.52,
+     "what": "D"
+    },
+    {
+     "x": 0.46,
+     "y": 0.67,
+     "what": "D"
+    },
+    {
+     "x": 0.5,
+     "y": 0.73,
+     "what": "D"
+    }
+   ],
+   "not_counted": "legend entry",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "FAAP",
+   "description": "Fire alarm annunciator, including 1 network type (FAAP N)",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "keyed note 3",
+   "evidence": [
+    {
+     "x": 0.45,
+     "y": 0.7,
+     "what": "FAAP N"
+    },
+    {
+     "x": 0.51,
+     "y": 0.79,
+     "what": "FAAP N"
+    }
+   ],
+   "not_counted": "legend",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "FACP",
+   "description": "Fire alarm control panel",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "keyed note 3",
+   "evidence": [
+    {
+     "x": 0.45,
+     "y": 0.71,
+     "what": "FACP"
+    }
+   ],
+   "not_counted": "legend",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "Z",
+   "description": "Addressable initiating point (legend) / addressable modules (keyed note 5)",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    5,
+    7
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "note 5, remove and replace",
+   "evidence": [
+    {
+     "x": 0.46,
+     "y": 0.72,
+     "what": "ZZZZ cluster"
+    },
+    {
+     "x": 0.68,
+     "y": 0.52,
+     "what": "Z at flow switch"
+    },
+    {
+     "x": 0.72,
+     "y": 0.28,
+     "what": "Z K at 320"
+    }
+   ],
+   "not_counted": "legend",
+   "confidence": "low",
+   "notes": "Sprinkler flow switch symbols near 334A also shown."
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "R",
+   "description": "Addressable relay point",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "fire alarm device",
+   "evidence": [
+    {
+     "x": 0.25,
+     "y": 0.21,
+     "what": "R at 212"
+    }
+   ],
+   "not_counted": "legend",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "NACPS",
+   "description": "Notification appliance circuit power supply",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "keyed note 4",
+   "evidence": [
+    {
+     "x": 0.21,
+     "y": 0.43,
+     "what": "NACPS"
+    }
+   ],
+   "not_counted": "legend",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "M/L",
+   "description": "Magnetic door lock",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    2,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "interface only per notes",
+   "evidence": [
+    {
+     "x": 0.18,
+     "y": 0.51,
+     "what": "M/L"
+    },
+    {
+     "x": 0.41,
+     "y": 0.72,
+     "what": "M/L"
+    }
+   ],
+   "not_counted": "legend",
+   "confidence": "low",
+   "notes": ""
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "DA",
+   "description": "Door annunciator",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.42,
+     "y": 0.65,
+     "what": "DA"
+    }
+   ],
+   "not_counted": "legend",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I15",
+   "label_as_printed": "PS",
+   "description": "Power supply",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.46,
+     "y": 0.65,
+     "what": "PS"
+    }
+   ],
+   "not_counted": "legend",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I16",
+   "label_as_printed": "6",
+   "description": "Interlock existing air handling equipment (keyed note 6) at mechanical room",
+   "trade": "fire alarm",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "keyed note",
+   "evidence": [
+    {
+     "x": 0.78,
+     "y": 0.5,
+     "what": "note 6"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": ""
+  }
+ ],
+ "raw": null
+}

@@ -1,0 +1,973 @@
+{
+ "sheet_id": "FIRE",
+ "model": "google/gemini-4-neon",
+ "read": 1,
+ "effort": "medium",
+ "attempts": 2,
+ "usd": 1.106031,
+ "secs": 414.8,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "S",
+   "description": "Smoke detector (hexagon with S)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 71,
+   "quantity_range": [
+    70,
+    72
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Replace all existing signaling devices per General Note 3",
+   "evidence": [
+    {
+     "x": 0.246,
+     "y": 0.233,
+     "what": "smoke detector symbol in closet left of 210"
+    },
+    {
+     "x": 0.289,
+     "y": 0.114,
+     "what": "smoke detector symbol in Room 219"
+    },
+    {
+     "x": 0.247,
+     "y": 0.616,
+     "what": "smoke detector symbol in Room 121"
+    },
+    {
+     "x": 0.37,
+     "y": 0.637,
+     "what": "smoke detector symbol in Corridor 131"
+    },
+    {
+     "x": 0.458,
+     "y": 0.62,
+     "what": "smoke detector symbol in Room 143"
+    },
+    {
+     "x": 0.563,
+     "y": 0.55,
+     "what": "smoke detector symbol in Room 151"
+    },
+    {
+     "x": 0.532,
+     "y": 0.263,
+     "what": "smoke detector symbol in Corridor 308"
+    },
+    {
+     "x": 0.621,
+     "y": 0.25,
+     "what": "smoke detector symbol in Room 312"
+    },
+    {
+     "x": 0.703,
+     "y": 0.381,
+     "what": "smoke detector symbol in Corridor 326"
+    },
+    {
+     "x": 0.753,
+     "y": 0.456,
+     "what": "smoke detector symbol in Room 328"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": "Counted across all East Section rooms and corridors (excluding security-cover units counted in I2)."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "S SC",
+   "description": "Smoke detector with security cover (hexagon with S and SC)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 15,
+   "quantity_range": [
+    15,
+    15
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Replace all existing signaling devices per General Note 3",
+   "evidence": [
+    {
+     "x": 0.111,
+     "y": 0.112,
+     "what": "S SC symbol in Room 207"
+    },
+    {
+     "x": 0.186,
+     "y": 0.112,
+     "what": "S SC symbol in Room 207"
+    },
+    {
+     "x": 0.111,
+     "y": 0.233,
+     "what": "S SC symbol in Room 207"
+    },
+    {
+     "x": 0.186,
+     "y": 0.345,
+     "what": "S SC symbol in Room 206"
+    },
+    {
+     "x": 0.241,
+     "y": 0.287,
+     "what": "S SC symbol in Room 209"
+    },
+    {
+     "x": 0.241,
+     "y": 0.358,
+     "what": "S SC symbol in Room 208"
+    },
+    {
+     "x": 0.2,
+     "y": 0.506,
+     "what": "S SC symbol in Corridor 200"
+    },
+    {
+     "x": 0.262,
+     "y": 0.043,
+     "what": "S SC symbol in Corridor 243"
+    },
+    {
+     "x": 0.264,
+     "y": 0.155,
+     "what": "S SC symbol in Corridor 213"
+    },
+    {
+     "x": 0.264,
+     "y": 0.386,
+     "what": "S SC symbol in Corridor 242"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": "6 in Gym 207/206, 5 in 209/208/200 area, 4 in Corridor 243/213/242."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "H",
+   "description": "Heat detector (hexagon with H)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 11,
+   "quantity_range": [
+    11,
+    11
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Replace all existing signaling devices per General Note 3",
+   "evidence": [
+    {
+     "x": 0.699,
+     "y": 0.237,
+     "what": "heat detector symbol in Room 315"
+    },
+    {
+     "x": 0.735,
+     "y": 0.288,
+     "what": "heat detector symbol in Room 320"
+    },
+    {
+     "x": 0.703,
+     "y": 0.311,
+     "what": "heat detector symbol in Room 321"
+    },
+    {
+     "x": 0.651,
+     "y": 0.3,
+     "what": "heat detector symbol in Room 314"
+    },
+    {
+     "x": 0.662,
+     "y": 0.355,
+     "what": "heat detector symbol in Room 322"
+    },
+    {
+     "x": 0.758,
+     "y": 0.318,
+     "what": "heat detector symbol in Room 317"
+    },
+    {
+     "x": 0.632,
+     "y": 0.463,
+     "what": "heat detector symbol in Room 334"
+    },
+    {
+     "x": 0.598,
+     "y": 0.482,
+     "what": "heat detector symbol in Room 334"
+    },
+    {
+     "x": 0.667,
+     "y": 0.423,
+     "what": "heat detector symbol in Room 333"
+    },
+    {
+     "x": 0.753,
+     "y": 0.501,
+     "what": "heat detector symbol in Room 329"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": "All 11 standard heat detectors are located in the upper-right wing (Rooms 314, 315, 317, 320, 321, 322, 329, 333 [2], 334 [2])."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "H H",
+   "description": "Heat detector (high heat) (hexagon with H and suffix H)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Replace all existing signaling devices per General Note 3",
+   "evidence": [
+    {
+     "x": 0.708,
+     "y": 0.45,
+     "what": "high heat detector symbol in Room 332 (upper)"
+    },
+    {
+     "x": 0.71,
+     "y": 0.503,
+     "what": "high heat detector symbol in Room 332 (lower)"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": "Both located in Room 332."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "F K",
+   "description": "Key operated manual pull station at 48\" AFF (Keyed Note 1)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 24,
+   "quantity_range": [
+    24,
+    24
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Remove and replace key operated pull station in place per Keyed Note 1",
+   "evidence": [
+    {
+     "x": 0.078,
+     "y": 0.21,
+     "what": "F K symbol + Keynote 1 in Room 207"
+    },
+    {
+     "x": 0.078,
+     "y": 0.4,
+     "what": "F K symbol + Keynote 1 in Room 206"
+    },
+    {
+     "x": 0.182,
+     "y": 0.427,
+     "what": "F K symbol + Keynote 1 in Room 204"
+    },
+    {
+     "x": 0.326,
+     "y": 0.123,
+     "what": "F K symbol + Keynote 1 at Vestibule 221"
+    },
+    {
+     "x": 0.412,
+     "y": 0.531,
+     "what": "F K symbol + Keynote 1 at Vestibule 137"
+    },
+    {
+     "x": 0.437,
+     "y": 0.628,
+     "what": "F K symbol + Keynote 1 at Room 143"
+    },
+    {
+     "x": 0.419,
+     "y": 0.712,
+     "what": "F K symbol + Keynote 1 at Entrance 100"
+    },
+    {
+     "x": 0.64,
+     "y": 0.696,
+     "what": "F K symbol + Keynote 1 at Corridor 164"
+    },
+    {
+     "x": 0.612,
+     "y": 0.223,
+     "what": "F K symbol + Keynote 1 in Room 312"
+    },
+    {
+     "x": 0.672,
+     "y": 0.52,
+     "what": "F K symbol + Keynote 1 in Room 333"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": "Verified exact count of 24 against both plan tiles and PDF text layer."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "D",
+   "description": "Duct smoke detector (Keyed Note 2)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 13,
+   "quantity_range": [
+    11,
+    13
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Remove and replace duct smoke detector upstream of existing damper and confirm interlock per Keyed Note 2",
+   "evidence": [
+    {
+     "x": 0.256,
+     "y": 0.525,
+     "what": "duct smoke detector symbol + Keynote 2 at Corridor 200/118"
+    },
+    {
+     "x": 0.462,
+     "y": 0.571,
+     "what": "duct smoke detector symbol + Keynote 2 at Room 139"
+    },
+    {
+     "x": 0.464,
+     "y": 0.599,
+     "what": "duct smoke detector symbol + Keynote 2 at Room 143"
+    },
+    {
+     "x": 0.465,
+     "y": 0.687,
+     "what": "duct smoke detector symbol + Keynote 2 at Room 144/145"
+    },
+    {
+     "x": 0.453,
+     "y": 0.715,
+     "what": "duct smoke detector symbol + Keynote 2 at Room 170/169"
+    },
+    {
+     "x": 0.659,
+     "y": 0.329,
+     "what": "duct smoke detector symbol near Room 322/323"
+    },
+    {
+     "x": 0.561,
+     "y": 0.387,
+     "what": "duct smoke detector symbol + Keynote 2 at Corridor 326/301"
+    },
+    {
+     "x": 0.613,
+     "y": 0.382,
+     "what": "duct smoke detector symbol in Corridor 326 below 325"
+    },
+    {
+     "x": 0.568,
+     "y": 0.451,
+     "what": "2 duct smoke detector symbols + Keynote 2 at wall 173/334"
+    },
+    {
+     "x": 0.623,
+     "y": 0.527,
+     "what": "duct smoke detector symbol + Keynote 2 at Room 334A"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "medium",
+   "notes": "Includes 11 explicitly drawn duct smoke detector symbols plus 2 Keynote 2 callouts pointing to RTU-4 (0.682, 0.272) and MAU-1 (0.701, 0.295) in Room 321 where no (D) symbol is drawn."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "H",
+   "description": "Horn strobe, interior, 80\" min. to 96\" max. AFF (various candela ratings: 3 at 110 cd, 6 at 75 cd, 26 unrated/standard)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 35,
+   "quantity_range": [
+    34,
+    36
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Replace all existing notification appliances with new ADA approved units per General Note 4",
+   "evidence": [
+    {
+     "x": 0.222,
+     "y": 0.087,
+     "what": "horn strobe (110 cd) in Room 207"
+    },
+    {
+     "x": 0.222,
+     "y": 0.218,
+     "what": "horn strobe (110 cd) in Room 207"
+    },
+    {
+     "x": 0.222,
+     "y": 0.373,
+     "what": "horn strobe (110 cd) in Room 206"
+    },
+    {
+     "x": 0.275,
+     "y": 0.064,
+     "what": "horn strobe in Room 218"
+    },
+    {
+     "x": 0.214,
+     "y": 0.578,
+     "what": "horn strobe in Corridor 113"
+    },
+    {
+     "x": 0.43,
+     "y": 0.58,
+     "what": "horn strobe (75 cd) below Room 138"
+    },
+    {
+     "x": 0.598,
+     "y": 0.593,
+     "what": "horn strobe outside Room 157"
+    },
+    {
+     "x": 0.573,
+     "y": 0.291,
+     "what": "horn strobe (75 cd) in Room 311"
+    },
+    {
+     "x": 0.635,
+     "y": 0.222,
+     "what": "horn strobe (75 cd) in Room 312"
+    },
+    {
+     "x": 0.648,
+     "y": 0.455,
+     "what": "horn strobe (75 cd) in Room 333"
+    }
+   ],
+   "not_counted": "2 legend entries (standard and security cover)",
+   "confidence": "high",
+   "notes": "Candela breakdown: 110 cd = 3 (Rooms 207/206); 75 cd = 6 (below 138, 311, 312, 319, 334, 333); no candela printed = 26. Excludes 2 weatherproof units counted in I8."
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "H WP",
+   "description": "Horn strobe, weatherproof (exterior wall mounted)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Replace all existing notification appliances with new ADA approved units per General Note 4",
+   "evidence": [
+    {
+     "x": 0.404,
+     "y": 0.058,
+     "what": "horn strobe symbol with WP tag at exterior wall 1000"
+    },
+    {
+     "x": 0.404,
+     "y": 0.517,
+     "what": "horn strobe symbol with WP tag at exterior wall above 137"
+    }
+   ],
+   "not_counted": "none",
+   "confidence": "high",
+   "notes": "WP suffix not separately listed in legend; indicates weatherproof exterior horn strobe."
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "L",
+   "description": "Strobe only, 80\" min. to 96\" max. AFF (various candela ratings: 3 at 110 cd, 6 at 75 cd, 30 unrated/standard)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 39,
+   "quantity_range": [
+    38,
+    40
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Replace all existing notification appliances with new ADA approved units per General Note 4",
+   "evidence": [
+    {
+     "x": 0.078,
+     "y": 0.075,
+     "what": "strobe only (110 cd) in Room 207"
+    },
+    {
+     "x": 0.078,
+     "y": 0.376,
+     "what": "strobe only (110 cd) in Room 206"
+    },
+    {
+     "x": 0.307,
+     "y": 0.132,
+     "what": "strobe only in Restroom 221"
+    },
+    {
+     "x": 0.303,
+     "y": 0.517,
+     "what": "strobe only (75 cd) in Room 241"
+    },
+    {
+     "x": 0.257,
+     "y": 0.682,
+     "what": "strobe only (75 cd) in Room 121"
+    },
+    {
+     "x": 0.511,
+     "y": 0.6,
+     "what": "strobe only in Restroom 148"
+    },
+    {
+     "x": 0.559,
+     "y": 0.68,
+     "what": "strobe only (75 cd) in Room 156"
+    },
+    {
+     "x": 0.519,
+     "y": 0.264,
+     "what": "strobe only (75 cd) in Room 306"
+    },
+    {
+     "x": 0.742,
+     "y": 0.347,
+     "what": "strobe only (75 cd) in Room 319"
+    },
+    {
+     "x": 0.572,
+     "y": 0.418,
+     "what": "strobe only in Room 338"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": "Candela breakdown: 110 cd = 3 (Rooms 207/206); 75 cd = 6 (Rooms 241, 121, 156, 306, 303, 319); no candela printed = 30. Excludes 5 security-cover units counted in I10."
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "L SC",
+   "description": "Strobe only with security cover, 80\" min. to 96\" max. AFF (1 at 75 cd, 4 unrated/standard)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 5,
+   "quantity_range": [
+    5,
+    5
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Replace all existing notification appliances with new ADA approved units per General Note 4",
+   "evidence": [
+    {
+     "x": 0.233,
+     "y": 0.076,
+     "what": "strobe only SC in Room 217"
+    },
+    {
+     "x": 0.233,
+     "y": 0.125,
+     "what": "strobe only SC in Room 215"
+    },
+    {
+     "x": 0.238,
+     "y": 0.184,
+     "what": "strobe only SC in Room 212"
+    },
+    {
+     "x": 0.234,
+     "y": 0.226,
+     "what": "strobe only SC in restroom left of 210"
+    },
+    {
+     "x": 0.251,
+     "y": 0.295,
+     "what": "strobe only SC (75 cd) in Room 209"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": "All 5 located in the west restroom/security suite (Rooms 217, 215, 212, 210-adj, 209)."
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "FACP",
+   "description": "Fire alarm control panel (Keyed Note 3)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Remove and replace FACP/FAAP and reconnect to existing power and control wiring per Keyed Note 3",
+   "evidence": [
+    {
+     "x": 0.453,
+     "y": 0.605,
+     "what": "FACP symbol + Keynote 3 in Room 143"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": "Monitors cottages' fire alarm systems via existing fiber optic cable per Scope of Work."
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "FAAP N",
+   "description": "Fire alarm annunciator (network annunciator) (Keyed Note 3)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Remove and replace FACP/FAAP and reconnect to existing power and control wiring per Keyed Note 3",
+   "evidence": [
+    {
+     "x": 0.453,
+     "y": 0.598,
+     "what": "FAAP N symbol + Keynote 3 in Room 143"
+    },
+    {
+     "x": 0.483,
+     "y": 0.68,
+     "what": "FAAP N symbol + Keynote 3 in Room 145"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "NACPS",
+   "description": "Notification appliance circuit power supply (Keyed Note 4)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Remove and replace notification device and connect to existing power source per Keyed Note 4",
+   "evidence": [
+    {
+     "x": 0.21,
+     "y": 0.428,
+     "what": "NACPS symbol + Keynote 4 in Room 204"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "PS",
+   "description": "Power supply",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Shown as part of fire alarm equipment replacement in Room 143",
+   "evidence": [
+    {
+     "x": 0.456,
+     "y": 0.628,
+     "what": "PS symbol in Room 143"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I15",
+   "label_as_printed": "DA",
+   "description": "Door annunciator",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Fire alarm / door release annunciator shown at reception counter",
+   "evidence": [
+    {
+     "x": 0.423,
+     "y": 0.641,
+     "what": "DA symbol at Lobby 134 / 135 counter"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I16",
+   "label_as_printed": "Z",
+   "description": "Addressable initiating point / addressable module (Keyed Note 5 for sprinkler flow switches)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Remove and replace addressable modules per Keyed Note 5 and kitchen hood interface",
+   "evidence": [
+    {
+     "x": 0.45,
+     "y": 0.612,
+     "what": "4 Z symbols in a row + Keynote 5 in Room 143"
+    },
+    {
+     "x": 0.713,
+     "y": 0.285,
+     "what": "1 Z symbol adjacent to K in Room 321/320"
+    },
+    {
+     "x": 0.654,
+     "y": 0.523,
+     "what": "1 Z symbol + Keynote 5 in Room 333"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": "4 in Room 143, 1 in Room 333 (Keyed Note 5), 1 at Kitchen Hood interface in Room 321."
+  },
+  {
+   "item_id": "I17",
+   "label_as_printed": "R",
+   "description": "Addressable relay point",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Shown as part of fire alarm system replacement",
+   "evidence": [
+    {
+     "x": 0.249,
+     "y": 0.21,
+     "what": "R symbol on east wall of Room 212"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I18",
+   "label_as_printed": "K",
+   "description": "Interface to kitchen hood (diamond with K)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Connect kitchen hood fire suppression interface to new fire alarm system",
+   "evidence": [
+    {
+     "x": 0.718,
+     "y": 0.285,
+     "what": "diamond K symbol in Room 321/320"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": "Paired with addressable initiating point [Z]."
+  },
+  {
+   "item_id": "I19",
+   "label_as_printed": "M/L",
+   "description": "Magnetic door lock (existing; coordinate disengagement with new fire alarm system)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Existing magnetic locks to remain; Scope of Work requires coordinating disengagement upon fire alarm activation",
+   "evidence": [
+    {
+     "x": 0.181,
+     "y": 0.517,
+     "what": "M/L symbol at Corridor 200 exterior doors"
+    },
+    {
+     "x": 0.411,
+     "y": 0.718,
+     "what": "M/L symbol at Entrance Vestibule 100"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": "Scope is coordination/interlock with new fire alarm system, not lock hardware replacement."
+  },
+  {
+   "item_id": "I20",
+   "label_as_printed": "W",
+   "description": "Waterflow device (diamond with W)",
+   "trade": "fire_protection",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    3,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing waterflow switches to remain; Keyed Note 5 instructs reconnecting existing wiring to new addressable modules",
+   "evidence": [
+    {
+     "x": 0.658,
+     "y": 0.523,
+     "what": "3 diamond W symbols in Room 333 sprinkler riser cluster"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": "Shown for fire alarm monitoring reference."
+  },
+  {
+   "item_id": "I21",
+   "label_as_printed": "T",
+   "description": "Fire sprinkler tamper / OSY / PIV valve supervisory switch (diamond with T)",
+   "trade": "fire_protection",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing sprinkler valve supervisory switches shown for fire alarm monitoring/reconnection",
+   "evidence": [
+    {
+     "x": 0.66,
+     "y": 0.515,
+     "what": "6 diamond T symbols (2x3) above W symbols in Room 333"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": "Verify whether addressable monitor modules are required for reconnection."
+  },
+  {
+   "item_id": "I22",
+   "label_as_printed": "6",
+   "description": "Interlock existing air handling equipment to shutdown upon activation of fire alarm system (Keyed Note 6)",
+   "trade": "fire_alarm",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Explicitly called out by Keyed Note 6 pointing to Mechanical Room",
+   "evidence": [
+    {
+     "x": 0.775,
+     "y": 0.495,
+     "what": "Keynote 6 pointing into Mechanical Room"
+    }
+   ],
+   "not_counted": "1 keynote list entry",
+   "confidence": "high",
+   "notes": "Number of air handling units in Mechanical Room is not shown on this sheet; field verify."
+  },
+  {
+   "item_id": "I23",
+   "label_as_printed": "",
+   "description": "Fire alarm wiring and conduit (listed FA cable, plenum-rated cable in plenum areas, conduit in exposed locations, rigid conduit where accessible to patients/public)",
+   "trade": "fire_alarm",
+   "measure": "lump",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Required by General Note 1 and Keyed Note 3 (check/repair/replace low-voltage wiring as required); no circuit routing drawn",
+   "evidence": [
+    {
+     "x": 0.1,
+     "y": 0.48,
+     "what": "General Note 1 wiring and conduit requirements"
+    }
+   ],
+   "not_counted": "none",
+   "confidence": "medium",
+   "notes": "Circuit homeruns and conduit lengths are not drawn on this plan; estimate from device count and 3/32\"=1'-0\" floor plan."
+  }
+ ],
+ "raw": null
+}

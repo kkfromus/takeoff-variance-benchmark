@@ -1,0 +1,653 @@
+{
+ "sheet_id": "STRUCT",
+ "model": "google/gemini-helium",
+ "read": 2,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.079562,
+ "secs": 58.0,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "HP12x53 PILE TYPICAL",
+   "description": "Steel H-pile foundation, HP12x53, battered 3:12 (per Section C-C), pile cut-off Elev. 527.80 (18\" embedment into 3'-0\" deep cap)",
+   "trade": "structural",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    3,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.137,
+     "y": 0.275,
+     "what": "left pile in End Bent 1 Elevation"
+    },
+    {
+     "x": 0.221,
+     "y": 0.275,
+     "what": "center pile in End Bent 1 Elevation"
+    },
+    {
+     "x": 0.313,
+     "y": 0.275,
+     "what": "right pile in End Bent 1 Elevation + label HP12x53 PILE TYPICAL"
+    }
+   ],
+   "not_counted": "Pile projections shown in Sections A-A, B-B, and C-C are cross-sections of the same piles.",
+   "confidence": "high",
+   "notes": "Pile tip elevation and total pile length are not shown on this sheet."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "(2) L3\"x3\"x3/8\" x 6'-0\"",
+   "description": "Galvanized (ASTM A123) steel expansion joint angle at front face of end bent backwall (6' each way from CL of trail)",
+   "trade": "structural steel",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.304,
+     "y": 0.51,
+     "what": "Detail B callout (2) L3\"x3\"x3/8\" x 6'-0\""
+    }
+   ],
+   "not_counted": "Detail B callouts in Sections A-A, B-B, and C-C refer to this same assembly.",
+   "confidence": "high",
+   "notes": "Total length for 2 pieces = 12'-0\". Final assembly galvanized per ASTM A123."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "(7) 3 1/8\"x1/2\"\u00d8 STUDS AT 11\" OC WELDED TO EACH ANGLE",
+   "description": "Headed shear/anchor studs, 3-1/8\" x 1/2\" dia., spaced at 11\" OC, welded to expansion joint angles (7 per angle x 2 angles)",
+   "trade": "structural steel",
+   "measure": "count",
+   "quantity": 14,
+   "quantity_range": [
+    14,
+    14
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.307,
+     "y": 0.574,
+     "what": "Detail B callout (7) 3 1/8\"x1/2\"\u00d8 STUDS AT 11\" OC WELDED TO EACH ANGLE"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "7 studs per angle x 2 angles = 14 EA."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "(2) PL 3/8\" x 4\" x 6'-0\"",
+   "description": "Galvanized (ASTM A123) steel expansion joint plate at end of concrete bridge deck (6' each way from CL of trail)",
+   "trade": "structural steel",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.439,
+     "y": 0.555,
+     "what": "Detail B callout (2) PL 3/8\" x 4\" x 6'-0\""
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Total length for 2 pieces = 12'-0\"."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "(7) 3 1/8\"x1/2\"\u00d8 STUDS AT 11\" OC WELDED TO EACH PLATE",
+   "description": "Headed shear/anchor studs, 3-1/8\" x 1/2\" dia., spaced at 11\" OC, welded to expansion joint deck plates (7 per plate x 2 plates)",
+   "trade": "structural steel",
+   "measure": "count",
+   "quantity": 14,
+   "quantity_range": [
+    14,
+    14
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.444,
+     "y": 0.619,
+     "what": "Detail B callout (7) 3 1/8\"x1/2\"\u00d8 STUDS AT 11\" OC WELDED TO EACH PLATE"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "7 studs per plate x 2 plates = 14 EA."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "(2) COVER PL 1/4\" x 9\" x 6'-0\"",
+   "description": "Galvanized (ASTM A123) steel expansion joint cover plate shop welded to 3/8\" deck plate (6' each way from CL of trail)",
+   "trade": "structural steel",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.455,
+     "y": 0.508,
+     "what": "Detail B callout (2) COVER PL 1/4\" x 9\" x 6'-0\""
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Total length for 2 pieces = 12'-0\"."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "2\" EXP JOINT",
+   "description": "2\" expansion joint gap between front face of backwall and end of pre-fabricated steel truss bridge deck",
+   "trade": "structural",
+   "measure": "length",
+   "quantity": 12,
+   "quantity_range": [
+    12,
+    12
+   ],
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.393,
+     "y": 0.461,
+     "what": "Detail B callout 2\" EXP JOINT"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Length inferred from adjacent steel angle/plate length of 6' each way from CL of trail (12'-0\" total)."
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "15-#5V1",
+   "description": "Vertical reinforcing bars #5V1 in End Bent 1 backwall, spaced at 12\" OC over 14'-0\"",
+   "trade": "reinforcing steel",
+   "measure": "count",
+   "quantity": 15,
+   "quantity_range": [
+    15,
+    15
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.215,
+     "y": 0.09,
+     "what": "End Bent 1 Elevation callout 15-#5V1 & 15-#5U3 SPA AT 12\" IN BACKWALL = 14'-0\""
+    }
+   ],
+   "not_counted": "Section A-A and B-B callouts (#5V1) show cross-section of these same bars.",
+   "confidence": "high",
+   "notes": "Minimum 24\" embedment into cap shown in Sections A-A and B-B."
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "15-#5U3",
+   "description": "U-shaped vertical/hooked reinforcing bars #5U3 in End Bent 1 backwall, spaced at 12\" OC over 14'-0\"",
+   "trade": "reinforcing steel",
+   "measure": "count",
+   "quantity": 15,
+   "quantity_range": [
+    15,
+    15
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.239,
+     "y": 0.09,
+     "what": "End Bent 1 Elevation callout 15-#5V1 & 15-#5U3 SPA AT 12\" IN BACKWALL = 14'-0\""
+    }
+   ],
+   "not_counted": "Section A-A and B-B callouts (#5U3) show cross-section of these same bars.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "4-#6H1",
+   "description": "Horizontal reinforcing bars #6H1, top and bottom rows in End Bent 1 cap (4 top + 4 bottom = 8 bars total, 14'-4\" nominal length with 2\" clr each end)",
+   "trade": "reinforcing steel",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.112,
+     "y": 0.184,
+     "what": "End Bent 1 Elevation callout 4-#6H1 EQ SPA. (top row)"
+    },
+    {
+     "x": 0.093,
+     "y": 0.344,
+     "what": "End Bent 1 Elevation callout 4-#6H1 SPA. AS SHOWN IN SECT. B-B (bottom row)"
+    },
+    {
+     "x": 0.355,
+     "y": 0.834,
+     "what": "Section B-B callout #6H1 TOP & BOT"
+    }
+   ],
+   "not_counted": "Section A-A callout #6H1 TOP & BOT shows the same bars.",
+   "confidence": "high",
+   "notes": "4 bars equally spaced at top and 4 bars at bottom of the 3'-0\" wide cap."
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "5-#5H3 EF",
+   "description": "Horizontal reinforcing bars #5H3 in End Bent 1 backwall/corbel, each face (4 spaces at 7\" max)",
+   "trade": "reinforcing steel",
+   "measure": "count",
+   "quantity": 10,
+   "quantity_range": [
+    10,
+    10
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.214,
+     "y": 0.197,
+     "what": "End Bent 1 Elevation callout 5-#5H3 EF 4 SPA AT 7\" MAX"
+    }
+   ],
+   "not_counted": "Section A-A and B-B callouts 5-#5H3 EF TYP refer to these same bars.",
+   "confidence": "high",
+   "notes": "5 bars each face (EF) = 10 bars total."
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "3-#5H2 EF",
+   "description": "Horizontal temperature/side face reinforcing bars #5H2 in End Bent 1 cap, each face (2 spaces at 8\" OC = 1'-4\")",
+   "trade": "reinforcing steel",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.053,
+     "y": 0.254,
+     "what": "End Bent 1 Elevation callout 3-#5H2 EF 2 SPA AT 8\" OC = 1'-4\""
+    }
+   ],
+   "not_counted": "Section A-A and B-B callouts #5H2 show cross-sections of these same bars.",
+   "confidence": "high",
+   "notes": "3 bars each face (EF) = 6 bars total."
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "2-#8H6 (MATCH GRADE)",
+   "description": "Horizontal reinforcing bars #8H6 at top of wing wall (4 rows x 2 faces = 8 bars, spaced at 3\" cts. each face per Typical Section Thru Wing)",
+   "trade": "reinforcing steel",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.644,
+     "y": 0.085,
+     "what": "Elevation E-E callout 2-#8H6 (MATCH GRADE) pointing to 4 rows"
+    },
+    {
+     "x": 0.432,
+     "y": 0.185,
+     "what": "Typical Section Thru Wing callout #8H6 BARS AT 3\" CTS. (EACH FACE)"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Quantity shown is for the single wing wall drawn in Elevation E-E (13'-0\" overall length)."
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "6-#6H5 AT 8\" E.F. & 1-#6H5 EF",
+   "description": "Horizontal reinforcing bars #6H5 in wing wall, each face (6 bars at 8\" cts. + 1 bottom bar each face = 7 per face, 14 total)",
+   "trade": "reinforcing steel",
+   "measure": "count",
+   "quantity": 14,
+   "quantity_range": [
+    14,
+    14
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.591,
+     "y": 0.199,
+     "what": "Elevation E-E callout 6-#6H5 AT 8\" E.F."
+    },
+    {
+     "x": 0.714,
+     "y": 0.264,
+     "what": "Elevation E-E callout 1-#6H5 EF"
+    },
+    {
+     "x": 0.454,
+     "y": 0.182,
+     "what": "Typical Section Thru Wing callout #6H5 BARS AT 8\" CTRS. EF"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Quantity shown is for the single wing wall drawn in Elevation E-E."
+  },
+  {
+   "item_id": "I15",
+   "label_as_printed": "10-#6V2 AT 12\" (EACH FACE) & 1-#6V2 E.F.",
+   "description": "Vertical reinforcing bars #6V2 in wing wall, each face (10 bars at 12\" + 1 end bar each face = 11 per face, 22 total)",
+   "trade": "reinforcing steel",
+   "measure": "count",
+   "quantity": 22,
+   "quantity_range": [
+    22,
+    22
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.706,
+     "y": 0.283,
+     "what": "Elevation E-E callout 10-#6V2 AT 12\" (EACH FACE)"
+    },
+    {
+     "x": 0.629,
+     "y": 0.217,
+     "what": "Elevation E-E callout 1-#6V2 E.F."
+    },
+    {
+     "x": 0.542,
+     "y": 0.199,
+     "what": "Typical Section Thru Wing callout #6V2 BARS"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Quantity shown is for the single wing wall drawn in Elevation E-E."
+  },
+  {
+   "item_id": "I16",
+   "label_as_printed": "7-#6F1 AT 8\" MAX",
+   "description": "Reinforcing bars #6F1 in wing wall / end bent cap junction at 8\" max spacing",
+   "trade": "reinforcing steel",
+   "measure": "count",
+   "quantity": 7,
+   "quantity_range": [
+    7,
+    14
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.733,
+     "y": 0.194,
+     "what": "Elevation E-E callout 7-#6F1 AT 8\" MAX"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Callout does not state 'EF' (each face), so count is 7 EA as printed; range allows 14 if required on each face."
+  },
+  {
+   "item_id": "I17",
+   "label_as_printed": "BASE PL FOR RAILING POST",
+   "description": "Base plate(s) for 10'-0\" long handrail section mounted to top of end bent wing wall (per Key Note 3, size/placement to accommodate bridge manufacturer handrail)",
+   "trade": "misc metals",
+   "measure": "lump",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "unclear",
+   "scope_reason": "Per Key Note 3, handrail section and attachment method are determined and provided by the pedestrian bridge manufacturer; contractor may propose alternative approved attachment at no additional cost.",
+   "evidence": [
+    {
+     "x": 0.544,
+     "y": 0.077,
+     "what": "Typical Section Thru Wing callout BASE PL FOR RAILING POST [3]"
+    },
+    {
+     "x": 0.75,
+     "y": 0.784,
+     "what": "Key Note 3"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": "Number of base plates per wing wall is not shown."
+  },
+  {
+   "item_id": "I18",
+   "label_as_printed": "DETAIL A",
+   "description": "3/4\" x 3/4\" chamfered horizontal construction joint key in concrete wing wall",
+   "trade": "concrete",
+   "measure": "length",
+   "quantity": 10,
+   "quantity_range": [
+    10,
+    13
+   ],
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.127,
+     "y": 0.577,
+     "what": "Detail A (3/4\" x 3/4\" key)"
+    },
+    {
+     "x": 0.63,
+     "y": 0.198,
+     "what": "Elevation E-E callout DETAIL \"A\" along CONST. JOINT"
+    },
+    {
+     "x": 0.482,
+     "y": 0.178,
+     "what": "Typical Section Thru Wing callout DETAIL A"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Runs horizontally along the wing wall construction joint; exact stop point at end bent is ~10'-0\" to 13'-0\" per Elevation E-E."
+  },
+  {
+   "item_id": "I19",
+   "label_as_printed": "END BENT 1",
+   "description": "Cast-in-place concrete End Bent 1 cap (14'-8\" W x 3'-0\" D x 3'-0\" H) and backwall/corbel (14'-8\" W x 1'-0\" thick + 9\" corbel x ~3'-0\" H)",
+   "trade": "concrete",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.225,
+     "y": 0.358,
+     "what": "End Bent 1 Elevation title"
+    },
+    {
+     "x": 0.14,
+     "y": 0.946,
+     "what": "Section A-A"
+    },
+    {
+     "x": 0.308,
+     "y": 0.946,
+     "what": "Section B-B"
+    },
+    {
+     "x": 0.471,
+     "y": 0.946,
+     "what": "Section C-C"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Key Note 2 notes backwall height and bridge seat elevation are based on preliminary bridge information and must accommodate actual prefabricated bridge."
+  },
+  {
+   "item_id": "I20",
+   "label_as_printed": "ELEVATION E-E",
+   "description": "Cast-in-place concrete wing wall, 16\" thick (10'-0\" main length / 13'-0\" overall shown in Elevation E-E)",
+   "trade": "concrete",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.741,
+     "y": 0.333,
+     "what": "Elevation E-E title"
+    },
+    {
+     "x": 0.498,
+     "y": 0.312,
+     "what": "Typical Section Thru Wing"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Only one wing wall section/elevation (E-E) is drawn on this sheet; verify total number of wings per bent on general plan sheet."
+  },
+  {
+   "item_id": "I21",
+   "label_as_printed": "#5U1, #4U2, #5U4, #5U5, #5H7",
+   "description": "Additional cap/backwall/corbel stirrups and U-bars shown in Sections A-A and B-B (bottom leg of stirrup cut with 2\" max clearance at pile locations per ** note)",
+   "trade": "reinforcing steel",
+   "measure": "lump",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LS",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.111,
+     "y": 0.835,
+     "what": "Section A-A #5U1"
+    },
+    {
+     "x": 0.186,
+     "y": 0.807,
+     "what": "Section A-A #4U2"
+    },
+    {
+     "x": 0.105,
+     "y": 0.803,
+     "what": "Section A-A #5U4"
+    },
+    {
+     "x": 0.105,
+     "y": 0.75,
+     "what": "Section A-A #5U5"
+    },
+    {
+     "x": 0.101,
+     "y": 0.777,
+     "what": "Section A-A #5H7"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": "Exact total bar counts and spacing for these stirrups/U-bars are not listed in a schedule on this sheet."
+  }
+ ],
+ "raw": null
+}

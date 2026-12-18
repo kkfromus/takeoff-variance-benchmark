@@ -1,0 +1,118 @@
+{
+ "sheet_id": "CIVIL",
+ "model": "anthropic/claude-sonnet-5.5",
+ "read": 2,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.100408,
+ "secs": 49.2,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "PROPOSED HEAVY DUTY CONCRETE PAVEMENT",
+   "description": "Heavy duty concrete pavement, 6.5\" Class A PCC (4,000 psi) on 4\" Type I rolled stone base and 95% compacted subgrade. Shown as a yellow-shaded area.",
+   "trade": "civil/paving",
+   "measure": "area",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "SY",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.58,
+     "y": 0.5,
+     "what": "shaded pavement area with label"
+    },
+    {
+     "x": 0.3,
+     "y": 0.29,
+     "what": "pavement section detail (not counted)"
+    }
+   ],
+   "not_counted": "the detail title",
+   "confidence": "medium",
+   "notes": "The area is measurable from the scale bar (1\"=20') but is not printed, so no number is given."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "REMOVE CURB AND GUTTER",
+   "description": "Remove existing curb and gutter along the east edge of the pavement area and along the south-west curved edge. Two callouts.",
+   "trade": "civil/demolition",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.66,
+     "y": 0.4,
+     "what": "callout east edge"
+    },
+    {
+     "x": 0.53,
+     "y": 0.76,
+     "what": "callout south curve"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "No length is printed."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "REMOVE FLUME",
+   "description": "Remove existing concrete flume at the east edge of the pavement area.",
+   "trade": "civil/demolition",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.63,
+     "y": 0.54,
+     "what": "callout"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "Pavement joints Types A, C/CS, BS, D, A Alternate",
+   "description": "Pavement joint types (expansion, sawed, keyed construction, transverse construction) shown in details only. Locations on the site plan are not shown.",
+   "trade": "civil/paving",
+   "measure": "lump",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "unclear",
+   "scope_reason": "Detail only. The plan shows saw or construction lines across the pavement but they are not labelled.",
+   "evidence": [
+    {
+     "x": 0.17,
+     "y": 0.4,
+     "what": "joint details"
+    }
+   ],
+   "not_counted": "detail callouts",
+   "confidence": "low",
+   "notes": ""
+  }
+ ],
+ "raw": null
+}

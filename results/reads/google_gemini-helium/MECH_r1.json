@@ -1,0 +1,1145 @@
+{
+ "sheet_id": "MECH",
+ "model": "google/gemini-helium",
+ "read": 1,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.165096,
+ "secs": 91.0,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "CH-1",
+   "description": "Chiller installed on existing concrete pad and connected to existing stubouts (per keynote M03)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.269,
+     "y": 0.223,
+     "what": "CH-1 rectangular equipment symbol with keynote M03 on exterior concrete pad"
+    }
+   ],
+   "not_counted": "1 keynote legend row (M03)",
+   "confidence": "high",
+   "notes": "Verify chiller capacity/specs from equipment schedule on another sheet."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "MZU-1",
+   "description": "New multi-zone air handling unit connected to existing ductwork; includes reinstalling existing fire alarm devices (per keynote M01)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.665,
+     "y": 0.411,
+     "what": "MZU-1 unit with keynote M01 in Enlarged Mechanical Room Plan (View 2)"
+    }
+   ],
+   "not_counted": "1 schematic copy in View 1 (Mech. Room 38); 1 keynote legend row (M01)",
+   "confidence": "high",
+   "notes": "Refer to coil piping details on M501 per keynote M01."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "MZD-1",
+   "description": "Multi-zone damper/discharge section tag at MZU-1 (verify if integral with MZU-1)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.663,
+     "y": 0.459,
+     "what": "MZD-1 tag with leader pointing to zone damper section of MZU-1 in View 2"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "No legend or schedule on this sheet; confirm whether furnished integral with MZU-1."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "M01 (OA Damper)",
+   "description": "New 48\"x48\" outside air control damper with motor actuator (per keynote M01)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.542,
+     "y": 0.506,
+     "what": "M actuator symbol near outside air intake at M04/M05 in View 2"
+    },
+    {
+     "x": 0.664,
+     "y": 0.391,
+     "what": "M01 keynote callout at MZU-1"
+    }
+   ],
+   "not_counted": "1 keynote legend row (M01)",
+   "confidence": "medium",
+   "notes": "Called out in keynote M01 text; confirm if furnished with MZU-1 or separately."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "M01 (RA Damper)",
+   "description": "New 40\"x24\" return air control damper with motor actuator (per keynote M01)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.559,
+     "y": 0.466,
+     "what": "M actuator symbol at return air connection to M05 mixing box in View 2"
+    },
+    {
+     "x": 0.664,
+     "y": 0.391,
+     "what": "M01 keynote callout at MZU-1"
+    }
+   ],
+   "not_counted": "1 keynote legend row (M01)",
+   "confidence": "medium",
+   "notes": "Called out in keynote M01 text; confirm if furnished with MZU-1 or separately."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "M04",
+   "description": "Enlarge existing outside air opening to 48\"x48\" within existing 80\"x54\" louver to remain; seal airtight",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.533,
+     "y": 0.425,
+     "what": "M04 keynote tag at west exterior louver in View 2"
+    }
+   ],
+   "not_counted": "1 keynote legend row (M04)",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "M05",
+   "description": "New transition/mixing box with 12\"x24\" access door (48\"x48\" OA intake, 40\"x24\" RA opening, 67\"x67\" outlet)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.551,
+     "y": 0.449,
+     "what": "M05 keynote tag on mixing box in View 2"
+    }
+   ],
+   "not_counted": "1 keynote legend row (M05)",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "CWP-1",
+   "description": "New chilled water pump (stacked above CWP-2 per keynote M12)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.712,
+     "y": 0.394,
+     "what": "CWP-1 pump symbol with M12 in View 2"
+    }
+   ],
+   "not_counted": "1 schematic copy in View 1; 1 keynote legend mention (M12)",
+   "confidence": "high",
+   "notes": "Shown side-by-side with CWP-2 for clarity; stacked above CWP-2."
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "CWP-2",
+   "description": "New chilled water pump (below CWP-1 per keynote M12)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.711,
+     "y": 0.403,
+     "what": "CWP-2 pump symbol with M12 in View 2"
+    }
+   ],
+   "not_counted": "1 schematic copy in View 1; 1 keynote legend mention (M12)",
+   "confidence": "high",
+   "notes": "Shown side-by-side with CWP-1 for clarity."
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "M13",
+   "description": "Chilled water expansion tank mounted tight to structure above",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.776,
+     "y": 0.405,
+     "what": "Dashed expansion tank outline with keynote M13 in View 2"
+    }
+   ],
+   "not_counted": "1 schematic copy in View 1; 1 keynote legend row (M13)",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "SF-1 VFD",
+   "description": "Variable frequency drive for supply fan SF-1",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.529,
+     "y": 0.526,
+     "what": "SF-1 VFD wall-mounted box symbol on left wall in View 2"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Not marked (E) unlike (E) DDC CABINET adjacent to it; verify if new or existing to remain."
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "CCV",
+   "description": "Cooling coil control valve (in View 2 piping)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.66,
+     "y": 0.493,
+     "what": "CCV valve symbol on MZU-1 chilled water coil piping in View 2"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Check details on M501."
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "RHCV",
+   "description": "Reheat coil control valve (in View 2 piping)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.702,
+     "y": 0.512,
+     "what": "RHCV valve symbol on heating hot water coil piping in View 2"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Check details on M501."
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "PHCV",
+   "description": "Preheat coil control valve (in View 2 piping)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.603,
+     "y": 0.524,
+     "what": "PHCV valve symbol on preheat coil piping in View 2"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Check details on M501."
+  },
+  {
+   "item_id": "I15",
+   "label_as_printed": "M08",
+   "description": "New zone temperature sensor (labeled T, Z1\u2013Z9)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 9,
+   "quantity_range": [
+    9,
+    9
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.163,
+     "y": 0.697,
+     "what": "T (Z1) M08 - Instrument Area 5"
+    },
+    {
+     "x": 0.157,
+     "y": 0.697,
+     "what": "T (Z2) M08 - Crime Lab 6"
+    },
+    {
+     "x": 0.128,
+     "y": 0.854,
+     "what": "T (Z3) M08 - Reception 16 / Corridor 12"
+    },
+    {
+     "x": 0.256,
+     "y": 0.78,
+     "what": "T (Z4) M08 - Waiting Area 3 / Jan. 10"
+    },
+    {
+     "x": 0.302,
+     "y": 0.855,
+     "what": "T (Z5) M08 - Reception 18 / Corridor 23"
+    },
+    {
+     "x": 0.301,
+     "y": 0.558,
+     "what": "T (Z6) M08 - Polygraph 42 / Corridor"
+    },
+    {
+     "x": 0.332,
+     "y": 0.494,
+     "what": "T (Z7) M08 - Corridor 41 / Observation 43"
+    },
+    {
+     "x": 0.445,
+     "y": 0.69,
+     "what": "T (Z8) M08 - Break Room 50 / Office 31"
+    },
+    {
+     "x": 0.42,
+     "y": 0.732,
+     "what": "T (Z9) M08 - Break Room 50 / Storage 53"
+    }
+   ],
+   "not_counted": "1 keynote legend row (M08)",
+   "confidence": "high",
+   "notes": "One sensor per zone Z1 through Z9 matching the Zone Map."
+  },
+  {
+   "item_id": "I16",
+   "label_as_printed": "S / M07",
+   "description": "Install salvaged DP sensing plate in ceiling and re-route new tubing to DP-1 and DP-3 high side sensing ports",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.212,
+     "y": 0.832,
+     "what": "S symbol with keynote M07 in Corridor 12"
+    }
+   ],
+   "not_counted": "1 keynote legend row (M07)",
+   "confidence": "high",
+   "notes": "Includes new sensing tubing run to DP-1 and DP-3."
+  },
+  {
+   "item_id": "I17",
+   "label_as_printed": "M11",
+   "description": "Patch gypsum board ceiling and paint to match existing",
+   "trade": "architectural",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.259,
+     "y": 0.822,
+     "what": "M11 keynote callout near Toilet 11 / Waiting Area 3"
+    }
+   ],
+   "not_counted": "1 keynote legend row (M11)",
+   "confidence": "high",
+   "notes": "Area/dimensions of patch not stated on this sheet."
+  },
+  {
+   "item_id": "I18",
+   "label_as_printed": "M06 (14\"\u00d8 SA)",
+   "description": "New 14\"\u00d8 spiral supply air duct (per keynote M06)",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.139,
+     "y": 0.604,
+     "what": "14\"\u00d8 SA duct run west branch in Crime Lab 6"
+    },
+    {
+     "x": 0.175,
+     "y": 0.604,
+     "what": "14\"\u00d8 SA duct run east branch in Instrument Area 5"
+    }
+   ],
+   "not_counted": "1 keynote legend row (M06)",
+   "confidence": "medium",
+   "notes": "Length not dimensioned; scaled horizontally between the two A/1000 diffusers is roughly 20\u201324 LF."
+  },
+  {
+   "item_id": "I19",
+   "label_as_printed": "M06 (wall infill)",
+   "description": "Infill wall with gyp. board and paint to match existing construction (per keynote M06)",
+   "trade": "architectural",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.168,
+     "y": 0.604,
+     "what": "M06 keynote callout in Crime Lab / Instrument Area"
+    }
+   ],
+   "not_counted": "1 keynote legend row (M06)",
+   "confidence": "medium",
+   "notes": "Size of wall infill not dimensioned on this sheet."
+  },
+  {
+   "item_id": "I20",
+   "label_as_printed": "A / 1000",
+   "description": "Supply air diffuser/register, 1000 CFM (bold triangle symbol on new 14\"\u00d8 SA spiral duct; tag legend not on sheet)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.121,
+     "y": 0.613,
+     "what": "Bold triangle tag A / 1000 in Crime Lab 6"
+    },
+    {
+     "x": 0.198,
+     "y": 0.613,
+     "what": "Bold triangle tag A / 1000 in Instrument Area 5"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Bold linework distinguishes these from existing gray diffusers; confirm diffuser model in schedule."
+  },
+  {
+   "item_id": "I21",
+   "label_as_printed": "M10 (Balance Dampers)",
+   "description": "New 14\"x12\" balance dampers in zone supply ducts in attic space (base bid allowance per keynote M10)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.727,
+     "y": 0.433,
+     "what": "M10 keynote callout at MZU-1 supply duct connections in View 2"
+    }
+   ],
+   "not_counted": "1 keynote legend row (M10)",
+   "confidence": "high",
+   "notes": "Keynote M10 explicitly states: 'BASE BID TO INCLUDE FOUR (4) NEW 14\"X12\" BALANCE DAMPERS.' Field verify duct sizes before purchase."
+  },
+  {
+   "item_id": "I22",
+   "label_as_printed": "M10 (ID Labels)",
+   "description": "Identify locations and provide identification labels for balance dampers in each of nine zone supply ducts (per keynote M10)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 9,
+   "quantity_range": [
+    9,
+    9
+   ],
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.727,
+     "y": 0.433,
+     "what": "M10 keynote callout in View 2"
+    }
+   ],
+   "not_counted": "1 keynote legend row (M10)",
+   "confidence": "high",
+   "notes": "One identification label for each of the 9 zone supply ducts in attic space above."
+  },
+  {
+   "item_id": "I23",
+   "label_as_printed": "M09",
+   "description": "Condensate line from new air handling unit MZU-1 to existing floor drain",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.642,
+     "y": 0.513,
+     "what": "M09 keynote tag south of MZU-1 in View 2"
+    }
+   ],
+   "not_counted": "1 keynote legend row (M09)",
+   "confidence": "medium",
+   "notes": "Pipe size and length not stated on this sheet."
+  },
+  {
+   "item_id": "I24",
+   "label_as_printed": "2 1/2\" CHS / CHR",
+   "description": "Chilled water supply and return piping in Mechanical Room 38",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.678,
+     "y": 0.559,
+     "what": "2 1/2\" CHS label in View 2"
+    },
+    {
+     "x": 0.69,
+     "y": 0.495,
+     "what": "2 1/2\" CHR label in View 2"
+    },
+    {
+     "x": 0.692,
+     "y": 0.358,
+     "what": "2 1/2\" CHS label north of MZU-1"
+    },
+    {
+     "x": 0.671,
+     "y": 0.362,
+     "what": "2 1/2\" CHR label north of MZU-1"
+    },
+    {
+     "x": 0.747,
+     "y": 0.428,
+     "what": "2 1/2\" CHS vertical run east of CWP pumps"
+    },
+    {
+     "x": 0.737,
+     "y": 0.48,
+     "what": "2 1/2\" CHR vertical run east of MZU-1"
+    }
+   ],
+   "not_counted": "Schematic copy in View 1",
+   "confidence": "high",
+   "notes": "Lengths not dimensioned; vertical drops/offsets shown on M501."
+  },
+  {
+   "item_id": "I25",
+   "label_as_printed": "2 1/2\" HWS / HWR",
+   "description": "Heating hot water supply and return piping in Mechanical Room 38",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.656,
+     "y": 0.559,
+     "what": "2 1/2\" HWS label in View 2"
+    },
+    {
+     "x": 0.634,
+     "y": 0.569,
+     "what": "2 1/2\" HWR label in View 2"
+    },
+    {
+     "x": 0.621,
+     "y": 0.399,
+     "what": "2 1/2\" HWR label west of MZU-1"
+    },
+    {
+     "x": 0.615,
+     "y": 0.436,
+     "what": "2 1/2\" HWR label west of MZU-1"
+    },
+    {
+     "x": 0.719,
+     "y": 0.567,
+     "what": "2 1/2\" HWS label near HWP-1(E)"
+    }
+   ],
+   "not_counted": "Schematic copy in View 1",
+   "confidence": "high",
+   "notes": "Lengths not dimensioned; offset piping at coil connections noted as TYP."
+  },
+  {
+   "item_id": "I26",
+   "label_as_printed": "2\" HWR",
+   "description": "2\" heating hot water return piping in Mechanical Room 38",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.635,
+     "y": 0.542,
+     "what": "2\" HWR label south of MZU-1 in View 2"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Length not dimensioned."
+  },
+  {
+   "item_id": "I27",
+   "label_as_printed": "1 1/2\" HWS / HWR",
+   "description": "1 1/2\" heating hot water supply and return piping in Mechanical Room 38",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.734,
+     "y": 0.516,
+     "what": "1 1/2\" HWS label in View 2"
+    },
+    {
+     "x": 0.685,
+     "y": 0.518,
+     "what": "1 1/2\" HWR label in View 2"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Length not dimensioned."
+  },
+  {
+   "item_id": "I28",
+   "label_as_printed": "1 1/4\" HWS / HWR",
+   "description": "1 1/4\" heating hot water supply and return piping in Mechanical Room 38",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.746,
+     "y": 0.576,
+     "what": "1 1/4\" HWS label in View 2"
+    },
+    {
+     "x": 0.764,
+     "y": 0.496,
+     "what": "1 1/4\" HWR label in View 2"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Length not dimensioned."
+  },
+  {
+   "item_id": "I29",
+   "label_as_printed": "3/4\" CHR",
+   "description": "3/4\" chilled water return / make-up line connecting expansion tank to existing RPZ backflow preventor",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.776,
+     "y": 0.446,
+     "what": "3/4\" CHR label near expansion tank in View 2"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Includes reconnection to existing make-up RPZ backflow preventor."
+  },
+  {
+   "item_id": "I30",
+   "label_as_printed": "RECONNECT TO EXISTING MAKE-UP RPZ BACKFLOW PREVENTOR",
+   "description": "Reconnection of chilled water make-up line to existing RPZ backflow preventor",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.8,
+     "y": 0.471,
+     "what": "Text callout pointing to 3/4\" CHR reconnection in View 2"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I31",
+   "label_as_printed": "AC-2(E), CU-1(E), CU-2(E)",
+   "description": "Existing air conditioning and condensing units shown for reference",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    3,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain",
+   "evidence": [
+    {
+     "x": 0.153,
+     "y": 0.639,
+     "what": "AC-2(E) in Crime Lab 6"
+    },
+    {
+     "x": 0.155,
+     "y": 0.586,
+     "what": "CU-2(E) exterior north of Crime Lab 6"
+    },
+    {
+     "x": 0.19,
+     "y": 0.593,
+     "what": "CU-1(E) exterior north of Instrument Area 5"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I32",
+   "label_as_printed": "EF-1.1(E), EF-2.1(E), XEF-1(E)\u2013XEF-8(E), RF-1(E)",
+   "description": "Existing exhaust fans and return fan shown for reference",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 11,
+   "quantity_range": [
+    11,
+    11
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain",
+   "evidence": [
+    {
+     "x": 0.11,
+     "y": 0.829,
+     "what": "EF-1.1(E)"
+    },
+    {
+     "x": 0.37,
+     "y": 0.304,
+     "what": "EF-2.1(E)"
+    },
+    {
+     "x": 0.236,
+     "y": 0.799,
+     "what": "XEF-1(E)"
+    },
+    {
+     "x": 0.331,
+     "y": 0.779,
+     "what": "XEF-2(E)"
+    },
+    {
+     "x": 0.335,
+     "y": 0.76,
+     "what": "XEF-3(E)"
+    },
+    {
+     "x": 0.361,
+     "y": 0.785,
+     "what": "XEF-4(E)"
+    },
+    {
+     "x": 0.383,
+     "y": 0.785,
+     "what": "XEF-5(E)"
+    },
+    {
+     "x": 0.368,
+     "y": 0.536,
+     "what": "XEF-6(E)"
+    },
+    {
+     "x": 0.375,
+     "y": 0.519,
+     "what": "XEF-7(E)"
+    },
+    {
+     "x": 0.425,
+     "y": 0.497,
+     "what": "XEF-8(E)"
+    },
+    {
+     "x": 0.409,
+     "y": 0.538,
+     "what": "RF-1(E)"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I33",
+   "label_as_printed": "H-1 (E), H-2 (E), H-3 (E)",
+   "description": "Existing exhaust hoods/equipment shown for reference",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    3,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain",
+   "evidence": [
+    {
+     "x": 0.084,
+     "y": 0.618,
+     "what": "H-1 (E)"
+    },
+    {
+     "x": 0.174,
+     "y": 0.741,
+     "what": "H-2 (E)"
+    },
+    {
+     "x": 0.174,
+     "y": 0.757,
+     "what": "H-3 (E)"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I34",
+   "label_as_printed": "BLR-1(E), BLR-2(E), HWP-1(E), HWP-2(E), ET-1(E), WH-1(E)",
+   "description": "Existing boilers, hot water pumps, expansion tank, and water heater in Mechanical Room 38",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain",
+   "evidence": [
+    {
+     "x": 0.625,
+     "y": 0.606,
+     "what": "BLR-1(E)"
+    },
+    {
+     "x": 0.659,
+     "y": 0.606,
+     "what": "BLR-2(E)"
+    },
+    {
+     "x": 0.706,
+     "y": 0.58,
+     "what": "HWP-1(E)"
+    },
+    {
+     "x": 0.706,
+     "y": 0.639,
+     "what": "HWP-2(E)"
+    },
+    {
+     "x": 0.683,
+     "y": 0.581,
+     "what": "ET-1(E)"
+    },
+    {
+     "x": 0.748,
+     "y": 0.609,
+     "what": "WH-1(E)"
+    }
+   ],
+   "not_counted": "Schematic copies in View 1",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I35",
+   "label_as_printed": "(E) CW VOLUME TANK (80 GAL), (E) HHW VOLUME TANK (80 GAL)",
+   "description": "Existing 80-gallon chilled water and heating hot water volume tanks",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain",
+   "evidence": [
+    {
+     "x": 0.618,
+     "y": 0.273,
+     "what": "(E) CW VOLUME TANK (80 GAL)"
+    },
+    {
+     "x": 0.618,
+     "y": 0.282,
+     "what": "(E) HHW VOLUME TANK (80 GAL)"
+    }
+   ],
+   "not_counted": "Schematic copies in View 1",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I36",
+   "label_as_printed": "(E) DDC CABINET",
+   "description": "Existing DDC control cabinets in Mechanical Room 38",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain",
+   "evidence": [
+    {
+     "x": 0.512,
+     "y": 0.546,
+     "what": "(E) DDC CABINET on west wall in View 2"
+    },
+    {
+     "x": 0.701,
+     "y": 0.32,
+     "what": "(E) DDC CABINET on north wall in View 2"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  }
+ ],
+ "raw": null
+}

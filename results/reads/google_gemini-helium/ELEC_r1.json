@@ -1,0 +1,583 @@
+{
+ "sheet_id": "ELEC",
+ "model": "google/gemini-helium",
+ "read": 1,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.129276,
+ "secs": 80.5,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "W2",
+   "description": "Linear luminaire type W2 (per E600 lighting fixture schedule; exact description not on this sheet)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 32,
+   "quantity_range": [
+    32,
+    32
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Drawn bold inside Keynote 2 dashed work areas (connect to existing lighting circuit, extend as needed, provide new controls)",
+   "evidence": [
+    {
+     "x": 0.39,
+     "y": 0.288,
+     "what": "Office 4 (108) north row W2"
+    },
+    {
+     "x": 0.416,
+     "y": 0.288,
+     "what": "Office 4 (108) north row W2"
+    },
+    {
+     "x": 0.439,
+     "y": 0.288,
+     "what": "Office 4 (108) north row W2"
+    },
+    {
+     "x": 0.474,
+     "y": 0.288,
+     "what": "Office 3 (107) north row W2"
+    },
+    {
+     "x": 0.56,
+     "y": 0.288,
+     "what": "Office 2 (106) north row W2"
+    },
+    {
+     "x": 0.644,
+     "y": 0.29,
+     "what": "Office 1 (105) north row W2"
+    },
+    {
+     "x": 0.725,
+     "y": 0.29,
+     "what": "Office 1 (105) north row W2"
+    },
+    {
+     "x": 0.718,
+     "y": 0.595,
+     "what": "Office 5 (121) east row W2"
+    },
+    {
+     "x": 0.684,
+     "y": 0.636,
+     "what": "Office 5 (121) middle row W2"
+    },
+    {
+     "x": 0.718,
+     "y": 0.761,
+     "what": "SE corridor/area south W2"
+    }
+   ],
+   "not_counted": "Duplicate text-layer entries at identical coordinates (CAD double-printed tags)",
+   "confidence": "high",
+   "notes": "Breakdown: Office 108 = 6, Office 107 = 6, Office 106 = 6, Office 105 = 8, Office 121 = 5, SE corridor/area = 1. Total = 32."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "W2E",
+   "description": "Emergency linear luminaire type W2E (per E600 lighting fixture schedule; drawn with diagonal hatch)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Drawn bold inside Keynote 2 dashed work area",
+   "evidence": [
+    {
+     "x": 0.684,
+     "y": 0.595,
+     "what": "Office 5 (121) NW luminaire W2E"
+    },
+    {
+     "x": 0.719,
+     "y": 0.72,
+     "what": "SE corridor/area north luminaire W2E"
+    }
+   ],
+   "not_counted": "Duplicate text-layer entries at identical coordinates",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "D1",
+   "description": "Small circular recessed luminaire type D1 (solid dot symbol; exact spec per E600)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Inside Keynote 3 bold dashed work area along east exterior walkway/canopy",
+   "evidence": [
+    {
+     "x": 0.729,
+     "y": 0.416,
+     "what": "East canopy north D1"
+    },
+    {
+     "x": 0.729,
+     "y": 0.482,
+     "what": "East canopy middle D1"
+    }
+   ],
+   "not_counted": "Duplicate text-layer entries at identical coordinates",
+   "confidence": "high",
+   "notes": "Keynote 3: connect to existing lighting circuit and existing controls serving this area."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "D1E",
+   "description": "Small circular emergency luminaire type D1E (solid dot symbol; exact spec per E600)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Inside Keynote 3 bold dashed work area along east exterior walkway/canopy",
+   "evidence": [
+    {
+     "x": 0.73,
+     "y": 0.549,
+     "what": "East canopy south D1E"
+    }
+   ],
+   "not_counted": "Duplicate text-layer entry at identical coordinate; open-circle D1E south of Kitchen 118 recorded separately as I5",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "D1E",
+   "description": "Open-circle luminaire symbol labeled D1E at south exterior porch of Kitchen 118 (exact spec per E600)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Outside all bold dashed keynote boundaries and drawn as an open circle without filled dot; verify if existing to remain or new work",
+   "evidence": [
+    {
+     "x": 0.529,
+     "y": 0.82,
+     "what": "South porch of Kitchen 118 open-circle D1E"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "OC",
+   "description": "Ceiling-mounted occupancy/control sensor symbol (circle with 'OC'; exact spec per E000/E600)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Drawn bold inside Keynote 2 dashed work areas (provide new controls as shown)",
+   "evidence": [
+    {
+     "x": 0.411,
+     "y": 0.322,
+     "what": "Office 4 (108) OC"
+    },
+    {
+     "x": 0.495,
+     "y": 0.322,
+     "what": "Office 3 (107) OC"
+    },
+    {
+     "x": 0.581,
+     "y": 0.322,
+     "what": "Office 2 (106) OC"
+    },
+    {
+     "x": 0.684,
+     "y": 0.322,
+     "what": "Office 1 (105) OC"
+    },
+    {
+     "x": 0.697,
+     "y": 0.644,
+     "what": "Office 5 (121) OC"
+    },
+    {
+     "x": 0.714,
+     "y": 0.75,
+     "what": "SE corridor/area OC"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "LS",
+   "description": "Daylight/light sensor symbol (circle with 'LS' inside DAYLIGHT ZONE; exact spec per E000/E600)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Drawn bold inside Keynote 2 dashed work area in Office 5 (121)",
+   "evidence": [
+    {
+     "x": 0.705,
+     "y": 0.674,
+     "what": "Office 5 (121) LS inside DAYLIGHT ZONE"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "2B",
+   "description": "Wall-mounted 2-button lighting control station/switch (square box with '2B'; exact spec per E000/E600)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Drawn bold inside Keynote 2 dashed work areas",
+   "evidence": [
+    {
+     "x": 0.395,
+     "y": 0.374,
+     "what": "Office 4 (108) south wall 2B"
+    },
+    {
+     "x": 0.453,
+     "y": 0.374,
+     "what": "Office 3 (107) south wall 2B"
+    },
+    {
+     "x": 0.536,
+     "y": 0.374,
+     "what": "Office 2 (106) south wall 2B"
+    },
+    {
+     "x": 0.622,
+     "y": 0.374,
+     "what": "Office 1 (105) south wall 2B"
+    },
+    {
+     "x": 0.662,
+     "y": 0.617,
+     "what": "Office 5 (121) west wall north door 2B"
+    },
+    {
+     "x": 0.662,
+     "y": 0.696,
+     "what": "Office 5 (121) west wall south door 2B"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "{LD6}",
+   "description": "Lighting control zone/sequence tag '{LD6}' (definition on sheet E600)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Inside Keynote 2 dashed work areas (Offices 105-108)",
+   "evidence": [
+    {
+     "x": 0.433,
+     "y": 0.323,
+     "what": "Office 4 (108) {LD6}"
+    },
+    {
+     "x": 0.517,
+     "y": 0.323,
+     "what": "Office 3 (107) {LD6}"
+    },
+    {
+     "x": 0.605,
+     "y": 0.323,
+     "what": "Office 2 (106) {LD6}"
+    },
+    {
+     "x": 0.667,
+     "y": 0.323,
+     "what": "Office 1 (105) {LD6}"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Verify hardware components (e.g., power pack / relay / dimmer) associated with {LD6} on sheet E600."
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "{LD6D}",
+   "description": "Lighting control zone/sequence tag '{LD6D}' (definition on sheet E600)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Inside Keynote 2 dashed work area in Office 5 (121)",
+   "evidence": [
+    {
+     "x": 0.687,
+     "y": 0.611,
+     "what": "Office 5 (121) {LD6D}"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Verify hardware components (e.g., daylight dimming controller/power pack) associated with {LD6D} on sheet E600."
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "S3",
+   "description": "3-way toggle switch (4 at Assembly 112 per Keynote 4; 1 at Storage 113 per Keynote 5)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 5,
+   "quantity_range": [
+    5,
+    5
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Called out by Keynotes 4 and 5",
+   "evidence": [
+    {
+     "x": 0.35,
+     "y": 0.555,
+     "what": "Assembly 112 west wall S3 (Keynote 4)"
+    },
+    {
+     "x": 0.35,
+     "y": 0.558,
+     "what": "Assembly 112 west wall S3 (Keynote 4)"
+    },
+    {
+     "x": 0.652,
+     "y": 0.536,
+     "what": "Assembly 112 east wall S3 (Keynote 4)"
+    },
+    {
+     "x": 0.652,
+     "y": 0.54,
+     "what": "Assembly 112 east wall S3 (Keynote 4)"
+    },
+    {
+     "x": 0.329,
+     "y": 0.631,
+     "what": "Storage 113 south wall S3 (Keynote 5)"
+    }
+   ],
+   "not_counted": "Thin gray existing S3 switches in Office 116/117",
+   "confidence": "high",
+   "notes": "At Assembly 112 west wall (Keynote 4), there is also an un-subscripted bold 'S' above the two S3 switches; see unresolved."
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "S4",
+   "description": "4-way toggle switch (Assembly 112 south wall per Keynote 4)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Called out by Keynote 4",
+   "evidence": [
+    {
+     "x": 0.53,
+     "y": 0.693,
+     "what": "Assembly 112 south wall S4 (Keynote 4)"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "KEYNOTE 4 LOCKOUT",
+   "description": "Wall switch lockout (basis of design: Brady 065392) for new 3-way/4-way toggle switches per Keynote 4",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 5,
+   "quantity_range": [
+    5,
+    6
+   ],
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Required by Keynote 4 text (not drawn as separate symbol)",
+   "evidence": [
+    {
+     "x": 0.356,
+     "y": 0.561,
+     "what": "Keynote 4 callout at Assembly 112 west wall"
+    },
+    {
+     "x": 0.645,
+     "y": 0.535,
+     "what": "Keynote 4 callout at Assembly 112 east wall"
+    },
+    {
+     "x": 0.529,
+     "y": 0.686,
+     "what": "Keynote 4 callout at Assembly 112 south wall"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Quantity matches the 5 new S3/S4 switches at Keynote 4 locations (range up to 6 if the un-subscripted bold 'S' at west wall also receives one)."
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "KEYNOTE 1",
+   "description": "Re-circuit existing luminaires in Assembly 112 to new switches (Keynote 4); 15 existing rectangular ceiling luminaires shown in thin gray",
+   "trade": "electrical",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Required by Keynote 1 callouts in Assembly 112",
+   "evidence": [
+    {
+     "x": 0.44,
+     "y": 0.493,
+     "what": "Keynote 1 callout in Assembly 112"
+    },
+    {
+     "x": 0.564,
+     "y": 0.493,
+     "what": "Keynote 1 callout in Assembly 112"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Conduit/conductor lengths cannot be scaled accurately without circuit routing."
+  },
+  {
+   "item_id": "I15",
+   "label_as_printed": "PANEL A, PANEL B, PANEL C, PANEL D, ATS, GCC",
+   "description": "Existing electrical panels, automatic transfer switch (ATS), and generator/control cabinet (GCC) shown for reference",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing equipment drawn in light gray for reference only",
+   "evidence": [
+    {
+     "x": 0.353,
+     "y": 0.674,
+     "what": "PANEL A in Elect./Data 114"
+    },
+    {
+     "x": 0.353,
+     "y": 0.683,
+     "what": "PANEL B in Elect./Data 114"
+    },
+    {
+     "x": 0.634,
+     "y": 0.681,
+     "what": "PANEL C at west side of Office 5 (121)"
+    },
+    {
+     "x": 0.236,
+     "y": 0.424,
+     "what": "PANEL D in Supply 111"
+    },
+    {
+     "x": 0.275,
+     "y": 0.686,
+     "what": "ATS in Elect./Data 114"
+    },
+    {
+     "x": 0.235,
+     "y": 0.732,
+     "what": "GCC west of Classroom 115"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  }
+ ],
+ "raw": null
+}

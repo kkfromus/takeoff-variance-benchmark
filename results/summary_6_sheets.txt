@@ -1,0 +1,7 @@
+model                          reads failed  matched  same-qty  row-swing  identical  empty  $/read  median s
+anthropic/claude-sonnet-5.5       18      0      71%       68%        16%        32%      0   0.126       31
+google/gemini-3.8-flash           18      0      71%       92%        75%        54%      2   0.036       53
+google/gemini-4-hydrogen          17      1      74%       76%        21%        40%      0   0.109       72
+google/gemini-4-neon              14      0      86%       91%        13%        65%      0   0.327      122
+google/gemini-helium              18      0      77%       84%        16%        54%      0   0.120       79
+openai/gpt-6.2-sol                18      0      91%       80%         9%        67%      0   0.141      131

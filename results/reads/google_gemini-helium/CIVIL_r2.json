@@ -1,0 +1,222 @@
+{
+ "sheet_id": "CIVIL",
+ "model": "google/gemini-helium",
+ "read": 2,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.050519,
+ "secs": 74.0,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "PROPOSED HEAVY DUTY CONCRETE PAVEMENT",
+   "description": "6.5\" Class A Portland Cement Concrete (4,000 PSI mix) pavement over yellow-shaded area (per Heavy Duty Concrete Pavement typical section detail)",
+   "trade": "civil/concrete",
+   "measure": "area",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "SF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.56,
+     "y": 0.558,
+     "what": "label 'PROPOSED HEAVY DUTY CONCRETE PAVEMENT' inside yellow-shaded proposed area"
+    },
+    {
+     "x": 0.565,
+     "y": 0.43,
+     "what": "north-central portion of yellow-shaded pavement area"
+    },
+    {
+     "x": 0.53,
+     "y": 0.675,
+     "what": "southern portion of yellow-shaded pavement area"
+    },
+    {
+     "x": 0.19,
+     "y": 0.28,
+     "what": "typical section detail 'HEAVY DUTY CONCRETE PAVEMENT' (6.5\" Class A PCC, 4,000 PSI)"
+    }
+   ],
+   "not_counted": "Typical section detail is not counted as an additional area",
+   "confidence": "medium",
+   "notes": "Exact area is not printed. Graphic scale bar on sheet is 1\" = 20' (0 to 40 ft); area must be measured from CAD/PDF for bid accuracy."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "4\" TYPE I ROLLED STONE BASE",
+   "description": "4\" thick Type I rolled stone base beneath proposed heavy duty concrete pavement (per typical section detail)",
+   "trade": "civil/earthwork",
+   "measure": "area",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "SF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.155,
+     "y": 0.26,
+     "what": "note '4\" TYPE I ROLLED STONE BASE' in typical pavement section"
+    },
+    {
+     "x": 0.56,
+     "y": 0.558,
+     "what": "proposed heavy duty concrete pavement area requiring base"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Same footprint as I1 (PROPOSED HEAVY DUTY CONCRETE PAVEMENT); area not printed."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "95% COMPACTED SUBGRADE",
+   "description": "Subgrade preparation compacted to 95% beneath proposed heavy duty concrete pavement (per typical section detail)",
+   "trade": "civil/earthwork",
+   "measure": "area",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "SF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.13,
+     "y": 0.27,
+     "what": "note '95% COMPACTED SUBGRADE' in typical pavement section"
+    },
+    {
+     "x": 0.56,
+     "y": 0.558,
+     "what": "proposed heavy duty concrete pavement area requiring compacted subgrade"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Same footprint as I1 (PROPOSED HEAVY DUTY CONCRETE PAVEMENT); area not printed."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "REMOVE CURB AND GUTTER",
+   "description": "Demolition/removal of existing curb and gutter along east and south edges of proposed heavy duty concrete pavement",
+   "trade": "civil/demolition",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.665,
+     "y": 0.397,
+     "what": "label 'REMOVE CURB AND GUTTER' with leader pointing to east edge of proposed pavement"
+    },
+    {
+     "x": 0.532,
+     "y": 0.761,
+     "what": "label 'REMOVE CURB AND GUTTER' with leader pointing to curved south edge of proposed pavement"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Two callout labels shown on the plan along the east and south perimeter; length is not printed and should be scaled from CAD/PDF."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "REMOVE FLUME",
+   "description": "Demolition/removal of existing drainage flume on east edge of proposed heavy duty concrete pavement",
+   "trade": "civil/demolition",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.641,
+     "y": 0.537,
+     "what": "label 'REMOVE FLUME' with leader pointing to flume at east edge of yellow area"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Single flume removal callout shown on plan. Dimensions of flume are not printed."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "TYPE A EXPANSION JOINT (DOWEL INTO EXISTING CONCRETE PAVEMENT)",
+   "description": "Doweling into existing concrete pavement per Type 'A' expansion joint detail (3/4\" dia smooth dowel 15\" long @ 12\" centers, expansion cap, joint sealer; drilled dowels epoxied per detail note)",
+   "trade": "civil/concrete",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.14,
+     "y": 0.08,
+     "what": "Note 1: 'CONTRACTOR SHALL DOWEL INTO EXISTING CONCRETE PAVEMENT PER TYPE \"A\" EXPANSION JOINT DETAIL BELOW'"
+    },
+    {
+     "x": 0.145,
+     "y": 0.375,
+     "what": "TYPE A EXPANSION JOINT detail"
+    },
+    {
+     "x": 0.215,
+     "y": 0.545,
+     "what": "note 'ALL DRILLED DOWEL BARS SHALL BE EXPOXIED.'"
+    }
+   ],
+   "not_counted": "Joints shown in typical JOINT LOCATION PLAN (not to scale) are not counted",
+   "confidence": "medium",
+   "notes": "Applies where proposed concrete pavement abuts existing concrete pavement; exact linear footage is not printed."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "PAVEMENT JOINT DETAILS (TYPES A, A ALTERNATE, BS, C, CS, D)",
+   "description": "Sawed, keyed, expansion, and construction joints for proposed heavy duty concrete pavement per typical pavement joint details and notes",
+   "trade": "civil/concrete",
+   "measure": "lump",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.17,
+     "y": 0.45,
+     "what": "typical joint details (Type A, C & CS, BS, D, A Alternate)"
+    },
+    {
+     "x": 0.17,
+     "y": 0.8,
+     "what": "typical JOINT LOCATION PLAN and notes 1-6"
+    }
+   ],
+   "not_counted": "Typical joint location plan diagram is not to scale and not counted as site instances",
+   "confidence": "low",
+   "notes": "Layout of joints on the actual site plan area is not drawn; quantity depends on final jointing layout."
+  }
+ ],
+ "raw": null
+}

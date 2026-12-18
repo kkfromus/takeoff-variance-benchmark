@@ -1,0 +1,783 @@
+{
+ "sheet_id": "FIRE",
+ "model": "google/gemini-4-hydrogen",
+ "read": 1,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.220404,
+ "secs": 122.3,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "S",
+   "description": "Smoke detector (replace existing)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 73,
+   "quantity_range": [
+    71,
+    75
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.25,
+     "y": 0.23,
+     "what": "smoke detector in Rm 219"
+    },
+    {
+     "x": 0.56,
+     "y": 0.16,
+     "what": "smoke detector in Rm 312"
+    },
+    {
+     "x": 0.2,
+     "y": 0.62,
+     "what": "smoke detector in Rm 121"
+    },
+    {
+     "x": 0.58,
+     "y": 0.43,
+     "what": "smoke detector in Corridor 326"
+    },
+    {
+     "x": 0.45,
+     "y": 0.72,
+     "what": "smoke detector in Vestibule 100"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "medium",
+   "notes": "Counted across all rooms and corridors in East Section."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "S SC",
+   "description": "Smoke detector with security cover (replace existing)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 16,
+   "quantity_range": [
+    15,
+    17
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.11,
+     "y": 0.11,
+     "what": "smoke detector w/ security cover in Rm 207"
+    },
+    {
+     "x": 0.19,
+     "y": 0.11,
+     "what": "smoke detector w/ security cover in Rm 207"
+    },
+    {
+     "x": 0.24,
+     "y": 0.27,
+     "what": "smoke detector w/ security cover in corridor"
+    },
+    {
+     "x": 0.2,
+     "y": 0.49,
+     "what": "smoke detector w/ security cover in Rm 205/corridor"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": "6 units in Rm 207/206, 10 units in corridors and patient rooms."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "H (hexagon)",
+   "description": "Heat detector (replace existing)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 11,
+   "quantity_range": [
+    10,
+    12
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.64,
+     "y": 0.17,
+     "what": "heat detector in Rm 315"
+    },
+    {
+     "x": 0.67,
+     "y": 0.28,
+     "what": "heat detector in Rm 321"
+    },
+    {
+     "x": 0.61,
+     "y": 0.5,
+     "what": "heat detector in Rm 334"
+    },
+    {
+     "x": 0.67,
+     "y": 0.51,
+     "what": "heat detector in Rm 333"
+    },
+    {
+     "x": 0.76,
+     "y": 0.55,
+     "what": "heat detector in Rm 329"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "H H (hexagon)",
+   "description": "Heat detector, high heat (replace existing)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.71,
+     "y": 0.49,
+     "what": "high heat detector in Rm 332"
+    },
+    {
+     "x": 0.71,
+     "y": 0.53,
+     "what": "high heat detector in Rm 332"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "D",
+   "description": "Duct smoke detector (remove and replace upstream of existing damper per Keynote 2)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 11,
+   "quantity_range": [
+    11,
+    13
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.62,
+     "y": 0.29,
+     "what": "duct smoke detector near Rm 322"
+    },
+    {
+     "x": 0.25,
+     "y": 0.52,
+     "what": "duct smoke detector near Rm 125"
+    },
+    {
+     "x": 0.43,
+     "y": 0.58,
+     "what": "duct smoke detector at Rm 139"
+    },
+    {
+     "x": 0.54,
+     "y": 0.46,
+     "what": "2 duct smoke detectors at Rm 173/337"
+    },
+    {
+     "x": 0.42,
+     "y": 0.72,
+     "what": "duct smoke detector at Rm 170"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "medium",
+   "notes": "11 explicit duct smoke symbols; Keynote 2 also appears at RTU-4/MAU-1 in Rm 320 where no D symbol is drawn."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "F K",
+   "description": "Key operated manual pull station at 48\" AFF (remove and replace in place per Keynote 1)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 25,
+   "quantity_range": [
+    24,
+    25
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.08,
+     "y": 0.21,
+     "what": "F K pull station at Rm 207"
+    },
+    {
+     "x": 0.29,
+     "y": 0.14,
+     "what": "F K pull station at Rm 221"
+    },
+    {
+     "x": 0.55,
+     "y": 0.14,
+     "what": "F K pull station at Rm 312"
+    },
+    {
+     "x": 0.41,
+     "y": 0.62,
+     "what": "F K pull station at Rm 143"
+    },
+    {
+     "x": 0.4,
+     "y": 0.72,
+     "what": "2 F K pull stations at Vestibule 100"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": "Cross-checked with 24 F/K pairs in PDF text layer."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "H (horn strobe)",
+   "description": "Horn strobe (80\" min., 96\" max. AFF; includes 6x 75cd, 3x 110cd, 2x WP weatherproof, 33x unlabeled)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 44,
+   "quantity_range": [
+    42,
+    46
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.22,
+     "y": 0.14,
+     "what": "horn strobe 110cd at Rm 216"
+    },
+    {
+     "x": 0.36,
+     "y": 0.06,
+     "what": "horn strobe WP at exterior 1000"
+    },
+    {
+     "x": 0.57,
+     "y": 0.14,
+     "what": "horn strobe 75cd at Rm 312"
+    },
+    {
+     "x": 0.4,
+     "y": 0.54,
+     "what": "horn strobe WP at exterior 137"
+    },
+    {
+     "x": 0.67,
+     "y": 0.53,
+     "what": "horn strobe 75cd at Rm 333"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "medium",
+   "notes": "Includes 2 weatherproof (WP) units at exterior doors 1000 and 137."
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "L",
+   "description": "Strobe only (80\" min., 96\" max. AFF; includes 6x 75cd, 3x 110cd, 31x unlabeled)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 40,
+   "quantity_range": [
+    38,
+    42
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.08,
+     "y": 0.08,
+     "what": "strobe 110cd in Rm 207"
+    },
+    {
+     "x": 0.28,
+     "y": 0.14,
+     "what": "2 strobes in Rm 221"
+    },
+    {
+     "x": 0.51,
+     "y": 0.26,
+     "what": "strobe 75cd in Rm 306"
+    },
+    {
+     "x": 0.21,
+     "y": 0.66,
+     "what": "strobe 75cd in Rm 121"
+    },
+    {
+     "x": 0.57,
+     "y": 0.69,
+     "what": "strobe 75cd in Rm 156"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "L SC",
+   "description": "Strobe only with security cover (80\" min., 96\" max. AFF; includes 1x 75cd)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 5,
+   "quantity_range": [
+    5,
+    5
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.24,
+     "y": 0.08,
+     "what": "strobe w/ security cover in Rm 217"
+    },
+    {
+     "x": 0.24,
+     "y": 0.13,
+     "what": "strobe w/ security cover in Rm 215"
+    },
+    {
+     "x": 0.24,
+     "y": 0.18,
+     "what": "strobe w/ security cover in Rm 212"
+    },
+    {
+     "x": 0.24,
+     "y": 0.22,
+     "what": "strobe w/ security cover in Rm 210"
+    },
+    {
+     "x": 0.25,
+     "y": 0.28,
+     "what": "strobe w/ security cover 75cd in Rm 209"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "Z",
+   "description": "Addressable initiating point / module (includes sprinkler flow switch modules per Keynote 5)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.68,
+     "y": 0.22,
+     "what": "addressable initiating point at Rm 320 / MAU-1"
+    },
+    {
+     "x": 0.42,
+     "y": 0.61,
+     "what": "4 addressable initiating points below FACP in Rm 143"
+    },
+    {
+     "x": 0.65,
+     "y": 0.56,
+     "what": "addressable initiating point at sprinkler riser in Rm 333"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "R",
+   "description": "Addressable relay point",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.25,
+     "y": 0.21,
+     "what": "addressable relay point in Rm 212"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "K",
+   "description": "Keypad (adjacent to Z at Rm 320 / MAU-1)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.69,
+     "y": 0.22,
+     "what": "K symbol next to Z at Rm 320 / MAU-1"
+    }
+   ],
+   "not_counted": "1 legend entry, F K pull station K labels",
+   "confidence": "medium",
+   "notes": "Symbol at Rm 320 appears as K in rounded/hexagonal outline next to Z."
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "FACP",
+   "description": "Fire alarm control panel (remove and replace per Keynote 3)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.42,
+     "y": 0.6,
+     "what": "FACP in Rm 143"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "FAAP",
+   "description": "Fire alarm annunciator (remove and replace per Keynote 3)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.42,
+     "y": 0.59,
+     "what": "FAAP above FACP in Rm 143"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I15",
+   "label_as_printed": "FAAP N",
+   "description": "Fire alarm annunciator (network annunciator, remove and replace per Keynote 3)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.46,
+     "y": 0.67,
+     "what": "FAAP N at Rm 145"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I16",
+   "label_as_printed": "NACPS",
+   "description": "Notification appliance circuit power supply (per Keynote 4)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.21,
+     "y": 0.42,
+     "what": "NACPS in Rm 204"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I17",
+   "label_as_printed": "PS",
+   "description": "Power supply",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.42,
+     "y": 0.63,
+     "what": "PS in Rm 143"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I18",
+   "label_as_printed": "DA",
+   "description": "Door annunciator",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.39,
+     "y": 0.63,
+     "what": "DA in Rm 134/135"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I19",
+   "label_as_printed": "M/L",
+   "description": "Magnetic door lock (coordinate disengagement upon fire alarm activation per Scope of Work)",
+   "trade": "fire_alarm",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Existing magnetic locks to be coordinated/interlocked with new fire alarm system per General Scope.",
+   "evidence": [
+    {
+     "x": 0.18,
+     "y": 0.51,
+     "what": "M/L at Corridor 200"
+    },
+    {
+     "x": 0.39,
+     "y": 0.72,
+     "what": "M/L at Vestibule 100"
+    }
+   ],
+   "not_counted": "1 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I20",
+   "label_as_printed": "T / W",
+   "description": "Existing sprinkler tamper / waterflow switches (reconnect to new addressable modules per Keynote 5)",
+   "trade": "fire_protection",
+   "measure": "count",
+   "quantity": 9,
+   "quantity_range": [
+    8,
+    10
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing sprinkler switches shown for reconnection to new addressable modules (Keynote 5).",
+   "evidence": [
+    {
+     "x": 0.66,
+     "y": 0.55,
+     "what": "cluster of T/W diamonds at sprinkler riser in Rm 333"
+    }
+   ],
+   "not_counted": "2 legend entries",
+   "confidence": "low",
+   "notes": "Cluster of ~9 small diamond symbols (T and W) next to Z module."
+  },
+  {
+   "item_id": "I21",
+   "label_as_printed": "EXISTING PANEL ERPI",
+   "description": "Existing panel ERPI in Rm 332",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing to remain / reference only.",
+   "evidence": [
+    {
+     "x": 0.72,
+     "y": 0.47,
+     "what": "EXISTING PANEL ERPI callout in Rm 332"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I22",
+   "label_as_printed": "",
+   "description": "Interlock existing air handling equipment to shutdown upon activation of fire alarm system (Keynote 6)",
+   "trade": "fire_alarm",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.79,
+     "y": 0.55,
+     "what": "Keynote 6 arrow to Mechanical Room"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I23",
+   "label_as_printed": "",
+   "description": "Listed fire alarm cable and conduit (rigid conduit in exposed/patient-accessible areas, plenum-rated cable in plenums) per General Note 1",
+   "trade": "fire_alarm",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.08,
+     "y": 0.45,
+     "what": "General Note 1"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "No cable/conduit runs drawn on plan; existing low-voltage wiring to be checked/repaired/replaced as required per Keynote 3."
+  }
+ ],
+ "raw": null
+}

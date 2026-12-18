@@ -1,0 +1,151 @@
+{
+ "sheet_id": "CIVIL",
+ "model": "google/gemini-4-hydrogen",
+ "read": 3,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.038864,
+ "secs": 64.6,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "PROPOSED HEAVY DUTY CONCRETE PAVEMENT",
+   "description": "Heavy duty concrete pavement: 6.5\" Class A Portland Cement Concrete (4,000 PSI mix) over 4\" Type I rolled stone base and 95% compacted subgrade (per detail)",
+   "trade": "civil",
+   "measure": "area",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "SF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.556,
+     "y": 0.553,
+     "what": "yellow shaded proposed pavement area and label"
+    },
+    {
+     "x": 0.19,
+     "y": 0.27,
+     "what": "HEAVY DUTY CONCRETE PAVEMENT section detail"
+    }
+   ],
+   "not_counted": "detail section on left side of sheet",
+   "confidence": "high",
+   "notes": "Area not printed; graphic scale bar (1\" = 20') is provided on sheet."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "REMOVE CURB AND GUTTER",
+   "description": "Demolition/removal of existing curb and gutter along east and south perimeter of proposed pavement",
+   "trade": "civil",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.63,
+     "y": 0.397,
+     "what": "REMOVE CURB AND GUTTER callout along east edge"
+    },
+    {
+     "x": 0.508,
+     "y": 0.735,
+     "what": "REMOVE CURB AND GUTTER callout along south edge"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Length not printed; measurable from graphic scale bar (1\" = 20')."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "REMOVE FLUME",
+   "description": "Demolition/removal of existing concrete drainage flume along east edge of proposed pavement",
+   "trade": "civil",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.616,
+     "y": 0.537,
+     "what": "REMOVE FLUME callout and leader to existing flume"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Single flume callout shown on plan."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "TYPE A EXPANSION JOINT",
+   "description": "Dowel into existing concrete pavement per Type A Expansion Joint detail (3/4\" dia smooth dowel 15\" long @ 12\" centers, expoxied, with joint sealer and expansion cap)",
+   "trade": "civil",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.14,
+     "y": 0.11,
+     "what": "Note 1 requiring contractor to dowel into existing concrete pavement per Type A detail"
+    },
+    {
+     "x": 0.125,
+     "y": 0.38,
+     "what": "TYPE A EXPANSION JOINT detail"
+    }
+   ],
+   "not_counted": "detail and joint location plan diagrams",
+   "confidence": "medium",
+   "notes": "Required by Note 1 along interface where proposed pavement abuts existing concrete pavement."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "PAVEMENT JOINT DETAILS",
+   "description": "Concrete pavement joints (Type C/CS sawed with #4 tie bars @ 30\" ctrs and joint sealer, Type BS keyed construction joint, Type D transverse construction joint) for proposed heavy duty concrete pavement",
+   "trade": "civil",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.15,
+     "y": 0.45,
+     "what": "Pavement joint cross-section details (Types A, C, CS, BS, D)"
+    },
+    {
+     "x": 0.15,
+     "y": 0.8,
+     "what": "Joint Location Plan and joint notes 1-6"
+    }
+   ],
+   "not_counted": "typical detail diagrams",
+   "confidence": "medium",
+   "notes": "Joint layout is not drawn on the site plan; quantities depend on slab panelization per Joint Location Plan notes (10' min, 12' max for 6\" slab, 15' max for 7\"+ slab)."
+  }
+ ],
+ "raw": null
+}

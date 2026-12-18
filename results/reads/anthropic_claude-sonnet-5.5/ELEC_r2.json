@@ -1,0 +1,270 @@
+{
+ "sheet_id": "ELEC",
+ "model": "anthropic/claude-sonnet-5.5",
+ "read": 2,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.118116,
+ "secs": 40.3,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "W2",
+   "description": "Linear lighting fixture type W2 (new, bold outline), in offices 105-108 and Office 5 (121)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 37,
+   "quantity_range": [
+    35,
+    39
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "new fixture in the work area, type per sheet E600",
+   "evidence": [
+    {
+     "x": 0.39,
+     "y": 0.288,
+     "what": "W2 row, office 108 (shaded)"
+    },
+    {
+     "x": 0.5,
+     "y": 0.288,
+     "what": "W2 row, office 107"
+    },
+    {
+     "x": 0.61,
+     "y": 0.29,
+     "what": "W2 row, office 106"
+    },
+    {
+     "x": 0.7,
+     "y": 0.29,
+     "what": "W2 row, office 105"
+    },
+    {
+     "x": 0.72,
+     "y": 0.595,
+     "what": "W2 in Office 5"
+    }
+   ],
+   "not_counted": "untagged grey ceiling fixtures; W2E counted separately",
+   "confidence": "medium",
+   "notes": "Count by room: 6 + 6 + 6 + 8 + 8 = 34 in the four offices (the 4 x 2 fixtures in the last office, the 3 x 2 in each of the others). Office 5 adds 6 W2, which gives 40 if the room counts are right. The text-layer W2 positions suggest 37, so the range is wide."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "W2E",
+   "description": "Linear fixture type W2E (emergency version, hatched), in Office 5",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "new fixture",
+   "evidence": [
+    {
+     "x": 0.684,
+     "y": 0.595,
+     "what": "W2E"
+    },
+    {
+     "x": 0.719,
+     "y": 0.72,
+     "what": "W2E"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "D1",
+   "description": "Downlight type D1 in the vestibule/corridor",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.729,
+     "y": 0.416,
+     "what": "D1"
+    },
+    {
+     "x": 0.729,
+     "y": 0.482,
+     "what": "D1"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "D1E",
+   "description": "Downlight type D1E (emergency): 1 in the corridor, 1 at the exterior door",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.73,
+     "y": 0.549,
+     "what": "D1E"
+    },
+    {
+     "x": 0.529,
+     "y": 0.82,
+     "what": "D1E at south door"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "The south-door D1E symbol is an open circle, which may differ from the filled symbol."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "OC",
+   "description": "Occupancy sensor (circle symbol labelled OC)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "new controls",
+   "evidence": [
+    {
+     "x": 0.411,
+     "y": 0.322,
+     "what": "OC"
+    },
+    {
+     "x": 0.495,
+     "y": 0.322,
+     "what": "OC"
+    },
+    {
+     "x": 0.581,
+     "y": 0.322,
+     "what": "OC"
+    },
+    {
+     "x": 0.684,
+     "y": 0.322,
+     "what": "OC"
+    },
+    {
+     "x": 0.697,
+     "y": 0.644,
+     "what": "OC"
+    },
+    {
+     "x": 0.714,
+     "y": 0.75,
+     "what": "OC"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "LS",
+   "description": "Light sensor (daylight), circle symbol labelled LS",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.705,
+     "y": 0.674,
+     "what": "LS"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "S (3 / 4)",
+   "description": "New toggle switches: 3-way/4-way with lockout (keynote 4) and 3-way (keynote 5); the S symbols carry a 3 or 4 subscript",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    3,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "keynotes 4 and 5 call for new switches",
+   "evidence": [
+    {
+     "x": 0.35,
+     "y": 0.557,
+     "what": "S, keynote 4"
+    },
+    {
+     "x": 0.33,
+     "y": 0.631,
+     "what": "S, keynote 5"
+    },
+    {
+     "x": 0.53,
+     "y": 0.693,
+     "what": "S, keynote 4"
+    },
+    {
+     "x": 0.65,
+     "y": 0.538,
+     "what": "S, keynote 4"
+    }
+   ],
+   "not_counted": "small grey S symbols (probably existing)",
+   "confidence": "low",
+   "notes": ""
+  }
+ ],
+ "raw": null
+}

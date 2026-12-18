@@ -1,0 +1,12 @@
+{
+ "sheet_id": "STRUCT",
+ "model": "google/gemini-3.8-flash",
+ "read": 3,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.022595,
+ "secs": 44.0,
+ "error": null,
+ "items": [],
+ "raw": null
+}

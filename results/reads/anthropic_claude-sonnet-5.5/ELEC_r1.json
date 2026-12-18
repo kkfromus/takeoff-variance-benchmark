@@ -1,0 +1,241 @@
+{
+ "sheet_id": "ELEC",
+ "model": "anthropic/claude-sonnet-5.5",
+ "read": 1,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.114686,
+ "secs": 25.3,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "W2",
+   "description": "Linear lighting fixture type W2 (new, per E600 schedule)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 40,
+   "quantity_range": [
+    38,
+    42
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Tagged W2 in the dashed renovation areas",
+   "evidence": [
+    {
+     "x": 0.39,
+     "y": 0.288,
+     "what": "north office row W2"
+    },
+    {
+     "x": 0.5,
+     "y": 0.29,
+     "what": "offices 107/108 W2"
+    },
+    {
+     "x": 0.71,
+     "y": 0.29,
+     "what": "office 105 W2"
+    },
+    {
+     "x": 0.72,
+     "y": 0.595,
+     "what": "office 121 W2"
+    },
+    {
+     "x": 0.69,
+     "y": 0.678,
+     "what": "office 121 W2"
+    }
+   ],
+   "not_counted": "W2 labels duplicated in the text layer; W2E fixtures counted separately",
+   "confidence": "medium",
+   "notes": "Offices 105-108 plus the first office: 6 each in 4 offices (24) and 6 more in the stippled office 109 area. Count is 3+3 per office, with 8 in office 105. Office 121 has 8 W2."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "W2E",
+   "description": "Linear fixture type W2E (emergency version of W2, hatched symbol)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "In the Office 121 renovation area",
+   "evidence": [
+    {
+     "x": 0.684,
+     "y": 0.595,
+     "what": "W2E"
+    },
+    {
+     "x": 0.719,
+     "y": 0.72,
+     "what": "W2E"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "OC",
+   "description": "Occupancy/vacancy sensor (OC)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.411,
+     "y": 0.322,
+     "what": "OC"
+    },
+    {
+     "x": 0.495,
+     "y": 0.322,
+     "what": "OC"
+    },
+    {
+     "x": 0.581,
+     "y": 0.322,
+     "what": "OC"
+    },
+    {
+     "x": 0.684,
+     "y": 0.322,
+     "what": "OC"
+    },
+    {
+     "x": 0.697,
+     "y": 0.644,
+     "what": "OC"
+    },
+    {
+     "x": 0.714,
+     "y": 0.75,
+     "what": "OC"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "LS",
+   "description": "Light sensor / daylight sensor (LS)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.705,
+     "y": 0.674,
+     "what": "LS"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "D1 / D1E",
+   "description": "Downlight type D1 (3 locations, one tagged D1E emergency) plus one D1E at the exterior door",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.729,
+     "y": 0.416,
+     "what": "D1"
+    },
+    {
+     "x": 0.729,
+     "y": 0.482,
+     "what": "D1"
+    },
+    {
+     "x": 0.73,
+     "y": 0.549,
+     "what": "D1E"
+    },
+    {
+     "x": 0.529,
+     "y": 0.82,
+     "what": "D1E exterior"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "2 D1 plus 2 D1E"
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "S / 3 / 4",
+   "description": "Wall switches, with 3-way/4-way toggle switches per keynotes 4 and 5; some with lockout",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Many S symbols are existing; the new ones cannot be separated",
+   "evidence": [
+    {
+     "x": 0.35,
+     "y": 0.555,
+     "what": "switch group"
+    },
+    {
+     "x": 0.53,
+     "y": 0.693,
+     "what": "keynote 4 switch"
+    },
+    {
+     "x": 0.329,
+     "y": 0.631,
+     "what": "keynote 5 switch"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": ""
+  }
+ ],
+ "raw": null
+}

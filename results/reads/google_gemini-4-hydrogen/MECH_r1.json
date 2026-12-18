@@ -1,0 +1,799 @@
+{
+ "sheet_id": "MECH",
+ "model": "google/gemini-4-hydrogen",
+ "read": 1,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.137061,
+ "secs": 67.5,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "MZU-1",
+   "description": "New multi-zone air handling unit (per keynote M01)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.665,
+     "y": 0.411,
+     "what": "MZU-1 unit and M01 keynote in Enlarged Mechanical Room plan"
+    }
+   ],
+   "not_counted": "View 1 outline inside 2/M102 callout, keynote M01 legend entry",
+   "confidence": "high",
+   "notes": "Includes reinstalling existing fire alarm devices per M01; refer to M501 for coil piping details."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "MZD-1",
+   "description": "Multi-zone damper assembly on MZU-1",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.663,
+     "y": 0.459,
+     "what": "MZD-1 tag pointing to zone damper section of MZU-1"
+    }
+   ],
+   "not_counted": "View 1 outline inside 2/M102 callout",
+   "confidence": "high",
+   "notes": "May be factory-furnished with MZU-1; verify against equipment schedule."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "CH-1",
+   "description": "New chiller installed on existing concrete pad and connected to existing stubouts (per keynote M03)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.269,
+     "y": 0.223,
+     "what": "CH-1 chiller and M03 keynote on concrete pad"
+    }
+   ],
+   "not_counted": "Keynote M03 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "CWP-1, CWP-2",
+   "description": "New chilled water pumps (CWP-1 stacked above CWP-2 per keynote M12)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.712,
+     "y": 0.394,
+     "what": "CWP-1 pump symbol and tag"
+    },
+    {
+     "x": 0.711,
+     "y": 0.403,
+     "what": "CWP-2 pump symbol and tag"
+    }
+   ],
+   "not_counted": "Keynote M12 legend entry",
+   "confidence": "high",
+   "notes": "Shown side-by-side for clarity; CWP-1 stacked above CWP-2."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "M13",
+   "description": "New chilled water expansion tank mounted tight to structure above",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.776,
+     "y": 0.405,
+     "what": "Dashed tank outline with keynote M13"
+    }
+   ],
+   "not_counted": "Keynote M13 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "SF-1 VFD",
+   "description": "Supply fan variable frequency drive",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.529,
+     "y": 0.526,
+     "what": "SF-1 VFD wall-mounted enclosure"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "M05",
+   "description": "New transition/mixing box with 12\"x24\" access door (48\"x48\" OA intake, 40\"x24\" RA opening, 67\"x67\" outlet)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.551,
+     "y": 0.449,
+     "what": "Transition/mixing box with M05 keynote"
+    }
+   ],
+   "not_counted": "Keynote M05 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "M",
+   "description": "New 48\"x48\" outside air control damper with motor actuator (per keynote M01)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.542,
+     "y": 0.506,
+     "what": "Motorized damper symbol M at outside air intake"
+    }
+   ],
+   "not_counted": "Keynote M01 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "M",
+   "description": "New 40\"x24\" return air control damper with motor actuator (per keynote M01)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.559,
+     "y": 0.466,
+     "what": "Motorized damper symbol M at return air duct"
+    }
+   ],
+   "not_counted": "Keynote M01 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "M04",
+   "description": "Enlarge existing outside air opening to 48\"x48\" within existing 80\"x54\" louver and seal airtight",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.533,
+     "y": 0.425,
+     "what": "Keynote M04 at outside air louver"
+    }
+   ],
+   "not_counted": "Keynote M04 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "CCV",
+   "description": "Cooling coil control valve",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.66,
+     "y": 0.493,
+     "what": "CCV control valve symbol and tag"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "RHCV",
+   "description": "Reheat coil control valve",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.702,
+     "y": 0.512,
+     "what": "RHCV control valve symbol and tag"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "PHCV",
+   "description": "Preheat coil control valve",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.603,
+     "y": 0.524,
+     "what": "PHCV control valve symbol and tag"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "T / M08",
+   "description": "New zone temperature sensor (Zones Z1 through Z9)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 9,
+   "quantity_range": [
+    9,
+    9
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.163,
+     "y": 0.697,
+     "what": "T (Z1) M08 in Instrument Area 5"
+    },
+    {
+     "x": 0.157,
+     "y": 0.697,
+     "what": "T (Z2) M08 in Crime Lab 6"
+    },
+    {
+     "x": 0.128,
+     "y": 0.854,
+     "what": "T (Z3) M08 in Reception 16"
+    },
+    {
+     "x": 0.256,
+     "y": 0.78,
+     "what": "T (Z4) M08 in Waiting Area 3"
+    },
+    {
+     "x": 0.302,
+     "y": 0.855,
+     "what": "T (Z5) M08 in Reception 18"
+    },
+    {
+     "x": 0.301,
+     "y": 0.558,
+     "what": "T (Z6) M08 in Meeting Room 51"
+    },
+    {
+     "x": 0.332,
+     "y": 0.494,
+     "what": "T (Z7) M08 in Observation 43 / Corridor 41"
+    },
+    {
+     "x": 0.445,
+     "y": 0.69,
+     "what": "T (Z8) M08 in Break Room 50 / Office 31"
+    },
+    {
+     "x": 0.42,
+     "y": 0.732,
+     "what": "T (Z9) M08 in Break Room 50 / Corridor 54"
+    }
+   ],
+   "not_counted": "Keynote M08 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I15",
+   "label_as_printed": "A / 1000",
+   "description": "New supply air diffuser type A, 1000 CFM",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.121,
+     "y": 0.613,
+     "what": "Diffuser A / 1000 in Crime Lab 6"
+    },
+    {
+     "x": 0.198,
+     "y": 0.613,
+     "what": "Diffuser A / 1000 in Instrument Area 5"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I16",
+   "label_as_printed": "14\"\u00d8 SA",
+   "description": "New 14\" diameter spiral supply air duct (per keynote M06, including wall infill with gyp board and paint)",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": 20,
+   "quantity_range": [
+    18,
+    22
+   ],
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.139,
+     "y": 0.604,
+     "what": "Left branch 14\"\u00d8 SA spiral duct"
+    },
+    {
+     "x": 0.175,
+     "y": 0.604,
+     "what": "Right branch 14\"\u00d8 SA spiral duct with M06"
+    }
+   ],
+   "not_counted": "Keynote M06 legend entry",
+   "confidence": "medium",
+   "notes": "Measured from 1/8\"=1'-0\" graphic scale (~20 LF total across Crime Lab 6 and Instrument Area 5)."
+  },
+  {
+   "item_id": "I17",
+   "label_as_printed": "S / M07",
+   "description": "Install salvaged DP sensing plate in ceiling and re-route new tubing to DP-1 and DP-3 high side sensing ports",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.212,
+     "y": 0.832,
+     "what": "S symbol with M07 keynote in Corridor 12"
+    }
+   ],
+   "not_counted": "Keynote M07 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I18",
+   "label_as_printed": "M11",
+   "description": "Patch gyp ceiling and paint to match existing",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.259,
+     "y": 0.822,
+     "what": "Keynote M11 near Toilet 11 / Vestibule 1"
+    }
+   ],
+   "not_counted": "Keynote M11 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I19",
+   "label_as_printed": "M10 (Balance Dampers)",
+   "description": "New 14\"x12\" balance dampers in attic zone supply ducts (base bid quantity per keynote M10)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.727,
+     "y": 0.433,
+     "what": "Keynote M10 on MZU-1 supply side"
+    },
+    {
+     "x": 0.635,
+     "y": 0.187,
+     "what": "Keynote M10 text: base bid to include four (4) new 14\"x12\" balance dampers"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Keynote M10 also requires identification labels for all nine (9) zone supply duct balance dampers in attic space above."
+  },
+  {
+   "item_id": "I20",
+   "label_as_printed": "M10 (Balance Damper Labels)",
+   "description": "Identification labels for balance dampers in each of nine (9) zone supply ducts in attic space above",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 9,
+   "quantity_range": [
+    9,
+    9
+   ],
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.727,
+     "y": 0.433,
+     "what": "Keynote M10 callout"
+    },
+    {
+     "x": 0.712,
+     "y": 0.175,
+     "what": "Keynote M10 text specifying 9 zone supply duct balance damper labels"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I21",
+   "label_as_printed": "M09",
+   "description": "Condensate drain line routed from MZU-1 to existing floor drain",
+   "trade": "mechanical",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.642,
+     "y": 0.513,
+     "what": "Condensate line and floor drain with keynote M09"
+    }
+   ],
+   "not_counted": "Keynote M09 legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I22",
+   "label_as_printed": "CHS / CHR / HWS / HWR",
+   "description": "New hydronic piping in Mechanical Room (2-1/2\" CHS/CHR/HWS/HWR, 2\" HWR, 1-1/2\" HWS/HWR, 1-1/4\" HWS/HWR, 3/4\" CHR) and reconnection to existing make-up RPZ backflow preventor",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.678,
+     "y": 0.559,
+     "what": "2-1/2\" CHS and HWS piping"
+    },
+    {
+     "x": 0.621,
+     "y": 0.419,
+     "what": "2-1/2\" HWR piping"
+    },
+    {
+     "x": 0.768,
+     "y": 0.446,
+     "what": "3/4\" CHR piping"
+    },
+    {
+     "x": 0.798,
+     "y": 0.477,
+     "what": "Reconnect to existing make-up RPZ backflow preventor"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Diagrammatic offsets and vertical risers (stacked CWP-1/CWP-2, coil piping details on M501) prevent exact linear takeoff from plan alone."
+  },
+  {
+   "item_id": "I23",
+   "label_as_printed": "BLR-1(E), BLR-2(E), HWP-1(E), HWP-2(E), ET-1(E), WH-1(E), (E) CW VOLUME TANK, (E) HHW VOLUME TANK, (E) DDC CABINET",
+   "description": "Existing mechanical room equipment to remain",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 10,
+   "quantity_range": [
+    10,
+    10
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain",
+   "evidence": [
+    {
+     "x": 0.625,
+     "y": 0.606,
+     "what": "BLR-1(E)"
+    },
+    {
+     "x": 0.659,
+     "y": 0.606,
+     "what": "BLR-2(E)"
+    },
+    {
+     "x": 0.706,
+     "y": 0.58,
+     "what": "HWP-1(E)"
+    },
+    {
+     "x": 0.706,
+     "y": 0.639,
+     "what": "HWP-2(E)"
+    },
+    {
+     "x": 0.683,
+     "y": 0.581,
+     "what": "ET-1(E)"
+    },
+    {
+     "x": 0.748,
+     "y": 0.609,
+     "what": "WH-1(E)"
+    },
+    {
+     "x": 0.618,
+     "y": 0.273,
+     "what": "(E) CW VOLUME TANK (80 GAL)"
+    },
+    {
+     "x": 0.618,
+     "y": 0.282,
+     "what": "(E) HHW VOLUME TANK (80 GAL)"
+    },
+    {
+     "x": 0.519,
+     "y": 0.546,
+     "what": "(E) DDC CABINET"
+    },
+    {
+     "x": 0.709,
+     "y": 0.32,
+     "what": "(E) DDC CABINET"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I24",
+   "label_as_printed": "AC-2(E), AC-3, CU-1(E), CU-2(E), H-1(E), H-2(E), H-3(E), RF-1(E), EF-1.1(E), EF-2.1(E), XEF-1(E) to XEF-9",
+   "description": "Existing HVAC units, fans, ductwork, and diffusers on First Floor Plan to remain",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 19,
+   "quantity_range": [
+    19,
+    19
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain",
+   "evidence": [
+    {
+     "x": 0.153,
+     "y": 0.639,
+     "what": "AC-2(E)"
+    },
+    {
+     "x": 0.375,
+     "y": 0.286,
+     "what": "AC-3 (greyed out existing)"
+    },
+    {
+     "x": 0.19,
+     "y": 0.593,
+     "what": "CU-1(E)"
+    },
+    {
+     "x": 0.155,
+     "y": 0.586,
+     "what": "CU-2(E)"
+    },
+    {
+     "x": 0.084,
+     "y": 0.618,
+     "what": "H-1(E)"
+    },
+    {
+     "x": 0.409,
+     "y": 0.538,
+     "what": "RF-1(E)"
+    },
+    {
+     "x": 0.11,
+     "y": 0.829,
+     "what": "EF-1.1(E)"
+    },
+    {
+     "x": 0.37,
+     "y": 0.304,
+     "what": "EF-2.1(E)"
+    },
+    {
+     "x": 0.204,
+     "y": 0.806,
+     "what": "XEF-9 (greyed out existing)"
+    }
+   ],
+   "not_counted": "Existing (E) ductwork and existing greyed-out diffusers",
+   "confidence": "high",
+   "notes": "Counted 19 existing tagged equipment items (AC-2(E), AC-3, CU-1(E), CU-2(E), H-1(E), H-2(E), H-3(E), RF-1(E), EF-1.1(E), EF-2.1(E), XEF-1(E) through XEF-9)."
+  }
+ ],
+ "raw": null
+}

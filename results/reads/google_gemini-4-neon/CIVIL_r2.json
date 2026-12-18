@@ -1,0 +1,205 @@
+{
+ "sheet_id": "CIVIL",
+ "model": "google/gemini-4-neon",
+ "read": 2,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.158009,
+ "secs": 108.2,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "PROPOSED HEAVY DUTY CONCRETE PAVEMENT",
+   "description": "Heavy duty concrete pavement section per detail: 6.5\" Class A Portland cement concrete (4,000 PSI mix) over 4\" Type I rolled stone base on 95% compacted subgrade",
+   "trade": "civil",
+   "measure": "area",
+   "quantity": 13800,
+   "quantity_range": [
+    12800,
+    14800
+   ],
+   "unit": "SF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.565,
+     "y": 0.555,
+     "what": "PROPOSED HEAVY DUTY CONCRETE PAVEMENT label inside yellow shaded area"
+    },
+    {
+     "x": 0.193,
+     "y": 0.256,
+     "what": "HEAVY DUTY CONCRETE PAVEMENT section detail"
+    }
+   ],
+   "not_counted": "1 pavement section detail on left side of sheet",
+   "confidence": "medium",
+   "notes": "No area printed on sheet; area (~13,800 SF / ~1,533 SY) measured from shaded plan polygon using the 1\"=20' graphic scale bar."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "REMOVE CURB AND GUTTER",
+   "description": "Demolition/removal of existing concrete curb and gutter along east and south perimeter of proposed concrete pavement",
+   "trade": "civil",
+   "measure": "length",
+   "quantity": 255,
+   "quantity_range": [
+    230,
+    280
+   ],
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.644,
+     "y": 0.402,
+     "what": "REMOVE CURB AND GUTTER callout pointing to east perimeter curb"
+    },
+    {
+     "x": 0.515,
+     "y": 0.733,
+     "what": "REMOVE CURB AND GUTTER callout pointing to south curved perimeter curb"
+    }
+   ],
+   "not_counted": "none",
+   "confidence": "medium",
+   "notes": "No length printed on sheet; scaled along east (~153 LF) and south (~102 LF) curb lines using 1\"=20' graphic scale. Exact termination points at north and west ends are not dimensioned."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "REMOVE FLUME",
+   "description": "Demolition/removal of existing concrete drainage flume along east edge of proposed pavement",
+   "trade": "civil",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.623,
+     "y": 0.536,
+     "what": "REMOVE FLUME callout arrow at east curb line"
+    }
+   ],
+   "not_counted": "none",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "TYPE A EXPANSION JOINT",
+   "description": "Dowel into existing concrete pavement per Type 'A' Expansion Joint detail: 3/4\" dia. smooth dowel 15\" long @ 12\" O.C. (all drilled dowel bars epoxied), expansion cap (1\" min.), lubricated end, joint sealer",
+   "trade": "civil",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.145,
+     "y": 0.09,
+     "what": "Note 1: Contractor shall dowel into existing concrete pavement per Type 'A' expansion joint detail below"
+    },
+    {
+     "x": 0.135,
+     "y": 0.375,
+     "what": "TYPE A EXPANSION JOINT detail"
+    },
+    {
+     "x": 0.23,
+     "y": 0.562,
+     "what": "Note: All drilled dowel bars shall be epoxied"
+    }
+   ],
+   "not_counted": "1 detail and 1 typical joint location plan callout",
+   "confidence": "low",
+   "notes": "Exact linear extent of interface with existing concrete pavement to be doweled is not explicitly delineated on plan (west/northwest interface is ~285 LF; full perimeter abutting existing pavement/curb is ~540 LF)."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "PAVEMENT JOINT DETAILS",
+   "description": "Pavement contraction and construction joints per details and notes: Type C & CS sawed joints (with #4 tie bars 30\" long @ 30\" O.C. for Type CS), Type BS keyed construction joints, Type D transverse construction joints, filled with bituminous/joint sealer (10' min., 12' max. spacing for 6\" slab, 15' max. for 7\"+ slab)",
+   "trade": "civil",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.235,
+     "y": 0.375,
+     "what": "TYPE C & CS SAWED joint detail"
+    },
+    {
+     "x": 0.13,
+     "y": 0.48,
+     "what": "TYPE BS KEYED CONSTRUCTION JOINT detail"
+    },
+    {
+     "x": 0.235,
+     "y": 0.48,
+     "what": "TYPE D TRANSVERSE CONSTRUCTION JOINT detail"
+    },
+    {
+     "x": 0.175,
+     "y": 0.8,
+     "what": "JOINT LOCATION PLAN and notes 1-6"
+    }
+   ],
+   "not_counted": "typical detail drawings and schematic joint location plan",
+   "confidence": "medium",
+   "notes": "Joint layout is not drawn on the site plan; total linear footage of sawed and construction joints depends on final panel layout for the ~13,800 SF slab."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "678 / 680 / 683",
+   "description": "Site grading and earthwork/excavation to achieve proposed pavement subgrade and finished contours (678 through 683) within proposed pavement area",
+   "trade": "civil",
+   "measure": "lump",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.61,
+     "y": 0.382,
+     "what": "Proposed contour 678"
+    },
+    {
+     "x": 0.55,
+     "y": 0.522,
+     "what": "Proposed contour 680"
+    },
+    {
+     "x": 0.531,
+     "y": 0.71,
+     "what": "Proposed contour 683"
+    }
+   ],
+   "not_counted": "existing dashed contours outside proposed pavement area",
+   "confidence": "low",
+   "notes": "Proposed contours are shown across the ~13,800 SF pavement area, but no earthwork cut/fill quantities are stated on this sheet."
+  }
+ ],
+ "raw": null
+}

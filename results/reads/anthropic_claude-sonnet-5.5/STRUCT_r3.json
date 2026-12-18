@@ -1,0 +1,268 @@
+{
+ "sheet_id": "STRUCT",
+ "model": "anthropic/claude-sonnet-5.5",
+ "read": 3,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.128598,
+ "secs": 20.4,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "HP12x53 PILE",
+   "description": "Steel H-pile HP12x53 under end bent 1, cut off at elev. 527.80",
+   "trade": "structural/foundations",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    3,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.142,
+     "y": 0.28,
+     "what": "pile at left"
+    },
+    {
+     "x": 0.228,
+     "y": 0.28,
+     "what": "pile at centre"
+    },
+    {
+     "x": 0.314,
+     "y": 0.28,
+     "what": "pile at right"
+    }
+   ],
+   "not_counted": "piles in sections A-A, B-B and C-C, which repeat the elevation",
+   "confidence": "medium",
+   "notes": "Pile length is not given on this sheet."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "END BENT 1 backwall/beam",
+   "description": "Concrete end bent cap and backwall, 14'-8\" long, 3'-0\" wide beam, 3'-0\" backwall above, 9\" corbel",
+   "trade": "concrete",
+   "measure": "length",
+   "quantity": 14.67,
+   "quantity_range": [
+    14.67,
+    14.67
+   ],
+   "unit": "FT",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.227,
+     "y": 0.072,
+     "what": "14'-8\" overall dimension"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Volume can be computed from the section dimensions."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "15-#5V1 & 15-#5U3",
+   "description": "Backwall vertical bars #5V1 and #5U3 at 12\" spacing, 15 each",
+   "trade": "reinforcing",
+   "measure": "count",
+   "quantity": 30,
+   "quantity_range": [
+    30,
+    30
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.227,
+     "y": 0.09,
+     "what": "callout"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "15 of each mark. Bar lengths are not scheduled."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "4-#6H1",
+   "description": "Longitudinal bars #6H1, 4 top and 4 bottom per the sections",
+   "trade": "reinforcing",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.093,
+     "y": 0.344,
+     "what": "callout"
+    },
+    {
+     "x": 0.112,
+     "y": 0.184,
+     "what": "callout"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": "Each bar runs the full cap length."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "#5H2 / 5-#5H3 / #5H7 / #5U1 / #5U4 / #5U5 / #4U2",
+   "description": "Other end bent bars, shown by mark only",
+   "trade": "reinforcing",
+   "measure": "lump",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LS",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.06,
+     "y": 0.25,
+     "what": "3-#5H2 EF"
+    },
+    {
+     "x": 0.214,
+     "y": 0.19,
+     "what": "5-#5H3 EF"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": "No schedule on this sheet."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "Wing wall reinforcing",
+   "description": "Wing wall bars: 2-#8H6, 6-#6H5 EF, 7-#6F1, 10-#6V2 at 12\" each face, 1-#6V2 EF, 1-#6H5 EF",
+   "trade": "reinforcing",
+   "measure": "lump",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LS",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.75,
+     "y": 0.285,
+     "what": "10-#6V2 at 12\" (each face)"
+    },
+    {
+     "x": 0.6,
+     "y": 0.2,
+     "what": "6-#6H5"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": "The wing wall is 13'-0\" long and 16\" thick, and there are no bar lengths."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "(2) L3\"x3\"x3/8\" x 6'-0\"",
+   "description": "Steel angles at backwall front face, galvanized, with (7) 3-1/8\"x1/2\"\u00d8 studs at 11\" OC on each angle",
+   "trade": "metals",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.3,
+     "y": 0.51,
+     "what": "Detail B"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Studs: 14 in total."
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "(2) COVER PL 1/4\" x 9\" x 6'-0\" and (2) PL 3/8\" x 4\" x 6'-0\"",
+   "description": "Galvanized plates at the deck end, with (7) studs on each 3/8\" plate",
+   "trade": "metals",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.45,
+     "y": 0.51,
+     "what": "cover PL"
+    },
+    {
+     "x": 0.43,
+     "y": 0.555,
+     "what": "PL 3/8"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "2 cover plates and 2 base plates. Studs: 14 in total."
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "BASE PL FOR RAILING POST",
+   "description": "Base plates for railing posts on the wing wall top. The handrail is supplied by the bridge manufacturer.",
+   "trade": "metals",
+   "measure": "count",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "unclear",
+   "scope_reason": "Handrail and attachment by the bridge manufacturer; the plate count is not shown.",
+   "evidence": [
+    {
+     "x": 0.53,
+     "y": 0.08,
+     "what": "callout"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": ""
+  }
+ ],
+ "raw": null
+}

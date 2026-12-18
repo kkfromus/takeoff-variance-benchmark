@@ -1,0 +1,222 @@
+{
+ "sheet_id": "CIVIL",
+ "model": "google/gemini-helium",
+ "read": 1,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.075435,
+ "secs": 56.0,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "PROPOSED HEAVY DUTY CONCRETE PAVEMENT",
+   "description": "Proposed heavy duty concrete pavement: 6.5\" Class A Portland cement concrete (4,000 PSI mix) per section detail.",
+   "trade": "civil",
+   "measure": "area",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "SF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.563,
+     "y": 0.554,
+     "what": "Yellow-shaded proposed pavement area labeled PROPOSED HEAVY DUTY CONCRETE PAVEMENT"
+    },
+    {
+     "x": 0.196,
+     "y": 0.291,
+     "what": "HEAVY DUTY CONCRETE PAVEMENT section detail (not to scale)"
+    }
+   ],
+   "not_counted": "1 section detail (not to scale) is not counted as a separate area.",
+   "confidence": "high",
+   "notes": "No area or dimensions are printed on the sheet; plan scale bar states 1\" = 20' for CAD/PDF measurement. Contours 678, 680, and 683 appear inside/along the proposed area."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "4\" TYPE I ROLLED STONE BASE",
+   "description": "4\" thick Type I rolled stone base under proposed heavy duty concrete pavement (per section detail).",
+   "trade": "civil",
+   "measure": "area",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "SF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.11,
+     "y": 0.26,
+     "what": "Callout on HEAVY DUTY CONCRETE PAVEMENT section detail"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Covers the same footprint as the proposed heavy duty concrete pavement (I1); no area printed on sheet."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "95% COMPACTED SUBGRADE",
+   "description": "95% compacted subgrade preparation under proposed heavy duty concrete pavement (per section detail).",
+   "trade": "civil",
+   "measure": "area",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "SF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.11,
+     "y": 0.27,
+     "what": "Callout on HEAVY DUTY CONCRETE PAVEMENT section detail"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Covers the same footprint as the proposed heavy duty concrete pavement (I1); no area printed on sheet."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "REMOVE CURB AND GUTTER",
+   "description": "Demolition and removal of existing curb and gutter along the east and south edges of the proposed pavement area.",
+   "trade": "civil",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.647,
+     "y": 0.401,
+     "what": "Leader arrow tip for REMOVE CURB AND GUTTER on east edge of proposed pavement"
+    },
+    {
+     "x": 0.681,
+     "y": 0.384,
+     "what": "Text callout REMOVE CURB AND GUTTER (east side)"
+    },
+    {
+     "x": 0.513,
+     "y": 0.731,
+     "what": "Leader arrow tip for REMOVE CURB AND GUTTER on south curved edge of proposed pavement"
+    },
+    {
+     "x": 0.532,
+     "y": 0.757,
+     "what": "Text callout REMOVE CURB AND GUTTER (south side)"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Two callouts point to separate edges of the yellow proposed area; exact linear footage is not printed on the sheet."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "REMOVE FLUME",
+   "description": "Demolition and removal of existing concrete flume along the east edge of the proposed pavement area.",
+   "trade": "civil",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.625,
+     "y": 0.533,
+     "what": "Leader arrow tip for REMOVE FLUME on east edge of proposed pavement"
+    },
+    {
+     "x": 0.644,
+     "y": 0.537,
+     "what": "Text callout REMOVE FLUME"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Single callout shown on plan; no length or width dimensions are printed."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "TYPE \"A\" EXPANSION JOINT",
+   "description": "Dowel into existing concrete pavement per Type \"A\" expansion joint detail (3/4\" dia. smooth dowel 15\" long @ 12\" ctrs., expansion cap, 1\" min. expansion, joint sealer; all drilled dowel bars epoxied).",
+   "trade": "civil",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.14,
+     "y": 0.08,
+     "what": "General Note 1 requiring contractor to dowel into existing concrete pavement per Type \"A\" detail"
+    },
+    {
+     "x": 0.138,
+     "y": 0.39,
+     "what": "TYPE A EXPANSION JOINT detail"
+    }
+   ],
+   "not_counted": "1 detail view and 1 typical joint location plan callout are not counted separately.",
+   "confidence": "medium",
+   "notes": "Applies along interface where proposed concrete pavement abuts existing concrete pavement. Note prints 'EXPOXIED' (typo for epoxied). Exact length is not printed on the sheet."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "PAVEMENT JOINT DETAILS",
+   "description": "Concrete pavement joints per typical details and Joint Location Plan (Type C & CS sawed joints with/without #4 tie bars 30\" long @ 30\" ctrs., Type BS keyed construction joints, Type D transverse construction joints, joint sealer; 10' min., 12' max. spacing for 6\" slab, 15' max. for 7\"+ slab).",
+   "trade": "civil",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.178,
+     "y": 0.946,
+     "what": "PAVEMENT JOINT DETAILS title and Joint Location Plan"
+    },
+    {
+     "x": 0.22,
+     "y": 0.39,
+     "what": "TYPE C & CS SAWED joint detail"
+    },
+    {
+     "x": 0.13,
+     "y": 0.49,
+     "what": "TYPE BS KEYED CONSTRUCTION JOINT detail"
+    },
+    {
+     "x": 0.23,
+     "y": 0.49,
+     "what": "TYPE D TRANSVERSE CONSTRUCTION JOINT detail"
+    }
+   ],
+   "not_counted": "Typical Joint Location Plan labels (A, C, CS, BS, D) are schematic details, not counted as plan instances.",
+   "confidence": "medium",
+   "notes": "No joint layout is overlaid on the proposed aerial site plan itself; joint quantities must be determined from the final layout per detail notes."
+  }
+ ],
+ "raw": null
+}

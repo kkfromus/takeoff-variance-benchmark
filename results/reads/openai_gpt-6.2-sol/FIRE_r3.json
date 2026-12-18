@@ -1,0 +1,1131 @@
+{
+ "sheet_id": "FIRE",
+ "model": "openai/gpt-6.2-sol",
+ "read": 3,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.102909,
+ "secs": 144.5,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "F K",
+   "description": "Key-operated manual pull station at 48 inches AFF",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 24,
+   "quantity_range": [
+    24,
+    24
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 1 calls for removal and replacement in place.",
+   "evidence": [
+    {
+     "x": 0.078,
+     "y": 0.21,
+     "what": "Pull station at west gym door"
+    },
+    {
+     "x": 0.327,
+     "y": 0.301,
+     "what": "Pull station at room 229 vestibule"
+    },
+    {
+     "x": 0.445,
+     "y": 0.622,
+     "what": "One of two stations at room 143"
+    },
+    {
+     "x": 0.494,
+     "y": 0.318,
+     "what": "Pull station at west entrance to the 300-series wing"
+    },
+    {
+     "x": 0.77,
+     "y": 0.384,
+     "what": "Pull station on east wall"
+    },
+    {
+     "x": 0.704,
+     "y": 0.518,
+     "what": "Pull station at room 332 exit"
+    }
+   ],
+   "not_counted": "Legend example, keynote numerals and overlapping tile copies. F and K form one symbol, not two devices.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "S",
+   "description": "Smoke detector without a security-cover designation",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 71,
+   "quantity_range": [
+    70,
+    72
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "General Note 3 calls for replacement of existing signaling devices shown.",
+   "evidence": [
+    {
+     "x": 0.289,
+     "y": 0.113,
+     "what": "Room 219 detector"
+    },
+    {
+     "x": 0.21,
+     "y": 0.446,
+     "what": "Room 205 detector"
+    },
+    {
+     "x": 0.247,
+     "y": 0.616,
+     "what": "One of two detectors in room 121"
+    },
+    {
+     "x": 0.444,
+     "y": 0.724,
+     "what": "Room 170 detector"
+    },
+    {
+     "x": 0.556,
+     "y": 0.269,
+     "what": "Room 309 detector"
+    },
+    {
+     "x": 0.752,
+     "y": 0.457,
+     "what": "Room 328 detector"
+    }
+   ],
+   "not_counted": "Legend example, S SC symbols and overlapping tile copies.",
+   "confidence": "medium",
+   "notes": "Visual tally: 9 in the west/upper area, 31 along the south portion and 31 in the 300-series portion."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "S SC",
+   "description": "Smoke detector with security cover",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 15,
+   "quantity_range": [
+    15,
+    15
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "General Note 3 calls for replacement.",
+   "evidence": [
+    {
+     "x": 0.111,
+     "y": 0.113,
+     "what": "One of six gym detectors"
+    },
+    {
+     "x": 0.186,
+     "y": 0.345,
+     "what": "Gym detector"
+    },
+    {
+     "x": 0.262,
+     "y": 0.043,
+     "what": "North corridor detector"
+    },
+    {
+     "x": 0.241,
+     "y": 0.287,
+     "what": "Room 209 detector"
+    },
+    {
+     "x": 0.24,
+     "y": 0.359,
+     "what": "Room 208 detector"
+    },
+    {
+     "x": 0.259,
+     "y": 0.507,
+     "what": "Detector near the south end of corridor 242"
+    }
+   ],
+   "not_counted": "Legend example and overlapping tile copies.",
+   "confidence": "high",
+   "notes": "Six in the gym and nine in adjacent rooms and circulation areas."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "H",
+   "description": "Heat detector, hexagonal symbol",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 11,
+   "quantity_range": [
+    11,
+    11
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "General Note 3 calls for replacement.",
+   "evidence": [
+    {
+     "x": 0.699,
+     "y": 0.237,
+     "what": "Room 315 detector"
+    },
+    {
+     "x": 0.652,
+     "y": 0.3,
+     "what": "Room 314 detector"
+    },
+    {
+     "x": 0.735,
+     "y": 0.288,
+     "what": "Room 320 detector"
+    },
+    {
+     "x": 0.665,
+     "y": 0.424,
+     "what": "Room 333 detector"
+    },
+    {
+     "x": 0.598,
+     "y": 0.481,
+     "what": "Room 334 detector"
+    },
+    {
+     "x": 0.751,
+     "y": 0.501,
+     "what": "Room 329 detector"
+    }
+   ],
+   "not_counted": "Legend examples, high-heat detectors and H notification appliance symbols.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "H H",
+   "description": "High-heat detector, hexagonal H with adjacent H suffix",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "General Note 3 calls for replacement.",
+   "evidence": [
+    {
+     "x": 0.706,
+     "y": 0.451,
+     "what": "North detector in room 332"
+    },
+    {
+     "x": 0.707,
+     "y": 0.503,
+     "what": "South detector in room 332"
+    }
+   ],
+   "not_counted": "Legend example and overlapping tile copies.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "H",
+   "description": "Horn/strobe without WP marking",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 36,
+   "quantity_range": [
+    35,
+    36
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "General Note 4 calls for ADA-approved replacement notification appliances.",
+   "evidence": [
+    {
+     "x": 0.223,
+     "y": 0.087,
+     "what": "110 cd horn/strobe"
+    },
+    {
+     "x": 0.275,
+     "y": 0.064,
+     "what": "Horn/strobe in room 218"
+    },
+    {
+     "x": 0.22,
+     "y": 0.431,
+     "what": "Small H-shaped symbol beside NACPS, provisionally included"
+    },
+    {
+     "x": 0.635,
+     "y": 0.223,
+     "what": "75 cd horn/strobe near room 312"
+    },
+    {
+     "x": 0.648,
+     "y": 0.455,
+     "what": "75 cd horn/strobe near room 333"
+    },
+    {
+     "x": 0.43,
+     "y": 0.58,
+     "what": "75 cd horn/strobe at room 138 wall"
+    }
+   ],
+   "not_counted": "Legend examples, hexagonal heat detectors, WP variants and overlapping tile copies.",
+   "confidence": "medium",
+   "notes": "Three marked 110 cd and six marked 75 cd; the balance has no clearly assigned candela value. Verify the small symbol next to NACPS and any required security covers."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "H WP",
+   "description": "Horn/strobe with WP marking",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "General Note 4 calls for replacement notification appliances.",
+   "evidence": [
+    {
+     "x": 0.404,
+     "y": 0.058,
+     "what": "WP-marked horn/strobe on the north side of area 1000"
+    },
+    {
+     "x": 0.403,
+     "y": 0.518,
+     "what": "WP-marked horn/strobe outside room 137"
+    }
+   ],
+   "not_counted": "Overlapping tile copies; not included in the unmarked H tally.",
+   "confidence": "high",
+   "notes": "The sheet does not expand the WP suffix or state a candela value for either unit."
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "L",
+   "description": "Strobe only, without a security-cover designation",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 39,
+   "quantity_range": [
+    38,
+    39
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "General Note 4 calls for ADA-approved replacement notification appliances.",
+   "evidence": [
+    {
+     "x": 0.078,
+     "y": 0.076,
+     "what": "110 cd strobe"
+    },
+    {
+     "x": 0.317,
+     "y": 0.132,
+     "what": "One of two strobes near room 221"
+    },
+    {
+     "x": 0.303,
+     "y": 0.52,
+     "what": "75 cd strobe in room 241"
+    },
+    {
+     "x": 0.52,
+     "y": 0.265,
+     "what": "75 cd strobe at room 306"
+    },
+    {
+     "x": 0.742,
+     "y": 0.349,
+     "what": "75 cd strobe near room 318"
+    },
+    {
+     "x": 0.559,
+     "y": 0.678,
+     "what": "75 cd strobe in room 156"
+    }
+   ],
+   "not_counted": "Legend examples, L SC symbols and overlapping tile copies.",
+   "confidence": "medium",
+   "notes": "Three marked 110 cd, six marked 75 cd and 30 without a clearly assigned candela value."
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "L SC",
+   "description": "Strobe only with security cover",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 5,
+   "quantity_range": [
+    5,
+    5
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "General Note 4 calls for replacement.",
+   "evidence": [
+    {
+     "x": 0.232,
+     "y": 0.076,
+     "what": "Room 217 strobe"
+    },
+    {
+     "x": 0.232,
+     "y": 0.125,
+     "what": "Room 215 strobe"
+    },
+    {
+     "x": 0.238,
+     "y": 0.184,
+     "what": "Room 212 strobe"
+    },
+    {
+     "x": 0.233,
+     "y": 0.225,
+     "what": "Strobe in restroom adjoining room 210"
+    },
+    {
+     "x": 0.251,
+     "y": 0.295,
+     "what": "75 cd security-cover strobe in room 209"
+    }
+   ],
+   "not_counted": "Legend example and overlapping tile copies.",
+   "confidence": "high",
+   "notes": "One marked 75 cd; the other four have no legible candela marking."
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "D",
+   "description": "Duct smoke detector, hexagonal D with two projecting lines",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 11,
+   "quantity_range": [
+    11,
+    11
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 2 calls for replacement, field verification and confirmation of the existing damper interlock.",
+   "evidence": [
+    {
+     "x": 0.256,
+     "y": 0.525,
+     "what": "Detector at corridor 242 wall"
+    },
+    {
+     "x": 0.461,
+     "y": 0.572,
+     "what": "Detector at room 139 wall"
+    },
+    {
+     "x": 0.452,
+     "y": 0.711,
+     "what": "Detector at rooms 169 and 170"
+    },
+    {
+     "x": 0.561,
+     "y": 0.389,
+     "what": "Detector near room 301"
+    },
+    {
+     "x": 0.659,
+     "y": 0.329,
+     "what": "Detector at room 323"
+    },
+    {
+     "x": 0.613,
+     "y": 0.384,
+     "what": "Unkeyed detector symbol in corridor"
+    },
+    {
+     "x": 0.568,
+     "y": 0.451,
+     "what": "Upper of two detectors near rooms 173 and 337"
+    },
+    {
+     "x": 0.622,
+     "y": 0.525,
+     "what": "Detector near room 334A"
+    }
+   ],
+   "not_counted": "Legend example, repeated keynote arrows and two equipment-only keynote 2 locations carried separately.",
+   "confidence": "high",
+   "notes": "Includes two drawn D symbols without an adjacent keynote 2 leader. Existing dampers and control power are reused as applicable."
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": null,
+   "description": "Duct smoke detector replacements indicated at RTU-4 and MAU-1 by keynote 2",
+   "trade": "fire alarm / mechanical controls",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    1,
+    2
+   ],
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Separate keynote 2 leaders terminate at the two equipment outlines.",
+   "evidence": [
+    {
+     "x": 0.695,
+     "y": 0.283,
+     "what": "Keynote 2 leader to RTU-4"
+    },
+    {
+     "x": 0.717,
+     "y": 0.298,
+     "what": "Keynote 2 leader to MAU-1"
+    }
+   ],
+   "not_counted": "No separate D symbols at the equipment outlines; this allowance is separate from the 11 drawn D symbols.",
+   "confidence": "medium",
+   "notes": "Confirm that both callouts represent additional detectors rather than references to nearby drawn devices."
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "FACP",
+   "description": "Fire alarm control panel",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 3 calls for replacement and reconnection to existing power and control wiring.",
+   "evidence": [
+    {
+     "x": 0.454,
+     "y": 0.605,
+     "what": "FACP below the FAAP at room 143"
+    }
+   ],
+   "not_counted": "Legend example, keynote text and separately labeled existing panel ERP1.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "FAAP",
+   "description": "Fire alarm annunciator at room 143",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 3 calls for replacement.",
+   "evidence": [
+    {
+     "x": 0.454,
+     "y": 0.599,
+     "what": "FAAP above FACP"
+    }
+   ],
+   "not_counted": "Legend example, keynote text and the separate FAAP N near room 145.",
+   "confidence": "medium",
+   "notes": "An N is printed beside the stacked FAAP/FACP graphics; verify whether it designates this annunciator as network type. It is not an additional device."
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "FAAP N",
+   "description": "Fire alarm network annunciator",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 3 points to this annunciator for replacement.",
+   "evidence": [
+    {
+     "x": 0.485,
+     "y": 0.679,
+     "what": "FAAP N near rooms 145 and 168"
+    }
+   ],
+   "not_counted": "Legend example and overlapping tile copies.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I15",
+   "label_as_printed": "NACPS",
+   "description": "Notification appliance circuit power supply",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 4 points to the NACPS and calls for replacement and reconnection to the existing power source.",
+   "evidence": [
+    {
+     "x": 0.211,
+     "y": 0.43,
+     "what": "Boxed NACPS near room 204"
+    }
+   ],
+   "not_counted": "Legend example and keynote numeral. The adjacent small H-shaped mark is not a second power supply.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I16",
+   "label_as_printed": "Z",
+   "description": "Addressable initiating point for sprinkler flow-switch connections",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 5,
+   "quantity_range": [
+    5,
+    5
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 5 calls for module replacement and reconnection to existing waterflow-switch wiring.",
+   "evidence": [
+    {
+     "x": 0.456,
+     "y": 0.613,
+     "what": "Four individual boxed Z symbols at room 143"
+    },
+    {
+     "x": 0.653,
+     "y": 0.52,
+     "what": "One boxed Z beside sprinkler devices at room 333"
+    }
+   ],
+   "not_counted": "Legend example and the separate Z at the kitchen hood.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I17",
+   "label_as_printed": "Z",
+   "description": "Addressable initiating point adjacent to the kitchen-hood interface",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Drawn as part of the fire alarm system; exact replacement versus reuse is not separately keyed.",
+   "evidence": [
+    {
+     "x": 0.714,
+     "y": 0.285,
+     "what": "Boxed Z beside diamond K near MAU-1"
+    }
+   ],
+   "not_counted": "Legend example and sprinkler-module Z symbols.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I18",
+   "label_as_printed": "R",
+   "description": "Addressable relay point",
+   "trade": "fire alarm",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Drawn fire alarm interface point; no separate reuse designation.",
+   "evidence": [
+    {
+     "x": 0.249,
+     "y": 0.21,
+     "what": "Boxed R adjacent to room 212"
+    }
+   ],
+   "not_counted": "Legend example and overlapping tile copies.",
+   "confidence": "high",
+   "notes": "Verify connected equipment in the field."
+  },
+  {
+   "item_id": "I19",
+   "label_as_printed": "K",
+   "description": "Interface to kitchen hood, diamond K",
+   "trade": "fire alarm / mechanical controls",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Fire alarm interface is shown; replacement of the hood itself is not indicated.",
+   "evidence": [
+    {
+     "x": 0.718,
+     "y": 0.286,
+     "what": "Diamond K beside boxed Z near MAU-1"
+    }
+   ],
+   "not_counted": "Legend example and K suffixes on key-operated pull stations.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I20",
+   "label_as_printed": "T",
+   "description": "Fire sprinkler tamper / OSY/PIV valve supervisory switch",
+   "trade": "fire sprinkler",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    5,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Shown as existing sprinkler interface hardware; keynote 5 replaces addressable modules, not the sprinkler switches.",
+   "evidence": [
+    {
+     "x": 0.658,
+     "y": 0.5,
+     "what": "T-marked diamonds in stacked cluster in room 333"
+    }
+   ],
+   "not_counted": "Legend example, W diamonds and the boxed Z module.",
+   "confidence": "medium",
+   "notes": "Closely spaced symbols; verify T/W split in the field."
+  },
+  {
+   "item_id": "I21",
+   "label_as_printed": "W",
+   "description": "Waterflow device",
+   "trade": "fire sprinkler",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    5
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing switch wiring is to be reconnected to new addressable modules; replacement of the waterflow devices is not indicated.",
+   "evidence": [
+    {
+     "x": 0.66,
+     "y": 0.5,
+     "what": "W-marked diamonds in stacked cluster in room 333"
+    }
+   ],
+   "not_counted": "Legend example, T diamonds and boxed Z modules.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I22",
+   "label_as_printed": "M/L",
+   "description": "Magnetic door lock, diagonally divided M/L square",
+   "trade": "door access control / fire alarm",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing lock hardware is shown; scope calls for maintaining the release function, not replacing locks.",
+   "evidence": [
+    {
+     "x": 0.181,
+     "y": 0.518,
+     "what": "Lock at west door of corridor 200"
+    },
+    {
+     "x": 0.411,
+     "y": 0.714,
+     "what": "Lock at south vestibule door"
+    }
+   ],
+   "not_counted": "Legend example and overlapping tile copies.",
+   "confidence": "high",
+   "notes": "Release coordination is included separately."
+  },
+  {
+   "item_id": "I23",
+   "label_as_printed": "DA",
+   "description": "Door annunciator",
+   "trade": "door access control",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Device is drawn, but no keyed note specifies replacement or reuse.",
+   "evidence": [
+    {
+     "x": 0.423,
+     "y": 0.642,
+     "what": "Boxed DA near room 135"
+    }
+   ],
+   "not_counted": "Legend example and overlapping tile copies.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I24",
+   "label_as_printed": "PS",
+   "description": "Power supply",
+   "trade": "electrical / low voltage",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Drawn near room 143; no note identifies its served equipment or states whether to replace it.",
+   "evidence": [
+    {
+     "x": 0.456,
+     "y": 0.63,
+     "what": "Boxed PS in room 143 cluster"
+    }
+   ],
+   "not_counted": "Legend example and separately labeled NACPS.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I25",
+   "label_as_printed": "RTU-4",
+   "description": "Tagged mechanical unit shown in outline near room 321",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing equipment shown for the duct detector/interlock work; no unit replacement indicated.",
+   "evidence": [
+    {
+     "x": 0.695,
+     "y": 0.283,
+     "what": "RTU-4 outline and tag"
+    }
+   ],
+   "not_counted": "Keynote leader as an additional unit.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I26",
+   "label_as_printed": "MAU-1",
+   "description": "Tagged mechanical unit shown in outline near room 320",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing equipment shown for the duct detector/interlock work; no unit replacement indicated.",
+   "evidence": [
+    {
+     "x": 0.717,
+     "y": 0.298,
+     "what": "MAU-1 outline and tag"
+    }
+   ],
+   "not_counted": "Keynote leader as an additional unit.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I27",
+   "label_as_printed": "EXISTING PANEL ERP1",
+   "description": "Existing panel in room 332, panel function not identified on this sheet",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Identified as existing; no replacement instruction points to this panel.",
+   "evidence": [
+    {
+     "x": 0.722,
+     "y": 0.451,
+     "what": "Existing panel leader and wall-mounted outline"
+    }
+   ],
+   "not_counted": "Not counted as the FACP.",
+   "confidence": "medium",
+   "notes": "Panel tag is faint."
+  },
+  {
+   "item_id": "I28",
+   "label_as_printed": null,
+   "description": "Listed fire alarm cable, plenum-rated or direct-burial type where required",
+   "trade": "fire alarm",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "General Note 1 specifies cable requirements; keynote 3 requires existing low-voltage wiring to be checked and repaired or replaced as needed.",
+   "evidence": [
+    {
+     "x": 0.103,
+     "y": 0.468,
+     "what": "General Note 1 cable requirements"
+    },
+    {
+     "x": 0.113,
+     "y": 0.813,
+     "what": "Keynote 3 existing wiring requirements"
+    }
+   ],
+   "not_counted": "Architectural lines and note leaders are not cable routes.",
+   "confidence": "high",
+   "notes": "No route or length is shown. Do not assume direct-burial cable is required on this portion solely because it is specified."
+  },
+  {
+   "item_id": "I29",
+   "label_as_printed": null,
+   "description": "Fire alarm conduit, rigid where accessible to patients and the public",
+   "trade": "electrical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "General Note 1 requires conduit for exposed wiring and for underground cable where applicable.",
+   "evidence": [
+    {
+     "x": 0.107,
+     "y": 0.477,
+     "what": "General Note 1 conduit requirements"
+    }
+   ],
+   "not_counted": "No measured conduit runs; architectural lines are not raceways.",
+   "confidence": "high",
+   "notes": "Routing, sizes and locations requiring rigid conduit are not identified."
+  },
+  {
+   "item_id": "I30",
+   "label_as_printed": null,
+   "description": "Existing low-voltage wiring checks and power/control reconnections",
+   "trade": "fire alarm / electrical",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Keynotes 2 through 5 call for reuse or reconnection of applicable existing power and control wiring, with repair or replacement as required.",
+   "evidence": [
+    {
+     "x": 0.125,
+     "y": 0.799,
+     "what": "Keynote 3 power and input/output wiring requirements"
+    },
+    {
+     "x": 0.12,
+     "y": 0.872,
+     "what": "Keynote 5 waterflow wiring reconnection"
+    }
+   ],
+   "not_counted": "No new feeder or control run length assumed.",
+   "confidence": "high",
+   "notes": "Carry reconnection and verification labor here or in device rates, not both."
+  },
+  {
+   "item_id": "I31",
+   "label_as_printed": null,
+   "description": "Fire alarm shutdown interlock for existing air-handling equipment",
+   "trade": "mechanical controls / fire alarm",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 6 calls for interlocking existing air-handling equipment to shut down on fire alarm activation.",
+   "evidence": [
+    {
+     "x": 0.8,
+     "y": 0.499,
+     "what": "Keynote 6 at the mechanical room"
+    }
+   ],
+   "not_counted": "Two arrowheads from one keynote are not two equipment counts.",
+   "confidence": "high",
+   "notes": "Equipment count and control routing are not given. This is distinct from the local damper interlock under keynote 2."
+  },
+  {
+   "item_id": "I32",
+   "label_as_printed": null,
+   "description": "Magnetic-lock release coordination with the new fire alarm system",
+   "trade": "fire alarm / door access control",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Scope narrative requires coordination of the existing magnetic-lock release function.",
+   "evidence": [
+    {
+     "x": 0.596,
+     "y": 0.109,
+     "what": "Scope note on magnetic-lock release"
+    }
+   ],
+   "not_counted": "No replacement door hardware or cottage device counts assumed.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I33",
+   "label_as_printed": null,
+   "description": "Cottage fire alarm monitoring integration over existing fiber optic cable",
+   "trade": "fire alarm / low voltage",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Scope narrative requires the new Administration Building fire alarm system to monitor cottage systems over the existing fiber.",
+   "evidence": [
+    {
+     "x": 0.6,
+     "y": 0.137,
+     "what": "Scope note on monitoring via existing fiber optic cable"
+    }
+   ],
+   "not_counted": "No new fiber length or cottage devices taken from the key plan.",
+   "confidence": "high",
+   "notes": "Project-wide integration allowance; avoid repeating it on other sheets."
+  },
+  {
+   "item_id": "I34",
+   "label_as_printed": null,
+   "description": "Removal of unused fire alarm equipment",
+   "trade": "fire alarm",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "General scope calls for removal of unused equipment.",
+   "evidence": [
+    {
+     "x": 0.57,
+     "y": 0.058,
+     "what": "Scope note requiring removal of unused equipment"
+    }
+   ],
+   "not_counted": "Removal of devices already covered by remove-and-replace rates.",
+   "confidence": "high",
+   "notes": "Unused equipment is not individually tagged or quantified."
+  }
+ ],
+ "raw": null
+}

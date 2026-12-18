@@ -1,0 +1,558 @@
+{
+ "sheet_id": "ELEC",
+ "model": "google/gemini-helium",
+ "read": 2,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.089193,
+ "secs": 83.7,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "W2",
+   "description": "New linear/rectangular luminaire, type W2 (per schedule on sheet E600; bold outline in Keynote 2 dashed areas)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 32,
+   "quantity_range": [
+    32,
+    32
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.39,
+     "y": 0.288,
+     "what": "W2 fixture, Office 108 (1 of 6 in room)"
+    },
+    {
+     "x": 0.474,
+     "y": 0.288,
+     "what": "W2 fixture, Office 107 (1 of 6 in room)"
+    },
+    {
+     "x": 0.56,
+     "y": 0.288,
+     "what": "W2 fixture, Office 106 (1 of 6 in room)"
+    },
+    {
+     "x": 0.644,
+     "y": 0.29,
+     "what": "W2 fixture, Office 105 (1 of 8 in room)"
+    },
+    {
+     "x": 0.718,
+     "y": 0.595,
+     "what": "W2 fixture, Office 121 (1 of 5 in room)"
+    },
+    {
+     "x": 0.684,
+     "y": 0.636,
+     "what": "W2 fixture, Office 121"
+    },
+    {
+     "x": 0.718,
+     "y": 0.678,
+     "what": "W2 fixture, Office 121"
+    },
+    {
+     "x": 0.718,
+     "y": 0.761,
+     "what": "W2 fixture, south of Office 121"
+    }
+   ],
+   "not_counted": "Duplicate overlapping PDF text layer labels (each W2 tag appears twice in the text layer); 2 W2E emergency variants counted separately.",
+   "confidence": "high",
+   "notes": "Breakdown: Office 108 (6), Office 107 (6), Office 106 (6), Office 105 (8), Office 121 (5), bay south of Office 121 (1)."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "W2E",
+   "description": "New linear/rectangular emergency luminaire, type W2E (diagonal slash fill; per schedule on sheet E600)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.684,
+     "y": 0.595,
+     "what": "W2E emergency fixture, Office 121"
+    },
+    {
+     "x": 0.719,
+     "y": 0.72,
+     "what": "W2E emergency fixture, bay south of Office 121"
+    }
+   ],
+   "not_counted": "Duplicate overlapping PDF text layer labels.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "D1",
+   "description": "New recessed downlight luminaire, type D1 (solid-filled small circle; east exterior canopy, Keynote 3)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.729,
+     "y": 0.416,
+     "what": "D1 downlight, east exterior canopy outside 1st Sergeant 104"
+    },
+    {
+     "x": 0.729,
+     "y": 0.482,
+     "what": "D1 downlight, east exterior canopy outside CO/Recruiter Offices"
+    }
+   ],
+   "not_counted": "Duplicate overlapping PDF text layer labels.",
+   "confidence": "high",
+   "notes": "Keynote 3 directs connecting to existing lighting circuit and controls for this area."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "D1E",
+   "description": "New recessed emergency downlight luminaire, type D1E (solid-filled small circle; east exterior canopy, Keynote 3)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.73,
+     "y": 0.549,
+     "what": "D1E emergency downlight, east exterior canopy outside Lobby 101"
+    }
+   ],
+   "not_counted": "Duplicate overlapping PDF text layer label; 1 lighter-line open circle tagged D1E at Kitchen 118 south stoop is listed separately as unclear/existing.",
+   "confidence": "high",
+   "notes": "Keynote 3 directs connecting to existing lighting circuit and controls for this area."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "D1E",
+   "description": "Open-circle luminaire tagged D1E at south exterior stoop outside Kitchen 118 (thin gray symbol, no keynote border)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Symbol is drawn in thin gray linework matching existing background items and has no keynote callout, though the D1E text label is black.",
+   "evidence": [
+    {
+     "x": 0.529,
+     "y": 0.82,
+     "what": "open circle + D1E tag south of Kitchen 118"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": "Confirm whether this fixture is existing to remain or new."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "OC",
+   "description": "New ceiling occupancy sensor (circle with OC; Keynote 2 dashed areas)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.411,
+     "y": 0.322,
+     "what": "OC symbol, Office 108"
+    },
+    {
+     "x": 0.495,
+     "y": 0.322,
+     "what": "OC symbol, Office 107"
+    },
+    {
+     "x": 0.581,
+     "y": 0.322,
+     "what": "OC symbol, Office 106"
+    },
+    {
+     "x": 0.684,
+     "y": 0.322,
+     "what": "OC symbol, Office 105"
+    },
+    {
+     "x": 0.697,
+     "y": 0.644,
+     "what": "OC symbol, Office 121"
+    },
+    {
+     "x": 0.714,
+     "y": 0.75,
+     "what": "OC symbol, bay south of Office 121"
+    }
+   ],
+   "not_counted": "Duplicate overlapping PDF text layer labels.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "LS",
+   "description": "New daylight/light sensor (circle with LS; Office 121 daylight zone, Keynote 2)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.705,
+     "y": 0.674,
+     "what": "LS symbol, Office 121"
+    }
+   ],
+   "not_counted": "Duplicate overlapping PDF text layer label.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "2B",
+   "description": "New wall-mounted lighting control station/switch, symbol 2B in square box (exact name not given on this sheet; refer to E000/E600)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.395,
+     "y": 0.374,
+     "what": "2B box symbol, Office 108 south wall"
+    },
+    {
+     "x": 0.453,
+     "y": 0.374,
+     "what": "2B box symbol, Office 107 south wall"
+    },
+    {
+     "x": 0.536,
+     "y": 0.374,
+     "what": "2B box symbol, Office 106 south wall"
+    },
+    {
+     "x": 0.622,
+     "y": 0.374,
+     "what": "2B box symbol, Office 105 south wall"
+    },
+    {
+     "x": 0.662,
+     "y": 0.617,
+     "what": "2B box symbol, Office 121 west wall (north door)"
+    },
+    {
+     "x": 0.662,
+     "y": 0.696,
+     "what": "2B box symbol, Office 121 west wall (south door)"
+    }
+   ],
+   "not_counted": "Duplicate overlapping PDF text layer labels.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "{LD6}",
+   "description": "Lighting control zone/sequence tag {LD6} (exact hardware scope per sheet E600)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.433,
+     "y": 0.323,
+     "what": "{LD6} tag, Office 108"
+    },
+    {
+     "x": 0.517,
+     "y": 0.323,
+     "what": "{LD6} tag, Office 107"
+    },
+    {
+     "x": 0.605,
+     "y": 0.323,
+     "what": "{LD6} tag, Office 106"
+    },
+    {
+     "x": 0.667,
+     "y": 0.323,
+     "what": "{LD6} tag, Office 105"
+    }
+   ],
+   "not_counted": "Duplicate overlapping PDF text layer labels.",
+   "confidence": "high",
+   "notes": "Verify whether {LD6} represents a room controller/power pack or a sequence-of-operation label on sheet E600."
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "{LD6D}",
+   "description": "Lighting control zone/sequence tag {LD6D} (exact hardware scope per sheet E600)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.687,
+     "y": 0.611,
+     "what": "{LD6D} tag, Office 121"
+    }
+   ],
+   "not_counted": "Duplicate overlapping PDF text layer label.",
+   "confidence": "high",
+   "notes": "Verify whether {LD6D} represents a dimming room controller/power pack or a sequence-of-operation label on sheet E600."
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "S3",
+   "description": "New 3-way toggle switch (Keynote 4 in Assembly 112; Keynote 5 in Storage 113)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 5,
+   "quantity_range": [
+    5,
+    5
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.35,
+     "y": 0.555,
+     "what": "S3 switch, Assembly 112 west wall (2 in group, Keynote 4)"
+    },
+    {
+     "x": 0.652,
+     "y": 0.536,
+     "what": "S3 switch, Assembly 112 east wall (2 in group, Keynote 4)"
+    },
+    {
+     "x": 0.329,
+     "y": 0.628,
+     "what": "S3 switch, Storage 113 south wall (Keynote 5)"
+    }
+   ],
+   "not_counted": "Keynote text references.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "S4",
+   "description": "New 4-way toggle switch (Keynote 4, Assembly 112 south wall)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.53,
+     "y": 0.693,
+     "what": "S4 switch, Assembly 112 south wall (Keynote 4)"
+    }
+   ],
+   "not_counted": "Keynote text references.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "S",
+   "description": "New toggle switch without 3/4 subscript in 3-gang group on Assembly 112 west wall (Keynote 4)",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.35,
+     "y": 0.55,
+     "what": "bold S switch above S3/S3 group, Assembly 112 west wall"
+    }
+   ],
+   "not_counted": "Existing thin-gray S switches throughout building.",
+   "confidence": "medium",
+   "notes": "Part of the 3-switch vertical stack at Keynote 4 on the west wall of Assembly 112."
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "BRADY 065392",
+   "description": "Wall switch lockout (basis of design: Brady 065392) for new 3-way/4-way toggle switches at Keynote 4",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 5,
+   "quantity_range": [
+    5,
+    6
+   ],
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.356,
+     "y": 0.561,
+     "what": "Keynote 4 bubble, Assembly 112 west wall (2 S3 + 1 S)"
+    },
+    {
+     "x": 0.645,
+     "y": 0.535,
+     "what": "Keynote 4 bubble, Assembly 112 east wall (2 S3)"
+    },
+    {
+     "x": 0.529,
+     "y": 0.686,
+     "what": "Keynote 4 bubble, Assembly 112 south wall (1 S4)"
+    }
+   ],
+   "not_counted": "Keynote 4 text entry.",
+   "confidence": "medium",
+   "notes": "Keynote 4 specifies 3-way/4-way toggle switch with wall switch lockout; range allows for the third plain S switch on the west wall if included."
+  },
+  {
+   "item_id": "I15",
+   "label_as_printed": "PANEL A, PANEL B, PANEL C, PANEL D, ATS, GCC",
+   "description": "Existing electrical panels and equipment shown in light gray for reference",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain / shown for reference",
+   "evidence": [
+    {
+     "x": 0.353,
+     "y": 0.674,
+     "what": "PANEL A, Elect./Data 114"
+    },
+    {
+     "x": 0.353,
+     "y": 0.683,
+     "what": "PANEL B, Elect./Data 114"
+    },
+    {
+     "x": 0.634,
+     "y": 0.681,
+     "what": "PANEL C, Assembly 112"
+    },
+    {
+     "x": 0.236,
+     "y": 0.424,
+     "what": "PANEL D, Supply 111"
+    },
+    {
+     "x": 0.275,
+     "y": 0.686,
+     "what": "ATS, Elect./Data 114"
+    },
+    {
+     "x": 0.235,
+     "y": 0.732,
+     "what": "GCC, exterior west of Classroom 115"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  }
+ ],
+ "raw": null
+}

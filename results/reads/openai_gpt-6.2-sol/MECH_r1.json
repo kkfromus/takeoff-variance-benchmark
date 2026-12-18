@@ -1,0 +1,2138 @@
+{
+ "sheet_id": "MECH",
+ "model": "openai/gpt-6.2-sol",
+ "read": 1,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.250408,
+ "secs": 145.8,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "CH-1",
+   "description": "Chiller installed on the existing concrete pad and connected to existing stubouts per M03.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "M03 directs installation.",
+   "evidence": [
+    {
+     "x": 0.269,
+     "y": 0.223,
+     "what": "Chiller outline and tag"
+    },
+    {
+     "x": 0.282,
+     "y": 0.223,
+     "what": "M03 plan callout"
+    }
+   ],
+   "not_counted": "M03 legend row and overlapping tile image.",
+   "confidence": "high",
+   "notes": "Equipment capacity and connection detail are not given here."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": null,
+   "description": "Existing concrete pad below CH-1.",
+   "trade": "architectural",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing pad is reused under M03; no replacement shown.",
+   "evidence": [
+    {
+     "x": 0.257,
+     "y": 0.191,
+     "what": "Pad outline around CH-1"
+    }
+   ],
+   "not_counted": "Mechanical-room pad is separate.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "M03",
+   "description": "Chiller hookups to the two existing stubouts.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "M03 directs connection to the existing stubouts.",
+   "evidence": [
+    {
+     "x": 0.272,
+     "y": 0.251,
+     "what": "Two connections at chiller edge"
+    }
+   ],
+   "not_counted": "The paired background lines to the building are not new pipe footage.",
+   "confidence": "high",
+   "notes": "Allow local fittings and offsets; developed hookup lengths are not shown."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "MZU-1",
+   "description": "New multi-zone air handling unit on the existing pad, with connections to existing ductwork.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New unit called for by M01.",
+   "evidence": [
+    {
+     "x": 0.665,
+     "y": 0.411,
+     "what": "Unit tag in enlarged plan"
+    },
+    {
+     "x": 0.664,
+     "y": 0.391,
+     "what": "M01 plan callout"
+    }
+   ],
+   "not_counted": "Small-scale unit outline and M09 legend reference to MZU-1.",
+   "confidence": "high",
+   "notes": "Coordinate coil piping with M501, which is not supplied."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "MZD-1",
+   "description": "Tagged rectangular assembly at MZU-1 with nine side connections shown.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Shown in new work on the discharge side of MZU-1.",
+   "evidence": [
+    {
+     "x": 0.663,
+     "y": 0.459,
+     "what": "MZD-1 leader to assembly"
+    },
+    {
+     "x": 0.72,
+     "y": 0.449,
+     "what": "Row of side connections"
+    }
+   ],
+   "not_counted": "Small-scale outline and separate attic balance dampers under M10.",
+   "confidence": "high",
+   "notes": "Confirm whether supplied as part of MZU-1; no separate schedule here."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "SF-1 VFD",
+   "description": "Variable-frequency drive at the west mechanical-room cabinet location.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Designated drive shown adjacent to the new unit; not marked existing.",
+   "evidence": [
+    {
+     "x": 0.533,
+     "y": 0.526,
+     "what": "SF-1 VFD leader to dashed rectangle"
+    }
+   ],
+   "not_counted": "Adjacent existing DDC cabinet is not a second drive.",
+   "confidence": "medium",
+   "notes": "No separate SF-1 fan tag, electrical circuit or feeder length is shown."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "M",
+   "description": "48\"x48\" outside-air control damper with associated triangular M symbol.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "M01 specifies a new outside-air control damper.",
+   "evidence": [
+    {
+     "x": 0.548,
+     "y": 0.422,
+     "what": "Vertical damper graphic at outside-air opening"
+    },
+    {
+     "x": 0.542,
+     "y": 0.506,
+     "what": "M symbol linked to vertical element"
+    }
+   ],
+   "not_counted": "M symbol is not priced as a second damper; small-scale copy omitted.",
+   "confidence": "high",
+   "notes": "Include actuation with the damper unless furnished as part of the unit package."
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "M",
+   "description": "40\"x24\" return-air control damper with associated triangular M symbol.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "M01 specifies a new return-air control damper.",
+   "evidence": [
+    {
+     "x": 0.559,
+     "y": 0.466,
+     "what": "M symbol and leader at mixing-box connection"
+    }
+   ],
+   "not_counted": "Small-scale copy and M01 legend text.",
+   "confidence": "high",
+   "notes": "Include actuation; verify damper and actuator supply responsibility."
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "M04",
+   "description": "Enlarge the existing outside-air opening to 48\"x48\" and seal airtight within the retained louver face.",
+   "trade": "architectural",
+   "measure": "area",
+   "quantity": 16,
+   "quantity_range": null,
+   "unit": "SF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "M04 specifies enlargement and sealing.",
+   "evidence": [
+    {
+     "x": 0.533,
+     "y": 0.425,
+     "what": "Plan callout at opening"
+    },
+    {
+     "x": 0.723,
+     "y": 0.117,
+     "what": "Finished opening dimensions"
+    }
+   ],
+   "not_counted": "Existing louver face is not new opening area.",
+   "confidence": "high",
+   "notes": "16 SF is the finished opening area, not the net area of material removed."
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": null,
+   "description": "Existing 80\"x54\" outside-air louver.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "M04 expressly says the louver remains.",
+   "evidence": [
+    {
+     "x": 0.545,
+     "y": 0.423,
+     "what": "Louver/opening location on enlarged plan"
+    },
+    {
+     "x": 0.796,
+     "y": 0.117,
+     "what": "Existing louver size"
+    }
+   ],
+   "not_counted": "M04 opening modification is separate.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "M05",
+   "description": "New transition/mixing box with 48\"x48\" outside-air intake, 40\"x24\" return connection, and outlet to match unit intake; 67\"x67\" basis of design.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "M05 requires a new box.",
+   "evidence": [
+    {
+     "x": 0.551,
+     "y": 0.449,
+     "what": "Plan callout to mixing box"
+    }
+   ],
+   "not_counted": "Small-scale outline and M05 legend entry.",
+   "confidence": "high",
+   "notes": "Include the connection transitions; no sheet-metal surface area is dimensioned."
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "M05",
+   "description": "12\"x24\" access door in the mixing box.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "M05 specifies one door as a box component.",
+   "evidence": [
+    {
+     "x": 0.551,
+     "y": 0.449,
+     "what": "Parent box location"
+    },
+    {
+     "x": 0.737,
+     "y": 0.125,
+     "what": "Access-door requirement"
+    }
+   ],
+   "not_counted": "No separately tagged second door.",
+   "confidence": "high",
+   "notes": "Component breakout; do not add again if included in the box price."
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "14\"\u00d8 SA",
+   "description": "Two new 14-inch round spiral supply-duct branches from AC-2(E) to the A / 1000 locations.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": 17.5,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "M06 calls for new spiral duct.",
+   "evidence": [
+    {
+     "x": 0.143,
+     "y": 0.604,
+     "what": "West branch size label"
+    },
+    {
+     "x": 0.178,
+     "y": 0.604,
+     "what": "East branch size label"
+    },
+    {
+     "x": 0.168,
+     "y": 0.604,
+     "what": "M06 plan callout"
+    }
+   ],
+   "not_counted": "Tile overlap and existing 18\"x10\" exhaust duct below.",
+   "confidence": "medium",
+   "notes": "Scaled horizontal end-to-end branch footage; field-verify fitting takeoffs."
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "A / 1000",
+   "description": "Two tagged short horizontal outlet symbols on the new spiral duct; type A, 1000 indicated at each.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Placed at the ends of the new M06 duct.",
+   "evidence": [
+    {
+     "x": 0.121,
+     "y": 0.619,
+     "what": "West A / 1000 symbol and tag"
+    },
+    {
+     "x": 0.198,
+     "y": 0.619,
+     "what": "East A / 1000 symbol and tag"
+    }
+   ],
+   "not_counted": "Existing dash-over-number airflow tags elsewhere.",
+   "confidence": "high",
+   "notes": "Outlet construction is not defined by a schedule on this sheet."
+  },
+  {
+   "item_id": "I15",
+   "label_as_printed": "M06",
+   "description": "Gypsum-board wall infill and paint to match existing at the spiral-duct work.",
+   "trade": "architectural",
+   "measure": "area",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "SF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "M06 expressly requires infill and painting.",
+   "evidence": [
+    {
+     "x": 0.168,
+     "y": 0.604,
+     "what": "Work location"
+    },
+    {
+     "x": 0.721,
+     "y": 0.138,
+     "what": "Infill and paint requirement"
+    }
+   ],
+   "not_counted": "M11 ceiling patch is separate.",
+   "confidence": "high",
+   "notes": "Wall patch width and height are not shown."
+  },
+  {
+   "item_id": "I16",
+   "label_as_printed": "S",
+   "description": "Salvaged differential-pressure sensing plate to be reinstalled in the ceiling.",
+   "trade": "controls",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "M07 requires reinstallation, not a new plate.",
+   "evidence": [
+    {
+     "x": 0.212,
+     "y": 0.832,
+     "what": "Boxed S symbol and M07 callout in Corridor 12"
+    }
+   ],
+   "not_counted": "M07 legend entry and references to tubing endpoints.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I17",
+   "label_as_printed": "M07",
+   "description": "New sensing tubing from the salvaged plate to the DP-1 and DP-3 high-side sensing ports.",
+   "trade": "controls",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "M07 directs rerouting new tubing.",
+   "evidence": [
+    {
+     "x": 0.219,
+     "y": 0.832,
+     "what": "Sensing plate work location"
+    },
+    {
+     "x": 0.844,
+     "y": 0.146,
+     "what": "Two named tubing endpoints"
+    }
+   ],
+   "not_counted": "DP-1 and DP-3 are note references, not placed new devices.",
+   "confidence": "high",
+   "notes": "The actual tubing routes are not drawn."
+  },
+  {
+   "item_id": "I18",
+   "label_as_printed": "T",
+   "description": "New M08 zone temperature sensors tagged (Z1) through (Z9).",
+   "trade": "controls",
+   "measure": "count",
+   "quantity": 9,
+   "quantity_range": [
+    9,
+    9
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "M08 directs new sensor installation at each marked location.",
+   "evidence": [
+    {
+     "x": 0.163,
+     "y": 0.697,
+     "what": "(Z1)"
+    },
+    {
+     "x": 0.157,
+     "y": 0.697,
+     "what": "(Z2)"
+    },
+    {
+     "x": 0.128,
+     "y": 0.854,
+     "what": "(Z3)"
+    },
+    {
+     "x": 0.256,
+     "y": 0.78,
+     "what": "(Z4)"
+    },
+    {
+     "x": 0.302,
+     "y": 0.855,
+     "what": "(Z5)"
+    },
+    {
+     "x": 0.301,
+     "y": 0.558,
+     "what": "(Z6)"
+    },
+    {
+     "x": 0.332,
+     "y": 0.494,
+     "what": "(Z7)"
+    },
+    {
+     "x": 0.445,
+     "y": 0.69,
+     "what": "(Z8)"
+    },
+    {
+     "x": 0.42,
+     "y": 0.732,
+     "what": "(Z9)"
+    }
+   ],
+   "not_counted": "Nine zone-map labels, one M08 legend row, and overlapping tile copies.",
+   "confidence": "high",
+   "notes": "No control cable or conduit routing is drawn."
+  },
+  {
+   "item_id": "I19",
+   "label_as_printed": "M09",
+   "description": "Condensate line from MZU-1 to the existing floor drain.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "M09 calls for new condensate routing.",
+   "evidence": [
+    {
+     "x": 0.642,
+     "y": 0.513,
+     "what": "M09 plan callout by drain"
+    },
+    {
+     "x": 0.746,
+     "y": 0.167,
+     "what": "Line source and destination in note"
+    }
+   ],
+   "not_counted": "Existing drain is not new work; no distinct dimensioned condensate route.",
+   "confidence": "high",
+   "notes": "Confirm route, diameter and vertical drop."
+  },
+  {
+   "item_id": "I20",
+   "label_as_printed": null,
+   "description": "Existing floor drain receiving the new condensate line.",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "M09 identifies an existing drain; new line only.",
+   "evidence": [
+    {
+     "x": 0.652,
+     "y": 0.514,
+     "what": "Striped circular drain symbol at M09"
+    }
+   ],
+   "not_counted": "Small-scale duplicate.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I21",
+   "label_as_printed": "M10",
+   "description": "New 14\"x12\" attic zone supply balance dampers, base-bid allowance.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "M10 expressly includes four new dampers in the base bid; install where missing.",
+   "evidence": [
+    {
+     "x": 0.727,
+     "y": 0.433,
+     "what": "M10 plan callout at zone connections"
+    },
+    {
+     "x": 0.654,
+     "y": 0.187,
+     "what": "Four-damper allowance and nominal size"
+    }
+   ],
+   "not_counted": "Nine zone connections are not nine new dampers; M10 is not a schedule row.",
+   "confidence": "high",
+   "notes": "Verify missing locations and actual duct sizes before purchase."
+  },
+  {
+   "item_id": "I22",
+   "label_as_printed": "M10",
+   "description": "Locate, identify and permanently mark the balance devices in the nine zone supply ducts, with test and balance coordination.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 9,
+   "quantity_range": [
+    9,
+    9
+   ],
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "M10 requires identification for each of the nine zones and final marking after test and balance.",
+   "evidence": [
+    {
+     "x": 0.727,
+     "y": 0.433,
+     "what": "Plan callout"
+    },
+    {
+     "x": 0.814,
+     "y": 0.175,
+     "what": "Nine zone supply ducts specified"
+    }
+   ],
+   "not_counted": "Zone-map labels are reference only; four new dampers are not additional labeling locations.",
+   "confidence": "high",
+   "notes": "Actual damper locations are not drawn in the attic."
+  },
+  {
+   "item_id": "I23",
+   "label_as_printed": "M11",
+   "description": "Patch gypsum ceiling and paint to match existing near Toilet 11 and Waiting Area 3.",
+   "trade": "architectural",
+   "measure": "area",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "SF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "M11 requires ceiling patching and painting.",
+   "evidence": [
+    {
+     "x": 0.259,
+     "y": 0.822,
+     "what": "M11 plan callout at patch location"
+    }
+   ],
+   "not_counted": "M06 wall infill is separate.",
+   "confidence": "high",
+   "notes": "No patch boundary or dimensions shown."
+  },
+  {
+   "item_id": "I24",
+   "label_as_printed": "CWP-1",
+   "description": "Chilled-water pump, mounted above CWP-2 per M12.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Pump and stacking installation shown in new work.",
+   "evidence": [
+    {
+     "x": 0.712,
+     "y": 0.394,
+     "what": "CWP-1 tag and leader"
+    },
+    {
+     "x": 0.747,
+     "y": 0.394,
+     "what": "M12 beside pump pair"
+    }
+   ],
+   "not_counted": "Small-scale pump symbol and M12 legend mention.",
+   "confidence": "high",
+   "notes": "Include coordination of the stacked support with CWP-2."
+  },
+  {
+   "item_id": "I25",
+   "label_as_printed": "CWP-2",
+   "description": "Chilled-water pump, lower pump of the M12 stack.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Pump and stacking installation shown in new work.",
+   "evidence": [
+    {
+     "x": 0.711,
+     "y": 0.403,
+     "what": "CWP-2 tag and leader"
+    }
+   ],
+   "not_counted": "Small-scale pump symbol and M12 legend mention.",
+   "confidence": "high",
+   "notes": "Side-by-side depiction is for clarity, not the installation arrangement."
+  },
+  {
+   "item_id": "I26",
+   "label_as_printed": "M13",
+   "description": "Chilled-water expansion tank mounted tight to the structure above.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "M13 directs mounting the tank and the new-work plan shows its branch.",
+   "evidence": [
+    {
+     "x": 0.759,
+     "y": 0.41,
+     "what": "Dashed tank outline"
+    },
+    {
+     "x": 0.776,
+     "y": 0.405,
+     "what": "M13 callout"
+    }
+   ],
+   "not_counted": "Small-scale tank outline and existing 80-gallon volume tanks.",
+   "confidence": "high",
+   "notes": "Capacity and support details are not on this sheet."
+  },
+  {
+   "item_id": "I27",
+   "label_as_printed": "PHCV",
+   "description": "Tagged valve at the preheat coil piping.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Shown in new coil piping.",
+   "evidence": [
+    {
+     "x": 0.603,
+     "y": 0.524,
+     "what": "PHCV tag and valve symbol"
+    }
+   ],
+   "not_counted": "Small-scale valve graphic.",
+   "confidence": "high",
+   "notes": "Valve selection and trim not scheduled here."
+  },
+  {
+   "item_id": "I28",
+   "label_as_printed": "CCV",
+   "description": "Tagged valve at the chilled-water coil piping.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Shown in new coil piping.",
+   "evidence": [
+    {
+     "x": 0.66,
+     "y": 0.493,
+     "what": "CCV tag above valve symbol"
+    }
+   ],
+   "not_counted": "Small-scale valve graphic.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I29",
+   "label_as_printed": "RHCV",
+   "description": "Tagged valve at the reheat coil piping.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Shown in new coil piping.",
+   "evidence": [
+    {
+     "x": 0.702,
+     "y": 0.512,
+     "what": "RHCV tag beside valve symbol"
+    }
+   ],
+   "not_counted": "Small-scale valve graphic.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I30",
+   "label_as_printed": "OFFSET PIPING AT COIL CONNECTIONS (TYP)",
+   "description": "Coil connection work at the two intake-side coil sections and the discharge-side coil section.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    3,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Three coil sections with paired piping connections are shown at the new unit.",
+   "evidence": [
+    {
+     "x": 0.609,
+     "y": 0.505,
+     "what": "First coil connection pair"
+    },
+    {
+     "x": 0.627,
+     "y": 0.505,
+     "what": "Second coil connection pair"
+    },
+    {
+     "x": 0.714,
+     "y": 0.505,
+     "what": "Discharge-side coil connection pair"
+    }
+   ],
+   "not_counted": "Small-scale duplicates; labeled control valves and straight pipe are listed separately.",
+   "confidence": "medium",
+   "notes": "Count is by coil connection set, not by individual fittings. Verify furnished coil boundaries and trim against M501."
+  },
+  {
+   "item_id": "I31",
+   "label_as_printed": "2 1/2\" CHS",
+   "description": "Chilled-water supply piping in the mechanical room, between the existing volume tank connection and the new coil piping.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": 31,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New-work piping drawn between tie-in and unit.",
+   "evidence": [
+    {
+     "x": 0.687,
+     "y": 0.358,
+     "what": "Upper horizontal supply run"
+    },
+    {
+     "x": 0.747,
+     "y": 0.44,
+     "what": "East-side supply leg"
+    },
+    {
+     "x": 0.674,
+     "y": 0.559,
+     "what": "Lower supply run"
+    }
+   ],
+   "not_counted": "Small-scale duplicate and existing site piping to chiller.",
+   "confidence": "medium",
+   "notes": "Scaled horizontal plan trace; excludes vertical legs, developed offsets and valve trim."
+  },
+  {
+   "item_id": "I32",
+   "label_as_printed": "2 1/2\" CHR",
+   "description": "Chilled-water return piping in the mechanical room, including the drawn routing at the pump pair.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": 29,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New-work piping drawn between existing tie-in, pumps and coil.",
+   "evidence": [
+    {
+     "x": 0.666,
+     "y": 0.362,
+     "what": "Upper return main"
+    },
+    {
+     "x": 0.737,
+     "y": 0.492,
+     "what": "East-side return leg"
+    },
+    {
+     "x": 0.684,
+     "y": 0.495,
+     "what": "Lower return run"
+    }
+   ],
+   "not_counted": "Small-scale duplicate and 3/4-inch branch.",
+   "confidence": "medium",
+   "notes": "Scaled plan trace only. Pump branches are schematic because the pumps will be stacked."
+  },
+  {
+   "item_id": "I33",
+   "label_as_printed": "3/4\" CHR",
+   "description": "Chilled-water return branch at the expansion tank and existing make-up reconnection.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": 4,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New branch drawn to the tank and make-up tie point.",
+   "evidence": [
+    {
+     "x": 0.774,
+     "y": 0.446,
+     "what": "Branch size callout"
+    },
+    {
+     "x": 0.771,
+     "y": 0.457,
+     "what": "End of drawn make-up reconnection branch"
+    }
+   ],
+   "not_counted": "Existing RPZ assembly and pipe beyond the drawn endpoint.",
+   "confidence": "medium",
+   "notes": "Approximate horizontal trace; overhead tank drop is not included."
+  },
+  {
+   "item_id": "I34",
+   "label_as_printed": "2 1/2\" HWS",
+   "description": "Heating-water supply main from the existing boiler/pump system connection to the new coil piping.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": 13.5,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New-work supply run shown to existing tie-in.",
+   "evidence": [
+    {
+     "x": 0.65,
+     "y": 0.559,
+     "what": "Lower horizontal HWS main"
+    },
+    {
+     "x": 0.719,
+     "y": 0.579,
+     "what": "Supply leg to existing system"
+    }
+   ],
+   "not_counted": "Small-scale duplicate, existing boiler manifold, and reducing branches listed separately.",
+   "confidence": "medium",
+   "notes": "Scaled horizontal trace, without vertical offsets."
+  },
+  {
+   "item_id": "I35",
+   "label_as_printed": "2 1/2\" HWR",
+   "description": "Heating-water return runs at existing HHW tank, boiler-side connection and coil piping.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": 27,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New return piping shown between existing tie points and new equipment.",
+   "evidence": [
+    {
+     "x": 0.621,
+     "y": 0.412,
+     "what": "Return at north tank leads"
+    },
+    {
+     "x": 0.615,
+     "y": 0.449,
+     "what": "Parallel return leg"
+    },
+    {
+     "x": 0.626,
+     "y": 0.569,
+     "what": "Boiler-side return tie-in leg"
+    }
+   ],
+   "not_counted": "Small-scale duplicate and smaller separately tagged branches.",
+   "confidence": "medium",
+   "notes": "Approximate plan trace; reconcile changing sizes and coil offsets with M501."
+  },
+  {
+   "item_id": "I36",
+   "label_as_printed": "2\" HWR",
+   "description": "Two-inch heating-water return section at the coil piping.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Size is printed in new coil piping.",
+   "evidence": [
+    {
+     "x": 0.631,
+     "y": 0.542,
+     "what": "2-inch HWR designation"
+    }
+   ],
+   "not_counted": "Not assumed to be the entire adjacent 2 1/2-inch or 1 1/2-inch run.",
+   "confidence": "medium",
+   "notes": "Size-break endpoints are not sufficiently clear to isolate footage."
+  },
+  {
+   "item_id": "I37",
+   "label_as_printed": "1 1/2\" HWS",
+   "description": "Heating-water supply branch to discharge-side coil.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": 2.3,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Drawn and sized at the new coil.",
+   "evidence": [
+    {
+     "x": 0.727,
+     "y": 0.516,
+     "what": "Supply branch size callout and leader"
+    }
+   ],
+   "not_counted": "Small-scale duplicate and main to which branch connects.",
+   "confidence": "medium",
+   "notes": "Scaled branch projection only."
+  },
+  {
+   "item_id": "I38",
+   "label_as_printed": "1 1/2\" HWR",
+   "description": "Heating-water return branch at the RHCV and discharge-side coil.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Drawn and sized at the new coil.",
+   "evidence": [
+    {
+     "x": 0.678,
+     "y": 0.518,
+     "what": "Return branch size callout and leader"
+    }
+   ],
+   "not_counted": "Adjacent common return piping is not all assigned this size.",
+   "confidence": "medium",
+   "notes": "Full branch limits and developed offset are unclear."
+  },
+  {
+   "item_id": "I39",
+   "label_as_printed": "1 1/4\" HWS",
+   "description": "Heating-water supply branch to east-side tie-in.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": 6,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New routing shown to an existing connection.",
+   "evidence": [
+    {
+     "x": 0.737,
+     "y": 0.576,
+     "what": "Supply branch size callout"
+    },
+    {
+     "x": 0.778,
+     "y": 0.498,
+     "what": "Paired supply/return tie-in marker"
+    }
+   ],
+   "not_counted": "Continuation beyond new-work tie-in.",
+   "confidence": "medium",
+   "notes": "Approximate horizontal plan length."
+  },
+  {
+   "item_id": "I40",
+   "label_as_printed": "1 1/4\" HWR",
+   "description": "Heating-water return branch to east-side tie-in.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": 3,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "New routing shown to an existing connection.",
+   "evidence": [
+    {
+     "x": 0.756,
+     "y": 0.496,
+     "what": "Return branch size callout"
+    },
+    {
+     "x": 0.778,
+     "y": 0.498,
+     "what": "Paired supply/return tie-in marker"
+    }
+   ],
+   "not_counted": "Continuation beyond new-work tie-in.",
+   "confidence": "medium",
+   "notes": "Approximate horizontal plan length."
+  },
+  {
+   "item_id": "I41",
+   "label_as_printed": "RECONNECT TO EXISTING MAKE-UP RPZ BACKFLOW PREVENTOR",
+   "description": "Reconnect the new chilled-water make-up branch to the existing RPZ backflow preventor.",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Reconnection is expressly directed at a drawn endpoint.",
+   "evidence": [
+    {
+     "x": 0.771,
+     "y": 0.457,
+     "what": "Drawn connection endpoint"
+    },
+    {
+     "x": 0.813,
+     "y": 0.477,
+     "what": "Reconnection note"
+    }
+   ],
+   "not_counted": "No new RPZ assembly counted; the existing device is referenced but not separately drawn.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I42",
+   "label_as_printed": null,
+   "description": "Unlabeled quartered black-and-white circular callouts with leaders to interfaces; symbol name not defined here.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 7,
+   "quantity_range": [
+    7,
+    7
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Graphics appear to identify connection locations, not seven separately furnished devices.",
+   "evidence": [
+    {
+     "x": 0.263,
+     "y": 0.26,
+     "what": "Chiller connection callout"
+    },
+    {
+     "x": 0.161,
+     "y": 0.604,
+     "what": "Lab duct connection callout"
+    },
+    {
+     "x": 0.555,
+     "y": 0.307,
+     "what": "CW volume tank connection callout"
+    },
+    {
+     "x": 0.626,
+     "y": 0.307,
+     "what": "HHW volume tank connection callout"
+    },
+    {
+     "x": 0.615,
+     "y": 0.588,
+     "what": "Lower return tie-in marker"
+    },
+    {
+     "x": 0.726,
+     "y": 0.591,
+     "what": "Lower supply tie-in marker"
+    },
+    {
+     "x": 0.778,
+     "y": 0.498,
+     "what": "East-side paired tie-in callout"
+    }
+   ],
+   "not_counted": "Leader endpoints are not additional circular symbols; overlapping views not repeated.",
+   "confidence": "high",
+   "notes": "Price the actual joint work with the corresponding pipe, duct or equipment hookups, not as extra devices."
+  },
+  {
+   "item_id": "I43",
+   "label_as_printed": "M01",
+   "description": "Reinstall existing fire alarm devices associated with the air-handler work.",
+   "trade": "fire alarm",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": null,
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "M01 explicitly directs reinstallation.",
+   "evidence": [
+    {
+     "x": 0.664,
+     "y": 0.391,
+     "what": "Parent work location"
+    },
+    {
+     "x": 0.864,
+     "y": 0.089,
+     "what": "Fire alarm reinstallation requirement"
+    }
+   ],
+   "not_counted": "No individual new fire alarm devices or circuit runs are drawn.",
+   "confidence": "high",
+   "notes": "One work allowance, not a device count."
+  },
+  {
+   "item_id": "I44",
+   "label_as_printed": "EXT PAD",
+   "description": "Pad identified by leader at the MZU-1 installation.",
+   "trade": "architectural",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "M01 describes the unit support as an existing pad; no new pad is dimensioned.",
+   "evidence": [
+    {
+     "x": 0.762,
+     "y": 0.471,
+     "what": "EXT PAD leader"
+    },
+    {
+     "x": 0.838,
+     "y": 0.083,
+     "what": "Existing pad described in M01"
+    }
+   ],
+   "not_counted": "Small-scale copy; outdoor chiller pad is separate.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I45",
+   "label_as_printed": "(E) CW VOLUME TANK (80 GAL)",
+   "description": "Existing 80-gallon CW volume tank.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing tank retained; new piping connections are included separately.",
+   "evidence": [
+    {
+     "x": 0.646,
+     "y": 0.273,
+     "what": "Tank leader and label"
+    }
+   ],
+   "not_counted": "Small-scale duplicate and new M13 tank.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I46",
+   "label_as_printed": "(E) HHW VOLUME TANK (80 GAL)",
+   "description": "Existing 80-gallon HHW volume tank.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing tank retained; new piping connections are included separately.",
+   "evidence": [
+    {
+     "x": 0.646,
+     "y": 0.282,
+     "what": "Tank leader and label"
+    }
+   ],
+   "not_counted": "Small-scale duplicate.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I47",
+   "label_as_printed": "(E) DDC CABINET",
+   "description": "Two existing DDC cabinets, one by the SF-1 VFD and one on the north side of the enlarged plan.",
+   "trade": "controls",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Marked existing; no replacement cabinet specified.",
+   "evidence": [
+    {
+     "x": 0.523,
+     "y": 0.546,
+     "what": "West cabinet label"
+    },
+    {
+     "x": 0.711,
+     "y": 0.32,
+     "what": "North cabinet label"
+    }
+   ],
+   "not_counted": "VFD is a separate tagged item, not a third cabinet.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I48",
+   "label_as_printed": "BLR-1(E); BLR-2(E)",
+   "description": "Two existing boilers.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Both tagged existing; no boiler replacement shown.",
+   "evidence": [
+    {
+     "x": 0.625,
+     "y": 0.606,
+     "what": "BLR-1(E)"
+    },
+    {
+     "x": 0.659,
+     "y": 0.606,
+     "what": "BLR-2(E)"
+    }
+   ],
+   "not_counted": "Small-scale boiler outlines.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I49",
+   "label_as_printed": "HWP-1(E); HWP-2(E)",
+   "description": "Two existing heating-water pumps.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Both tagged existing; no equipment replacement shown.",
+   "evidence": [
+    {
+     "x": 0.706,
+     "y": 0.58,
+     "what": "HWP-1(E)"
+    },
+    {
+     "x": 0.706,
+     "y": 0.639,
+     "what": "HWP-2(E)"
+    }
+   ],
+   "not_counted": "Small-scale symbols and new CWP pair.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I50",
+   "label_as_printed": "ET-1(E)",
+   "description": "Existing tank in the boiler/pump circuit.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Tagged existing; no new tank at this location.",
+   "evidence": [
+    {
+     "x": 0.683,
+     "y": 0.581,
+     "what": "ET-1(E) tag by circular tank symbol"
+    }
+   ],
+   "not_counted": "Small-scale duplicate and M13 expansion tank.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I51",
+   "label_as_printed": "WH-1(E)",
+   "description": "Existing water heater.",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Tagged existing; no replacement or modification identified.",
+   "evidence": [
+    {
+     "x": 0.748,
+     "y": 0.609,
+     "what": "WH-1(E) tag within circular equipment outline"
+    }
+   ],
+   "not_counted": "Small-scale duplicate.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I52",
+   "label_as_printed": "AC-2(E)",
+   "description": "Existing air-conditioning unit serving the two new spiral supply branches.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Unit is existing; its new duct connection is part of the M06 work.",
+   "evidence": [
+    {
+     "x": 0.153,
+     "y": 0.639,
+     "what": "AC-2(E) tag and leader to connection"
+    }
+   ],
+   "not_counted": "New spiral duct is a separate run.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I53",
+   "label_as_printed": "CU-1(E); CU-2(E)",
+   "description": "Two existing condensing units near the lab wall.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Both tagged existing; no condensing-unit replacement shown.",
+   "evidence": [
+    {
+     "x": 0.19,
+     "y": 0.593,
+     "what": "CU-1(E)"
+    },
+    {
+     "x": 0.155,
+     "y": 0.586,
+     "what": "CU-2(E)"
+    }
+   ],
+   "not_counted": "Overlapping tile copies.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I54",
+   "label_as_printed": "AC-3",
+   "description": "Tagged AC equipment at the garage exterior wall.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Drawn in light background linework, but not marked (E) and no installation keynote is present.",
+   "evidence": [
+    {
+     "x": 0.375,
+     "y": 0.286,
+     "what": "AC-3 tag and wall equipment outline"
+    }
+   ],
+   "not_counted": "Tile overlap and nearby EF-2.1(E).",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I55",
+   "label_as_printed": "H-1 (E); H-2 (E); H-3 (E)",
+   "description": "Existing H-tagged rectangular and circular symbols connected to exhaust-air ductwork; equipment type is not defined on this sheet.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    3,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "All tagged existing with no modification keyed.",
+   "evidence": [
+    {
+     "x": 0.084,
+     "y": 0.618,
+     "what": "H-1 (E)"
+    },
+    {
+     "x": 0.174,
+     "y": 0.741,
+     "what": "H-2 (E)"
+    },
+    {
+     "x": 0.174,
+     "y": 0.757,
+     "what": "H-3 (E)"
+    }
+   ],
+   "not_counted": "Exhaust duct runs and overlapping tile copies.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I56",
+   "label_as_printed": "EF-1.1(E); EF-2.1(E)",
+   "description": "Existing EF-tagged exhaust equipment in Waiting 17 and at the garage wall.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Both tagged existing; no replacement indicated.",
+   "evidence": [
+    {
+     "x": 0.11,
+     "y": 0.829,
+     "what": "EF-1.1(E)"
+    },
+    {
+     "x": 0.37,
+     "y": 0.304,
+     "what": "EF-2.1(E)"
+    }
+   ],
+   "not_counted": "Tile overlap and separate XEF symbols.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I57",
+   "label_as_printed": "XEF-1(E); XEF-2(E); XEF-3(E); XEF-4(E); XEF-5(E); XEF-6(E); XEF-7(E); XEF-8(E)",
+   "description": "Existing XEF-tagged exhaust equipment, typically shown as a small box with a circle or by a leader to that symbol.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Each of these eight tags carries (E) and no new-work keynote.",
+   "evidence": [
+    {
+     "x": 0.236,
+     "y": 0.799,
+     "what": "XEF-1(E)"
+    },
+    {
+     "x": 0.331,
+     "y": 0.779,
+     "what": "XEF-2(E)"
+    },
+    {
+     "x": 0.335,
+     "y": 0.76,
+     "what": "XEF-3(E)"
+    },
+    {
+     "x": 0.361,
+     "y": 0.785,
+     "what": "XEF-4(E)"
+    },
+    {
+     "x": 0.383,
+     "y": 0.785,
+     "what": "XEF-5(E)"
+    },
+    {
+     "x": 0.368,
+     "y": 0.536,
+     "what": "XEF-6(E)"
+    },
+    {
+     "x": 0.375,
+     "y": 0.519,
+     "what": "XEF-7(E)"
+    },
+    {
+     "x": 0.425,
+     "y": 0.497,
+     "what": "XEF-8(E)"
+    }
+   ],
+   "not_counted": "XEF-9 tracked separately because it is not marked (E).",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I58",
+   "label_as_printed": "XEF-9",
+   "description": "XEF-tagged square-with-circle exhaust equipment symbol in Evidence 9.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Light background graphics match existing XEF equipment, but this tag has no (E) suffix or installation note.",
+   "evidence": [
+    {
+     "x": 0.204,
+     "y": 0.806,
+     "what": "XEF-9 tag and symbol below it"
+    }
+   ],
+   "not_counted": "Existing XEF-1(E) through XEF-8(E) counted separately.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I59",
+   "label_as_printed": "RF-1(E)",
+   "description": "Existing RF-tagged inline equipment at a return-air duct transition.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Tagged existing, with no new work indicated at equipment.",
+   "evidence": [
+    {
+     "x": 0.409,
+     "y": 0.538,
+     "what": "RF-1(E) tag and leader"
+    }
+   ],
+   "not_counted": "Adjacent XEF tags are separate.",
+   "confidence": "high",
+   "notes": "No equipment definition or schedule is on this sheet."
+  },
+  {
+   "item_id": "I60",
+   "label_as_printed": "-",
+   "description": "Placed triangular dash-over-number airflow tags on the first-floor system, distinct from the two A / 1000 tags.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 22,
+   "quantity_range": [
+    22,
+    22
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Associated distribution is shown as existing/background; whether individual locations are in test-and-balance scope is not specified here.",
+   "evidence": [
+    {
+     "x": 0.078,
+     "y": 0.813,
+     "what": "145"
+    },
+    {
+     "x": 0.115,
+     "y": 0.656,
+     "what": "375"
+    },
+    {
+     "x": 0.145,
+     "y": 0.829,
+     "what": "220"
+    },
+    {
+     "x": 0.138,
+     "y": 0.875,
+     "what": "300"
+    },
+    {
+     "x": 0.36,
+     "y": 0.874,
+     "what": "515"
+    },
+    {
+     "x": 0.29,
+     "y": 0.595,
+     "what": "460"
+    },
+    {
+     "x": 0.29,
+     "y": 0.72,
+     "what": "465"
+    },
+    {
+     "x": 0.436,
+     "y": 0.518,
+     "what": "250"
+    },
+    {
+     "x": 0.418,
+     "y": 0.705,
+     "what": "190"
+    },
+    {
+     "x": 0.425,
+     "y": 0.833,
+     "what": "635"
+    }
+   ],
+   "not_counted": "Two A / 1000 tags, overlapping tile copies and faint untagged branch symbols.",
+   "confidence": "high",
+   "notes": "These are airflow-tag locations, not a one-for-one count of new air outlets. Some tags refer to a duct serving multiple symbols."
+  },
+  {
+   "item_id": "I61",
+   "label_as_printed": null,
+   "description": "Light-line square symbols with an X or diagonal, generally at duct ends or flex branches; exact symbol names not given here.",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 35,
+   "quantity_range": [
+    31,
+    39
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Shown as reference distribution with no new installation keynote at these symbols.",
+   "evidence": [
+    {
+     "x": 0.115,
+     "y": 0.663,
+     "what": "Square-X at lab-side flexible branch"
+    },
+    {
+     "x": 0.189,
+     "y": 0.64,
+     "what": "Square-X at instrument-area branch"
+    },
+    {
+     "x": 0.114,
+     "y": 0.881,
+     "what": "Square-X at Reception 16 branch"
+    },
+    {
+     "x": 0.362,
+     "y": 0.883,
+     "what": "Square-X at conference-room branch"
+    },
+    {
+     "x": 0.46,
+     "y": 0.552,
+     "what": "Square-X at east office branch"
+    },
+    {
+     "x": 0.417,
+     "y": 0.687,
+     "what": "Larger diagonal square in Break Room 50"
+    }
+   ],
+   "not_counted": "Airflow annotation triangles, XEF symbols and overlapping tile copies; not treated as new terminal replacements.",
+   "confidence": "low",
+   "notes": "Faint branch ends and inline symbols are difficult to separate consistently without the symbol legend."
+  },
+  {
+   "item_id": "I62",
+   "label_as_printed": null,
+   "description": "Existing supply-air distribution, including labeled 20\"x12\", 18\"x12\", 16\"x12\", 14\"x12\", 12\"x12\", 10\"x10\", 8\"x12\" and 8\"x8\" trunk sections and light-line branches.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Runs are marked (E) or drawn as branches of existing ductwork; new spiral duct is separate.",
+   "evidence": [
+    {
+     "x": 0.39,
+     "y": 0.471,
+     "what": "(E) 20\"x12\" SA"
+    },
+    {
+     "x": 0.32,
+     "y": 0.782,
+     "what": "(E) 18\"x12\" SA"
+    },
+    {
+     "x": 0.235,
+     "y": 0.754,
+     "what": "(E) 16\"x12\" SA"
+    },
+    {
+     "x": 0.241,
+     "y": 0.689,
+     "what": "(E) 14\"x12\" SA"
+    },
+    {
+     "x": 0.325,
+     "y": 0.647,
+     "what": "(E) 12\"x12\" SA"
+    },
+    {
+     "x": 0.317,
+     "y": 0.469,
+     "what": "(E) 10\"x10\" SA"
+    },
+    {
+     "x": 0.24,
+     "y": 0.832,
+     "what": "(E) 8\"x12\" SA"
+    },
+    {
+     "x": 0.108,
+     "y": 0.734,
+     "what": "(E) 8\"x8\" SA"
+    }
+   ],
+   "not_counted": "Repeated size labels are not separate runs; 14-inch spiral and unmarked 6-inch duct are separate entries.",
+   "confidence": "high",
+   "notes": "Full network footage is not assigned where branches and continuations lack clear endpoints."
+  },
+  {
+   "item_id": "I63",
+   "label_as_printed": "6\"\u00d8 SA",
+   "description": "Small round supply-air run near Storage 39 and Polygraph 42.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Unmarked as existing but drawn in light linework with no installation keynote.",
+   "evidence": [
+    {
+     "x": 0.286,
+     "y": 0.476,
+     "what": "Vertical 6-inch SA size label at duct leader"
+    }
+   ],
+   "not_counted": "Not included in the M06 spiral duct quantity.",
+   "confidence": "medium",
+   "notes": "The complete run limits are not clear."
+  },
+  {
+   "item_id": "I64",
+   "label_as_printed": null,
+   "description": "Existing return-air distribution, including 36\"x20\", 24\"x12\", 20\"x20\", 14\"x12\" and 12\"x12\" runs, and the existing 40\"x24\" duct referenced for the new mixing box.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing duct remains; new connections and transition box are in scope separately.",
+   "evidence": [
+    {
+     "x": 0.593,
+     "y": 0.587,
+     "what": "(E) 36\"x20\" RA at enlarged room"
+    },
+    {
+     "x": 0.307,
+     "y": 0.595,
+     "what": "(E) 36\"x20\" RA main"
+    },
+    {
+     "x": 0.346,
+     "y": 0.723,
+     "what": "(E) 24\"x12\" RA"
+    },
+    {
+     "x": 0.352,
+     "y": 0.511,
+     "what": "(E) 20\"x20\" RA"
+    },
+    {
+     "x": 0.343,
+     "y": 0.868,
+     "what": "(E) 14\"x12\" RA"
+    },
+    {
+     "x": 0.437,
+     "y": 0.789,
+     "what": "(E) 12\"x12\" RA"
+    },
+    {
+     "x": 0.707,
+     "y": 0.131,
+     "what": "M05 reference to existing 40\"x24\" RA"
+    }
+   ],
+   "not_counted": "Repeated size labels and the mechanical-room enlargement are not additional runs.",
+   "confidence": "high",
+   "notes": "Reference network; complete branch and connection limits are not resolved."
+  },
+  {
+   "item_id": "I65",
+   "label_as_printed": null,
+   "description": "Existing exhaust-air runs labeled 20\"x24\", 18\"x20\", 18\"x10\", 8\"x8\", 14\"\u00d8 and 10\"\u00d8.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "All listed runs are labeled existing and have no replacement instruction.",
+   "evidence": [
+    {
+     "x": 0.113,
+     "y": 0.807,
+     "what": "(E) 20\"x24\" EA"
+    },
+    {
+     "x": 0.096,
+     "y": 0.737,
+     "what": "West (E) 18\"x20\" EA leg"
+    },
+    {
+     "x": 0.124,
+     "y": 0.742,
+     "what": "East (E) 18\"x20\" EA leg"
+    },
+    {
+     "x": 0.198,
+     "y": 0.627,
+     "what": "(E) 18\"x10\" EA"
+    },
+    {
+     "x": 0.206,
+     "y": 0.795,
+     "what": "(E) 8\"x8\" EA"
+    },
+    {
+     "x": 0.141,
+     "y": 0.737,
+     "what": "(E) 14\"\u00d8 EA"
+    },
+    {
+     "x": 0.094,
+     "y": 0.653,
+     "what": "(E) 10\"\u00d8 EA"
+    }
+   ],
+   "not_counted": "Tile overlap and separately tagged exhaust equipment.",
+   "confidence": "high",
+   "notes": "No new exhaust run footage is assigned."
+  },
+  {
+   "item_id": "I66",
+   "label_as_printed": null,
+   "description": "Existing hydronic continuations between CH-1 and the building, and the retained boiler/pump manifold piping.",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Background continuations serve existing tie-ins; M03 directs use of existing chiller stubouts.",
+   "evidence": [
+    {
+     "x": 0.282,
+     "y": 0.28,
+     "what": "Paired chiller-to-building continuation lines"
+    },
+    {
+     "x": 0.655,
+     "y": 0.623,
+     "what": "Light-line pipe at retained boiler manifold"
+    },
+    {
+     "x": 0.728,
+     "y": 0.612,
+     "what": "Light-line existing pump piping"
+    }
+   ],
+   "not_counted": "New local tie-ins, enlarged-view copies and new sized pipe runs.",
+   "confidence": "medium",
+   "notes": "Existing route and elevations are not fully shown."
+  }
+ ],
+ "raw": null
+}

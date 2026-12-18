@@ -1,0 +1,787 @@
+{
+ "sheet_id": "PLUMB",
+ "model": "google/gemini-4-hydrogen",
+ "read": 3,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.126221,
+ "secs": 60.9,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "1",
+   "description": "2\" drain trap (per Keynote 1)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.341,
+     "y": 0.16,
+     "what": "drain trap symbol + keynote 1 (Women's shower 1)"
+    },
+    {
+     "x": 0.341,
+     "y": 0.192,
+     "what": "drain trap symbol + keynote 1 (Women's shower 2)"
+    },
+    {
+     "x": 0.341,
+     "y": 0.229,
+     "what": "drain trap symbol + keynote 1 (Women's shower 3)"
+    },
+    {
+     "x": 0.34,
+     "y": 0.268,
+     "what": "drain trap symbol + keynote 1 (Women's shower 4)"
+    },
+    {
+     "x": 0.612,
+     "y": 0.159,
+     "what": "drain trap symbol + keynote 1 (Men's shower 1)"
+    },
+    {
+     "x": 0.612,
+     "y": 0.194,
+     "what": "drain trap symbol + keynote 1 (Men's shower 2)"
+    },
+    {
+     "x": 0.612,
+     "y": 0.229,
+     "what": "drain trap symbol + keynote 1 (Men's shower 3)"
+    },
+    {
+     "x": 0.611,
+     "y": 0.274,
+     "what": "drain trap symbol + keynote 1 (Men's shower 4)"
+    }
+   ],
+   "not_counted": "1 keynote list entry",
+   "confidence": "high",
+   "notes": "Shown on Underfloor Plan (Plan 1)."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "TD",
+   "description": "Linear shower drain, full width of shower stall (per Keynote 2 and PML)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.353,
+     "y": 0.644,
+     "what": "TD + keynote 2 (Women's shower 1)"
+    },
+    {
+     "x": 0.353,
+     "y": 0.663,
+     "what": "TD + keynote 2 (Women's shower 2)"
+    },
+    {
+     "x": 0.353,
+     "y": 0.697,
+     "what": "TD + keynote 2 (Women's shower 3)"
+    },
+    {
+     "x": 0.353,
+     "y": 0.73,
+     "what": "TD + keynote 2 (Women's shower 4)"
+    },
+    {
+     "x": 0.6,
+     "y": 0.645,
+     "what": "TD + keynote 2 (Men's shower 1)"
+    },
+    {
+     "x": 0.6,
+     "y": 0.679,
+     "what": "TD + keynote 2 (Men's shower 2)"
+    },
+    {
+     "x": 0.6,
+     "y": 0.699,
+     "what": "TD + keynote 2 (Men's shower 3)"
+    },
+    {
+     "x": 0.6,
+     "y": 0.746,
+     "what": "TD + keynote 2 (Men's shower 4)"
+    }
+   ],
+   "not_counted": "1 keynote list entry",
+   "confidence": "high",
+   "notes": "Shown on Level 01 Plan (Plan 2)."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "SHV",
+   "description": "Shower head and mixing valve (per Keynote 4 and PML)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.312,
+     "y": 0.635,
+     "what": "SHV + keynote 4 (Women's shower 1)"
+    },
+    {
+     "x": 0.312,
+     "y": 0.67,
+     "what": "SHV + keynote 4 (Women's shower 2)"
+    },
+    {
+     "x": 0.312,
+     "y": 0.706,
+     "what": "SHV + keynote 4 (Women's shower 3)"
+    },
+    {
+     "x": 0.315,
+     "y": 0.759,
+     "what": "SHV + keynote 4 (Women's shower 4)"
+    },
+    {
+     "x": 0.643,
+     "y": 0.635,
+     "what": "SHV + keynote 4 (Men's shower 1)"
+    },
+    {
+     "x": 0.643,
+     "y": 0.67,
+     "what": "SHV + keynote 4 (Men's shower 2)"
+    },
+    {
+     "x": 0.643,
+     "y": 0.705,
+     "what": "SHV + keynote 4 (Men's shower 3)"
+    },
+    {
+     "x": 0.642,
+     "y": 0.751,
+     "what": "SHV + keynote 4 (Men's shower 4)"
+    }
+   ],
+   "not_counted": "1 keynote list entry",
+   "confidence": "high",
+   "notes": "Shown on Level 01 Plan (Plan 2)."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "WCFV",
+   "description": "Water closet flush valve (per Keynote 3 and PML)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 10,
+   "quantity_range": [
+    10,
+    10
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.438,
+     "y": 0.641,
+     "what": "WCFV + keynote 3 (Women's WC 1)"
+    },
+    {
+     "x": 0.438,
+     "y": 0.677,
+     "what": "WCFV + keynote 3 (Women's WC 2)"
+    },
+    {
+     "x": 0.438,
+     "y": 0.713,
+     "what": "WCFV + keynote 3 (Women's WC 3)"
+    },
+    {
+     "x": 0.438,
+     "y": 0.752,
+     "what": "WCFV + keynote 3 (Women's WC 4)"
+    },
+    {
+     "x": 0.438,
+     "y": 0.8,
+     "what": "WCFV + keynote 3 (Women's WC 5)"
+    },
+    {
+     "x": 0.488,
+     "y": 0.648,
+     "what": "WCFV + keynote 3 (Men's WC 1)"
+    },
+    {
+     "x": 0.485,
+     "y": 0.685,
+     "what": "WCFV + keynote 3 (Men's WC 2)"
+    },
+    {
+     "x": 0.485,
+     "y": 0.701,
+     "what": "WCFV + keynote 3 (Men's WC 3)"
+    },
+    {
+     "x": 0.485,
+     "y": 0.738,
+     "what": "WCFV + keynote 3 (Men's WC 4)"
+    },
+    {
+     "x": 0.496,
+     "y": 0.8,
+     "what": "WCFV + keynote 3 (Men's WC 5)"
+    }
+   ],
+   "not_counted": "1 keynote list entry",
+   "confidence": "high",
+   "notes": "Shown on Level 01 Plan (Plan 2)."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "URFV",
+   "description": "Urinal flush valve (per Keynote 3 and PML)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.53,
+     "y": 0.687,
+     "what": "URFV + keynote 3 (Urinal 1)"
+    },
+    {
+     "x": 0.53,
+     "y": 0.705,
+     "what": "URFV + keynote 3 (Urinal 2)"
+    },
+    {
+     "x": 0.53,
+     "y": 0.721,
+     "what": "URFV + keynote 3 (Urinal 3)"
+    },
+    {
+     "x": 0.53,
+     "y": 0.761,
+     "what": "URFV + keynote 3 (Urinal 4)"
+    }
+   ],
+   "not_counted": "1 keynote list entry",
+   "confidence": "high",
+   "notes": "Shown in Men's Latrine 120 on Level 01 Plan (Plan 2)."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "FCO",
+   "description": "Floor cleanout with flush cover plate and 3\" SAN riser (per Keynotes 9, 10 and PML)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.362,
+     "y": 0.622,
+     "what": "FCO + keynote 10 (Women's Latrine 119)"
+    },
+    {
+     "x": 0.59,
+     "y": 0.622,
+     "what": "FCO + keynote 10 (Men's Latrine 120)"
+    }
+   ],
+   "not_counted": "2 Keynote 9 callouts on Underfloor Plan (3\"SAN UP TO FLOOR CLEANOUT) representing the risers to these 2 FCOs; 2 keynote list entries",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "YCO-1",
+   "description": "Yard cleanout with 4\" SAN riser (per Keynote 6)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.368,
+     "y": 0.871,
+     "what": "YCO-1 symbol + tag on Level 01 Plan"
+    }
+   ],
+   "not_counted": "1 Keynote 6 callout on Underfloor Plan (0.345, 0.395) representing the 4\"SAN up to YCO-1; 1 keynote list entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "WH-1",
+   "description": "Gas fired water heater with neutralization kit and concentric vent (per Keynote 5 and PML)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.35,
+     "y": 0.832,
+     "what": "WH-1 + keynote 5 in Mech. 119A"
+    }
+   ],
+   "not_counted": "1 keynote list entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "7",
+   "description": "Water pipe and fittings modification for water heater installation (per Keynote 7)",
+   "trade": "plumbing",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.315,
+     "y": 0.786,
+     "what": "Keynote 7 pointing to water piping at WH-1 in Mech. 119A"
+    }
+   ],
+   "not_counted": "1 keynote list entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "8",
+   "description": "Natural gas pipe and fittings modification for water heater installation, rigid pipe only (per Keynote 8)",
+   "trade": "plumbing",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.315,
+     "y": 0.801,
+     "what": "Keynote 8 pointing to gas piping at WH-1 in Mech. 119A"
+    }
+   ],
+   "not_counted": "1 keynote list entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "3\"SAN",
+   "description": "3\" sanitary waste piping underfloor",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.368,
+     "y": 0.185,
+     "what": "3\"SAN run at Women's showers"
+    },
+    {
+     "x": 0.565,
+     "y": 0.216,
+     "what": "3\"SAN run at Men's lavatories/urinals"
+    },
+    {
+     "x": 0.609,
+     "y": 0.15,
+     "what": "3\"SAN run at Men's showers"
+    },
+    {
+     "x": 0.484,
+     "y": 0.262,
+     "what": "3\"SAN (TYP. OF 10) branches to WCs"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Length not printed; drawn at 1/4\" = 1'-0\" scale on Underfloor Plan."
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "4\"SAN",
+   "description": "4\" sanitary waste main piping underfloor",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.291,
+     "y": 0.322,
+     "what": "4\"SAN west run"
+    },
+    {
+     "x": 0.48,
+     "y": 0.221,
+     "what": "4\"SAN chase trunk between WCs"
+    },
+    {
+     "x": 0.413,
+     "y": 0.395,
+     "what": "4\"SAN south trunk to yard cleanout"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Length not printed; drawn at 1/4\" = 1'-0\" scale on Underfloor Plan."
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "2\"V UP",
+   "description": "2\" vent riser turning up from underfloor",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    3,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.482,
+     "y": 0.175,
+     "what": "2\"V UP riser"
+    },
+    {
+     "x": 0.448,
+     "y": 0.31,
+     "what": "2\"V UP riser"
+    },
+    {
+     "x": 0.639,
+     "y": 0.175,
+     "what": "2\"V UP riser"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Shown on Underfloor Plan (Plan 1)."
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "WC",
+   "description": "Water closet (existing to remain)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 10,
+   "quantity_range": [
+    10,
+    10
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain per Sheet Note 1",
+   "evidence": [
+    {
+     "x": 0.45,
+     "y": 0.161,
+     "what": "WC (Women's 1)"
+    },
+    {
+     "x": 0.485,
+     "y": 0.161,
+     "what": "WC (Men's 1)"
+    },
+    {
+     "x": 0.45,
+     "y": 0.324,
+     "what": "WC (Women's 5)"
+    },
+    {
+     "x": 0.485,
+     "y": 0.324,
+     "what": "WC (Men's 5)"
+    }
+   ],
+   "not_counted": "10 corresponding greyed-out WC symbols on Level 01 Plan",
+   "confidence": "high",
+   "notes": "Only flush valves (WCFV) are replaced."
+  },
+  {
+   "item_id": "I15",
+   "label_as_printed": "UR",
+   "description": "Urinal (existing to remain)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain per Sheet Note 1",
+   "evidence": [
+    {
+     "x": 0.545,
+     "y": 0.199,
+     "what": "UR 1"
+    },
+    {
+     "x": 0.545,
+     "y": 0.225,
+     "what": "UR 2"
+    },
+    {
+     "x": 0.545,
+     "y": 0.251,
+     "what": "UR 3"
+    },
+    {
+     "x": 0.545,
+     "y": 0.276,
+     "what": "UR 4"
+    }
+   ],
+   "not_counted": "4 corresponding greyed-out UR symbols on Level 01 Plan",
+   "confidence": "high",
+   "notes": "Only flush valves (URFV) are replaced."
+  },
+  {
+   "item_id": "I16",
+   "label_as_printed": "LT",
+   "description": "Lavatory (existing to remain)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain per Sheet Note 1",
+   "evidence": [
+    {
+     "x": 0.386,
+     "y": 0.205,
+     "what": "LT (Women's 1)"
+    },
+    {
+     "x": 0.386,
+     "y": 0.276,
+     "what": "LT (Women's 4)"
+    },
+    {
+     "x": 0.557,
+     "y": 0.205,
+     "what": "LT (Men's 1)"
+    },
+    {
+     "x": 0.557,
+     "y": 0.286,
+     "what": "LT (Men's 4)"
+    }
+   ],
+   "not_counted": "8 corresponding LT symbols on Level 01 Plan",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I17",
+   "label_as_printed": "DF",
+   "description": "Drinking fountain (existing to remain)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain per Sheet Note 1",
+   "evidence": [
+    {
+     "x": 0.479,
+     "y": 0.137,
+     "what": "DF on Underfloor Plan"
+    }
+   ],
+   "not_counted": "1 corresponding greyed-out DF symbol on Level 01 Plan",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I18",
+   "label_as_printed": "FD",
+   "description": "Floor drain (existing to remain)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain per Sheet Note 1",
+   "evidence": [
+    {
+     "x": 0.339,
+     "y": 0.297,
+     "what": "FD on Underfloor Plan"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I19",
+   "label_as_printed": "MB",
+   "description": "Mop basin (existing to remain)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain per Sheet Note 1",
+   "evidence": [
+    {
+     "x": 0.613,
+     "y": 0.332,
+     "what": "MB on Underfloor Plan"
+    }
+   ],
+   "not_counted": "1 corresponding MB label on Level 01 Plan (0.619, 0.802)",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I20",
+   "label_as_printed": "WCO",
+   "description": "Wall cleanout (existing to remain)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    3,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain per Sheet Note 1",
+   "evidence": [
+    {
+     "x": 0.372,
+     "y": 0.194,
+     "what": "WCO at Women's lavatories"
+    },
+    {
+     "x": 0.478,
+     "y": 0.149,
+     "what": "WCO at WC chase"
+    },
+    {
+     "x": 0.563,
+     "y": 0.196,
+     "what": "WCO at Men's lavatories"
+    }
+   ],
+   "not_counted": "3 corresponding WCO labels on Level 01 Plan",
+   "confidence": "high",
+   "notes": ""
+  }
+ ],
+ "raw": null
+}

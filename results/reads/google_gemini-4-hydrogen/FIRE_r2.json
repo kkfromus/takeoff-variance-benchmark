@@ -1,0 +1,12 @@
+{
+ "sheet_id": "FIRE",
+ "model": "google/gemini-4-hydrogen",
+ "read": 2,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.0,
+ "secs": 0.0,
+ "error": "The read operation timed out",
+ "items": null,
+ "raw": null
+}

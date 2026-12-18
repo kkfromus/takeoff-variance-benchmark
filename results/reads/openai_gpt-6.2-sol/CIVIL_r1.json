@@ -1,0 +1,623 @@
+{
+ "sheet_id": "CIVIL",
+ "model": "openai/gpt-6.2-sol",
+ "read": 1,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.164721,
+ "secs": 94.7,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "PROPOSED HEAVY DUTY CONCRETE PAVEMENT",
+   "description": "6.5-inch Class A Portland cement concrete pavement, 4,000 psi mix.",
+   "trade": "civil concrete paving",
+   "measure": "area",
+   "quantity": 13900,
+   "quantity_range": null,
+   "unit": "SF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "The proposed pavement is outlined and highlighted on the site plan.",
+   "evidence": [
+    {
+     "x": 0.566,
+     "y": 0.552,
+     "what": "Proposed pavement label inside the yellow footprint"
+    },
+    {
+     "x": 0.653,
+     "y": 0.31,
+     "what": "North tip of the outlined footprint"
+    },
+    {
+     "x": 0.503,
+     "y": 0.529,
+     "what": "Reentrant corner on the west edge"
+    },
+    {
+     "x": 0.532,
+     "y": 0.736,
+     "what": "South end of the outlined footprint"
+    },
+    {
+     "x": 0.244,
+     "y": 0.198,
+     "what": "0\u201340 foot graphic scale"
+    },
+    {
+     "x": 0.198,
+     "y": 0.244,
+     "what": "Concrete pavement section"
+    }
+   ],
+   "not_counted": "The pavement section, overlapping image tiles, and elevation contours are not additional pavement areas.",
+   "confidence": "medium",
+   "notes": "Approximate net plan area traced to the black outline and rounded to the nearest 100 SF. Base and subgrade are separate layers within the same footprint."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "4\" TYPE I ROLLED STONE BASE",
+   "description": "Four-inch rolled stone base below the proposed concrete pavement.",
+   "trade": "civil paving base",
+   "measure": "area",
+   "quantity": 13900,
+   "quantity_range": null,
+   "unit": "SF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Specified in the pavement section; its plan extent is taken as the proposed pavement footprint.",
+   "evidence": [
+    {
+     "x": 0.109,
+     "y": 0.257,
+     "what": "Base material and thickness note"
+    },
+    {
+     "x": 0.564,
+     "y": 0.56,
+     "what": "Proposed pavement footprint used for base coverage"
+    }
+   ],
+   "not_counted": "The section depiction is not a separate placed area.",
+   "confidence": "medium",
+   "notes": "Net plan coverage only; no extension beyond the slab edge is dimensioned."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "95% COMPACTED SUBGRADE",
+   "description": "Prepare and compact the subgrade beneath the proposed pavement section to 95%.",
+   "trade": "earthwork",
+   "measure": "area",
+   "quantity": 13900,
+   "quantity_range": null,
+   "unit": "SF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Specified under the proposed pavement section; no separate limits are shown.",
+   "evidence": [
+    {
+     "x": 0.109,
+     "y": 0.268,
+     "what": "Subgrade compaction note"
+    },
+    {
+     "x": 0.564,
+     "y": 0.56,
+     "what": "Proposed pavement footprint used for subgrade coverage"
+    }
+   ],
+   "not_counted": "Existing ground contours and adjacent unshaded ground are not additional compaction areas.",
+   "confidence": "medium",
+   "notes": "Does not include a measured undercut, unsuitable-material removal, or imported fill allowance."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": null,
+   "description": "Excavate or trim existing material as needed to establish the proposed pavement section.",
+   "trade": "earthwork",
+   "measure": "lump",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "unclear",
+   "scope_reason": "The new section implies preparation to formation, but the sheet does not identify excavation limits or distinguish excavation from removal of existing surfacing within the footprint.",
+   "evidence": [
+    {
+     "x": 0.56,
+     "y": 0.587,
+     "what": "New paving footprint over existing aerial surface"
+    },
+    {
+     "x": 0.198,
+     "y": 0.257,
+     "what": "Pavement build-up above compacted subgrade"
+    }
+   ],
+   "not_counted": "Explicit curb-and-gutter and flume removals are separate items.",
+   "confidence": "low",
+   "notes": "No excavation volume or general pavement demolition area has been assumed."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "REMOVE CURB AND GUTTER",
+   "description": "Remove existing curb and gutter at the east edge and at the curved south end of the proposed paving footprint.",
+   "trade": "civil demolition",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Two plan leaders expressly identify removal at these locations.",
+   "evidence": [
+    {
+     "x": 0.645,
+     "y": 0.402,
+     "what": "East-edge removal leader tip"
+    },
+    {
+     "x": 0.515,
+     "y": 0.733,
+     "what": "South-end removal leader tip"
+    }
+   ],
+   "not_counted": "No adjacent curb without a removal callout was included. The two leaders identify locations, not two measured lengths.",
+   "confidence": "high",
+   "notes": "Removal endpoints and continuity between the two callouts are not delineated. The full pavement outline was not assumed to be a curb removal limit."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "REMOVE FLUME",
+   "description": "Remove the existing flume indicated at the east edge of the proposed paving.",
+   "trade": "civil demolition",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "A single plan leader identifies one flume for removal.",
+   "evidence": [
+    {
+     "x": 0.624,
+     "y": 0.536,
+     "what": "Flume removal leader tip"
+    }
+   ],
+   "not_counted": "Other drainage features visible in the aerial background have no removal callout.",
+   "confidence": "high",
+   "notes": "Count only; the sheet does not define removal dimensions or show a replacement flume."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "TYPE A",
+   "description": "Expansion joint and doweled tie-in to existing concrete pavement. Detail shows joint sealer, expansion cap, and 3/4-inch diameter smooth dowels, 15 inches long at 12 inches on center; drilled dowels are to be epoxied.",
+   "trade": "civil concrete paving",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "The site note expressly requires doweling into existing concrete pavement per the Type A detail.",
+   "evidence": [
+    {
+     "x": 0.149,
+     "y": 0.09,
+     "what": "Site note requiring the Type A tie-in"
+    },
+    {
+     "x": 0.137,
+     "y": 0.42,
+     "what": "Type A expansion joint detail"
+    },
+    {
+     "x": 0.236,
+     "y": 0.563,
+     "what": "Epoxy requirement for drilled dowels"
+    }
+   ],
+   "not_counted": "Type A symbols in the generic JOINT LOCATION PLAN are not project joint instances. Dowels, epoxy, caps, and sealer are included in the joint item.",
+   "confidence": "high",
+   "notes": "Actual tie-in limits are not keyed on the scaled site plan, so neither joint footage nor dowel count is established."
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "TYPE C",
+   "description": "Sawed pavement joint without tie bars; transverse Type C joints are to be cleaned and filled with bituminous compound after sawing.",
+   "trade": "civil concrete paving",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "The pavement joint notes describe transverse Type C joint work for the concrete paving, but a project-specific layout is not shown.",
+   "evidence": [
+    {
+     "x": 0.236,
+     "y": 0.402,
+     "what": "Type C detail note excluding tie bars"
+    },
+    {
+     "x": 0.106,
+     "y": 0.677,
+     "what": "Transverse sawing, cleaning, and sealing note"
+    }
+   ],
+   "not_counted": "Generic joint diagram lines and solid proposed elevation contours are not measured as joints.",
+   "confidence": "medium",
+   "notes": "Include sawing and sealing in the joint rate."
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "TYPE CS",
+   "description": "Sawed pavement joint with joint sealer and No. 4 tie bars, 30 inches long at 30 inches on center.",
+   "trade": "civil concrete paving",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "unclear",
+   "scope_reason": "The typical detail and schematic show Type CS, but the project plan does not designate its locations or extent.",
+   "evidence": [
+    {
+     "x": 0.235,
+     "y": 0.41,
+     "what": "Type CS requires a tie bar"
+    },
+    {
+     "x": 0.113,
+     "y": 0.831,
+     "what": "CS designation in the generic joint diagram"
+    }
+   ],
+   "not_counted": "Typical joint diagram occurrences and the bar drawn in section are not installed quantities.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "TYPE BS",
+   "description": "Keyed construction joint with steel, joint sealer, and No. 4 bars, 30 inches long at 30 inches on center.",
+   "trade": "civil concrete paving",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "unclear",
+   "scope_reason": "A typical detail is provided, but no Type BS run is assigned on the project site plan.",
+   "evidence": [
+    {
+     "x": 0.135,
+     "y": 0.53,
+     "what": "Type BS keyed construction joint detail"
+    },
+    {
+     "x": 0.164,
+     "y": 0.82,
+     "what": "BS designation in the generic joint diagram"
+    }
+   ],
+   "not_counted": "The BS labels in the generic joint diagram are not project placements.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "TYPE D",
+   "description": "Transverse construction joint at the end of a day's work, with joint sealer and 3/4-inch diameter smooth dowels, 15 inches long at 12 inches on center, lubricated at one end.",
+   "trade": "civil concrete paving",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "The joint note requires Type D at end-of-day stops; the actual locations depend on pour sequencing.",
+   "evidence": [
+    {
+     "x": 0.239,
+     "y": 0.527,
+     "what": "Type D transverse construction joint detail"
+    },
+    {
+     "x": 0.099,
+     "y": 0.775,
+     "what": "End-of-day work joint note"
+    }
+   ],
+   "not_counted": "The illustrative D callout in the generic joint diagram is not a placed construction stop.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "TYPE A ALTERNATE",
+   "description": "Alternate expansion joint detail with concrete sill, tar paper bond breaker, and joint sealer.",
+   "trade": "civil concrete paving",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "unclear",
+   "scope_reason": "The alternate detail is shown, but it is not selected or located on the site plan. The site tie-in note cites Type A.",
+   "evidence": [
+    {
+     "x": 0.137,
+     "y": 0.638,
+     "what": "TYPE A ALTERNATE concrete sill detail"
+    }
+   ],
+   "not_counted": "The alternate was not added to the standard Type A tie-in as a second installation.",
+   "confidence": "high",
+   "notes": "Do not carry as additive base-scope footage."
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "W",
+   "description": "Existing dashed line marked W along the east roadside, with a branch toward the east edge of the drawing.",
+   "trade": "site utilities",
+   "measure": "length",
+   "quantity": 390,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing utility reference outside the paving footprint; no installation, relocation, or removal is indicated.",
+   "evidence": [
+    {
+     "x": 0.827,
+     "y": 0.23,
+     "what": "W-marked east branch"
+    },
+    {
+     "x": 0.838,
+     "y": 0.412,
+     "what": "W-marked roadside line"
+    },
+    {
+     "x": 0.825,
+     "y": 0.807,
+     "what": "Continuation of the same line in the lower plan"
+    }
+   ],
+   "not_counted": "Repeated W labels and overlap between adjacent tiles are not separate runs.",
+   "confidence": "medium",
+   "notes": "Rounded graphic-scale length of the visible linework only; the sheet does not define full utility limits or pipe size."
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "FO",
+   "description": "Existing closely spaced dashed lines marked FO near the northeast access drive and east roadside.",
+   "trade": "communications",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing utility reference with no proposed communications work shown.",
+   "evidence": [
+    {
+     "x": 0.821,
+     "y": 0.058,
+     "what": "Parallel FO-marked linework near the north crop"
+    },
+    {
+     "x": 0.824,
+     "y": 0.214,
+     "what": "FO-marked group near the access drive"
+    },
+    {
+     "x": 0.827,
+     "y": 0.265,
+     "what": "FO-marked group along the roadside"
+    }
+   ],
+   "not_counted": "Repeated FO labels are not additional runs, and adjacent contour dashes were not included.",
+   "confidence": "medium",
+   "notes": "The closely spaced individual routes and their continuation are not clear enough for a reliable summed length."
+  },
+  {
+   "item_id": "I15",
+   "label_as_printed": "RD",
+   "description": "Existing RD-tagged points or leadered symbols beside building edges. The abbreviation is not expanded on this sheet.",
+   "trade": "civil drainage reference",
+   "measure": "count",
+   "quantity": 5,
+   "quantity_range": [
+    4,
+    5
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing building-edge reference features outside the proposed paving, with no work callout.",
+   "evidence": [
+    {
+     "x": 0.364,
+     "y": 0.811,
+     "what": "RD label at upper building edge"
+    },
+    {
+     "x": 0.3,
+     "y": 0.923,
+     "what": "Possible RD instance at the left of the lower building edge"
+    },
+    {
+     "x": 0.36,
+     "y": 0.92,
+     "what": "RD label near the west end of the rectangular feature"
+    },
+    {
+     "x": 0.395,
+     "y": 0.918,
+     "what": "RD label near the east end of the rectangular feature"
+    },
+    {
+     "x": 0.429,
+     "y": 0.917,
+     "what": "RD label with leader toward a round symbol"
+    }
+   ],
+   "not_counted": "Nearby untagged dots were not assumed to be RD instances.",
+   "confidence": "medium",
+   "notes": "The leftmost lower label has an indistinct association with its referenced feature."
+  },
+  {
+   "item_id": "I16",
+   "label_as_printed": null,
+   "description": "Untagged open-circle or partial-circle marks in the existing parking area; name unknown.",
+   "trade": "civil site reference",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    1,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing base-plan marks outside the paving outline with no work callout.",
+   "evidence": [
+    {
+     "x": 0.392,
+     "y": 0.345,
+     "what": "Partial circular mark next to a dashed contour"
+    },
+    {
+     "x": 0.375,
+     "y": 0.389,
+     "what": "Clear untagged open circle"
+    },
+    {
+     "x": 0.459,
+     "y": 0.44,
+     "what": "Faint partial circular mark"
+    }
+   ],
+   "not_counted": "The separately drawn concentric-circle symbol and RD-tagged round symbol are not included.",
+   "confidence": "low",
+   "notes": "Two of the marks are faint and may be incomplete base-map linework."
+  },
+  {
+   "item_id": "I17",
+   "label_as_printed": null,
+   "description": "Untagged concentric-circle symbol where a pair of drawn lines meets near a building; name unknown.",
+   "trade": "civil site reference",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing base-plan symbol away from the proposed pavement, with no work callout.",
+   "evidence": [
+    {
+     "x": 0.32,
+     "y": 0.817,
+     "what": "Concentric-circle symbol beside building"
+    }
+   ],
+   "not_counted": "The separate RD-tagged round symbol is listed under RD.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I18",
+   "label_as_printed": null,
+   "description": "Untagged small open circle with short radial projections beside the east roadside linework; name unknown.",
+   "trade": "civil site reference",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing base-plan symbol with no work callout.",
+   "evidence": [
+    {
+     "x": 0.818,
+     "y": 0.286,
+     "what": "Round symbol with short radial projections"
+    }
+   ],
+   "not_counted": "No similar feature was inferred from the aerial photography.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I19",
+   "label_as_printed": null,
+   "description": "Small solid black dot marks at the entrance and around building edges; name unknown where not associated with a visible leader or tag.",
+   "trade": "civil site reference",
+   "measure": "count",
+   "quantity": 16,
+   "quantity_range": [
+    15,
+    19
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing base-plan marks outside the proposed paving; no work is directed at these points.",
+   "evidence": [
+    {
+     "x": 0.811,
+     "y": 0.124,
+     "what": "Entrance-side solid dot"
+    },
+    {
+     "x": 0.81,
+     "y": 0.189,
+     "what": "Second entrance-side solid dot"
+    },
+    {
+     "x": 0.291,
+     "y": 0.805,
+     "what": "Partly clipped dot at west map edge"
+    },
+    {
+     "x": 0.339,
+     "y": 0.803,
+     "what": "Upper building-edge dot with no readable tag"
+    },
+    {
+     "x": 0.376,
+     "y": 0.9,
+     "what": "Cluster of four solid dots near the rectangular feature"
+    },
+    {
+     "x": 0.43,
+     "y": 0.924,
+     "what": "Solid dots along lower building edge"
+    },
+    {
+     "x": 0.5,
+     "y": 0.896,
+     "what": "Solid dots along the diagonal building edge"
+    }
+   ],
+   "not_counted": "Three dots apparently associated with RD leaders were excluded from the best count. Duplicate tile images were counted once.",
+   "confidence": "low",
+   "notes": "These are counts of drawn marks, not identified fixtures or devices."
+  }
+ ],
+ "raw": null
+}

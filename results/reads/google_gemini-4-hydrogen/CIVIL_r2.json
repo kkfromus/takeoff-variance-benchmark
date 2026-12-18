@@ -1,0 +1,129 @@
+{
+ "sheet_id": "CIVIL",
+ "model": "google/gemini-4-hydrogen",
+ "read": 2,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.047202,
+ "secs": 75.3,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "PROPOSED HEAVY DUTY CONCRETE PAVEMENT",
+   "description": "Proposed heavy duty concrete pavement: 6.5\" Class A Portland Cement Concrete (4,000 PSI mix) over 4\" Type I rolled stone base and 95% compacted subgrade (per detail).",
+   "trade": "civil",
+   "measure": "area",
+   "quantity": 11100,
+   "quantity_range": [
+    10000,
+    12500
+   ],
+   "unit": "SF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.56,
+     "y": 0.56,
+     "what": "yellow shaded polygon labeled PROPOSED HEAVY DUTY CONCRETE PAVEMENT"
+    },
+    {
+     "x": 0.19,
+     "y": 0.29,
+     "what": "HEAVY DUTY CONCRETE PAVEMENT section detail"
+    }
+   ],
+   "not_counted": "Pavement section detail and joint location plan detail are not counted separately",
+   "confidence": "medium",
+   "notes": "Area estimated from the 1\"=20' graphic scale bar; no dimensions printed on plan."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "REMOVE CURB AND GUTTER",
+   "description": "Demolition and removal of existing concrete curb and gutter around the proposed pavement island.",
+   "trade": "civil",
+   "measure": "length",
+   "quantity": 245,
+   "quantity_range": [
+    220,
+    350
+   ],
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.65,
+     "y": 0.4,
+     "what": "callout REMOVE CURB AND GUTTER pointing to east curb of island"
+    },
+    {
+     "x": 0.54,
+     "y": 0.75,
+     "what": "callout REMOVE CURB AND GUTTER pointing to south curb of island"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Length estimated along east and south edges using 1\"=20' graphic scale bar; upper bound includes potential curb along northwest edge."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "REMOVE FLUME",
+   "description": "Demolition and removal of existing concrete drainage flume on east side of proposed pavement island.",
+   "trade": "civil",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.6,
+     "y": 0.59,
+     "what": "callout REMOVE FLUME pointing to flume at east curb"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "TYPE \"A\" EXPANSION JOINT",
+   "description": "Dowel into existing concrete pavement per Type \"A\" expansion joint detail (3/4\" dia. smooth dowel 15\" long @ 12\" centers, epoxied, with joint sealer) per Note 1.",
+   "trade": "civil",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.14,
+     "y": 0.08,
+     "what": "Note 1 requiring contractor to dowel into existing concrete pavement per Type A expansion joint detail"
+    },
+    {
+     "x": 0.13,
+     "y": 0.4,
+     "what": "TYPE A EXPANSION JOINT detail"
+    }
+   ],
+   "not_counted": "Joint location plan detail",
+   "confidence": "medium",
+   "notes": "Required along perimeter interfaces where proposed pavement abuts existing concrete pavement; exact interface length not dimensioned."
+  }
+ ],
+ "raw": null
+}

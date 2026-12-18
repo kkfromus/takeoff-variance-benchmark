@@ -1,0 +1,90 @@
+{
+ "sheet_id": "CIVIL",
+ "model": "google/gemini-3.8-flash",
+ "read": 2,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.02523,
+ "secs": 79.1,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "PROPOSED HEAVY DUTY CONCRETE PAVEMENT",
+   "description": "Heavy duty concrete pavement (6.5\" Class A Portland cement concrete, 4,000 PSI, over 4\" Type 1 rolled stone base on 95% compacted subgrade)",
+   "trade": "civil",
+   "measure": "area",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "SF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.557,
+     "y": 0.55,
+     "what": "Text callout 'PROPOSED HEAVY DUTY CONCRETE PAVEMENT' within yellow-shaded pavement area"
+    }
+   ],
+   "not_counted": "1 section detail 'HEAVY DUTY CONCRETE PAVEMENT' and joint details on left side of sheet",
+   "confidence": "high",
+   "notes": "Irregular polygon area shaded in yellow; dimensions not individually annotated on plan."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "REMOVE CURB AND GUTTER",
+   "description": "Remove existing curb and gutter",
+   "trade": "demolition",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.647,
+     "y": 0.351,
+     "what": "Callout and leader pointing to existing curb and gutter along northeast edge of proposed pavement"
+    },
+    {
+     "x": 0.535,
+     "y": 0.746,
+     "what": "Callout and leader pointing to existing curb and gutter at south radius of proposed pavement"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Two distinct curb removal locations called out along boundary of proposed pavement; lengths not dimensioned."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "REMOVE FLUME",
+   "description": "Remove existing concrete flume",
+   "trade": "demolition",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.619,
+     "y": 0.587,
+     "what": "Callout and leader pointing to existing concrete flume along eastern curb edge"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Single flume demolition callout."
+  }
+ ],
+ "raw": null
+}

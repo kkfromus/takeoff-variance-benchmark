@@ -1,0 +1,158 @@
+{
+ "sheet_id": "STRUCT",
+ "model": "google/gemini-3.8-flash",
+ "read": 2,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.019752,
+ "secs": 33.3,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "HP12x53 PILE TYPICAL",
+   "description": "Steel H-pile foundation (HP 12x53) supporting End Bent 1 footing cap",
+   "trade": "structural",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    3,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.124,
+     "y": 0.28,
+     "what": "Left HP12x53 pile in End Bent 1 Elevation"
+    },
+    {
+     "x": 0.222,
+     "y": 0.28,
+     "what": "Center HP12x53 pile (battered 3:12 per Sect C-C)"
+    },
+    {
+     "x": 0.317,
+     "y": 0.28,
+     "what": "Right HP12x53 pile in End Bent 1 Elevation with callout"
+    }
+   ],
+   "not_counted": "Section views showing pile cut-off / embedment into bent cap",
+   "confidence": "high",
+   "notes": "Pile cut-off elevation 527.80, bottom of cap elevation 526.30 (18\" embedment)."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "(2) L3\"x3\"x3/8\" x 6'-0\"",
+   "description": "Galvanized steel angle L3\"x3\"x3/8\" x 6'-0\" with (7) 3-1/8\" x 1/2\"\u00d8 welded shear studs at 11\" OC at front face of backwall (Detail B)",
+   "trade": "structural",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.304,
+     "y": 0.509,
+     "what": "Callout and detail of angle in Detail B"
+    }
+   ],
+   "not_counted": "Detail B reference callouts in Sections A-A, B-B, and C-C",
+   "confidence": "high",
+   "notes": "Placed 6' each way from CL of trail. Galvanized per ASTM A123."
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "(2) COVER PL 1/4\" x 9\" x 6'-0\"",
+   "description": "Galvanized steel expansion joint cover plate 1/4\" x 9\" x 6'-0\" shop welded to 3/8\" plate (Detail B)",
+   "trade": "structural",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.455,
+     "y": 0.508,
+     "what": "Callout and detail of cover plate in Detail B"
+    }
+   ],
+   "not_counted": "Detail B reference callouts in Sections A-A, B-B, and C-C",
+   "confidence": "high",
+   "notes": "Placed 6' each way from CL of trail over 2\" expansion joint. Galvanized per ASTM A123."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "(2) PL 3/8\" x 4\" x 6'-0\"",
+   "description": "Galvanized steel plate 3/8\" x 4\" x 6'-0\" with (7) 3-1/8\" x 1/2\"\u00d8 welded shear studs at 11\" OC at end of concrete bridge deck (Detail B)",
+   "trade": "structural",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.434,
+     "y": 0.555,
+     "what": "Callout and detail of deck plate in Detail B"
+    }
+   ],
+   "not_counted": "Detail B reference callouts in Sections A-A, B-B, and C-C",
+   "confidence": "high",
+   "notes": "Placed 6' each way from CL of trail. Galvanized per ASTM A123."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "10'-0\" LONG HANDRAIL SECTION",
+   "description": "Handrail section mounted to top of wingwall (per Key Note 3)",
+   "trade": "architectural",
+   "measure": "length",
+   "quantity": 10.0,
+   "quantity_range": [
+    10.0,
+    10.0
+   ],
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Provided by prefabricated pedestrian bridge manufacturer per Key Note 3",
+   "evidence": [
+    {
+     "x": 0.765,
+     "y": 0.777,
+     "what": "Key Note 3 text describing separate 10'-0\" handrail section"
+    },
+    {
+     "x": 0.723,
+     "y": 0.3,
+     "what": "10'-0\" dimension on Elevation E-E"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Attachment base plate design to accommodate pedestrian bridge manufacturer's handrail."
+  }
+ ],
+ "raw": null
+}

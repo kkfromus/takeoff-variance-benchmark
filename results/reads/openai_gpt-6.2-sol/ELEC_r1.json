@@ -1,0 +1,1345 @@
+{
+ "sheet_id": "ELEC",
+ "model": "openai/gpt-6.2-sol",
+ "read": 1,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.210206,
+ "secs": 118.1,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "W2",
+   "description": "Rectangular luminaire tagged W2.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 32,
+   "quantity_range": [
+    32,
+    32
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Drawn in the two lighting work areas identified by keynote 2.",
+   "evidence": [
+    {
+     "x": 0.39,
+     "y": 0.288,
+     "what": "Office 4: 6 W2"
+    },
+    {
+     "x": 0.474,
+     "y": 0.288,
+     "what": "Office 3: 6 W2"
+    },
+    {
+     "x": 0.56,
+     "y": 0.288,
+     "what": "Office 2: 6 W2"
+    },
+    {
+     "x": 0.644,
+     "y": 0.29,
+     "what": "Office 1: 8 W2"
+    },
+    {
+     "x": 0.718,
+     "y": 0.595,
+     "what": "Office 5: 6 W2"
+    }
+   ],
+   "not_counted": "Coincident text-layer copies, overlapping tile views, and the two separately tagged W2E luminaires.",
+   "confidence": "high",
+   "notes": "Fixture specifications are not on E201."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "W2E",
+   "description": "Rectangular luminaire with diagonal hatching, tagged W2E.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Both are drawn in the Office 5 keynote 2 work area.",
+   "evidence": [
+    {
+     "x": 0.684,
+     "y": 0.595,
+     "what": "Upper-left W2E"
+    },
+    {
+     "x": 0.719,
+     "y": 0.72,
+     "what": "Lower-right W2E"
+    }
+   ],
+   "not_counted": "Coincident text-layer copies and overlapping tile views.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "D1",
+   "description": "Small filled-circle luminaire tagged D1.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Both are inside the east-side keynote 3 area; connect to existing lighting circuit and controls.",
+   "evidence": [
+    {
+     "x": 0.729,
+     "y": 0.416,
+     "what": "Upper D1"
+    },
+    {
+     "x": 0.729,
+     "y": 0.482,
+     "what": "Middle D1"
+    }
+   ],
+   "not_counted": "Coincident text-layer copies and overlapping tile views.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "D1E",
+   "description": "Small filled-circle luminaire tagged D1E in the east-side work area.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Inside the east-side keynote 3 area; connect to existing lighting circuit and controls.",
+   "evidence": [
+    {
+     "x": 0.73,
+     "y": 0.549,
+     "what": "Filled-circle D1E outside Lobby 101"
+    }
+   ],
+   "not_counted": "Coincident text-layer copy and overlapping tile views; the south-entry D1E is recorded separately.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "D1E",
+   "description": "Small open-circle luminaire tagged D1E at the south kitchen entrance.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Shown with a lighter open symbol outside the lighting work boundaries, with no work keynote.",
+   "evidence": [
+    {
+     "x": 0.529,
+     "y": 0.82,
+     "what": "South-entry D1E"
+    }
+   ],
+   "not_counted": "Overlapping tile view; east-side D1E is recorded separately.",
+   "confidence": "medium",
+   "notes": "Two D1E tags are visible on the sheet in total; only the east instance is an identified work item."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "OC",
+   "description": "Circular lighting-control symbol labeled OC.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Drawn in keynote 2 areas, where new controls are required as shown.",
+   "evidence": [
+    {
+     "x": 0.411,
+     "y": 0.322,
+     "what": "Office 4"
+    },
+    {
+     "x": 0.495,
+     "y": 0.322,
+     "what": "Office 3"
+    },
+    {
+     "x": 0.581,
+     "y": 0.322,
+     "what": "Office 2"
+    },
+    {
+     "x": 0.684,
+     "y": 0.322,
+     "what": "Office 1"
+    },
+    {
+     "x": 0.697,
+     "y": 0.644,
+     "what": "Office 5 upper OC"
+    },
+    {
+     "x": 0.714,
+     "y": 0.75,
+     "what": "Office 5 lower OC"
+    }
+   ],
+   "not_counted": "Coincident text-layer copies and overlapping tile views.",
+   "confidence": "high",
+   "notes": "Device specification is not given on this sheet."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "LS",
+   "description": "Circular lighting-control symbol labeled LS in the daylight zone.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Drawn in Office 5, a keynote 2 area requiring new controls.",
+   "evidence": [
+    {
+     "x": 0.705,
+     "y": 0.674,
+     "what": "LS symbol"
+    }
+   ],
+   "not_counted": "Coincident text-layer copy and overlapping tile views.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "2B",
+   "description": "Boxed lighting-control symbol labeled 2B at an office entrance.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Drawn at entrances in the keynote 2 areas requiring new controls.",
+   "evidence": [
+    {
+     "x": 0.395,
+     "y": 0.374,
+     "what": "Office 4"
+    },
+    {
+     "x": 0.453,
+     "y": 0.374,
+     "what": "Office 3"
+    },
+    {
+     "x": 0.536,
+     "y": 0.374,
+     "what": "Office 2"
+    },
+    {
+     "x": 0.622,
+     "y": 0.374,
+     "what": "Office 1"
+    },
+    {
+     "x": 0.662,
+     "y": 0.617,
+     "what": "Office 5 north entrance"
+    },
+    {
+     "x": 0.662,
+     "y": 0.696,
+     "what": "Office 5 south entrance"
+    }
+   ],
+   "not_counted": "Coincident text-layer copies and overlapping tile views.",
+   "confidence": "high",
+   "notes": "Exact station type is not defined on E201."
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "{LD6}",
+   "description": "Room-level lighting-control designation printed in braces, with no separate hardware symbol.",
+   "trade": "electrical",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "unclear",
+   "scope_reason": "Four offices carry this designation, but E201 does not establish whether it requires work beyond the devices and wiring already listed.",
+   "evidence": [
+    {
+     "x": 0.433,
+     "y": 0.323,
+     "what": "Office 4 designation"
+    },
+    {
+     "x": 0.517,
+     "y": 0.323,
+     "what": "Office 3 designation"
+    },
+    {
+     "x": 0.605,
+     "y": 0.323,
+     "what": "Office 2 designation"
+    },
+    {
+     "x": 0.667,
+     "y": 0.323,
+     "what": "Office 1 designation"
+    }
+   ],
+   "not_counted": "Duplicate text and tile views; the four designations are not counted as four physical devices.",
+   "confidence": "medium",
+   "notes": "Check E600 before pricing this separately."
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "{LD6D}",
+   "description": "Office 5 lighting-control designation printed in braces, with no separate hardware symbol.",
+   "trade": "electrical",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "unclear",
+   "scope_reason": "E201 does not establish whether this designation requires work beyond the devices and wiring already listed.",
+   "evidence": [
+    {
+     "x": 0.687,
+     "y": 0.611,
+     "what": "Office 5 designation"
+    }
+   ],
+   "not_counted": "Duplicate text and tile views; no separate physical device counted.",
+   "confidence": "medium",
+   "notes": "Check E600 before pricing this separately."
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "S3",
+   "description": "New 3-way toggle switch, shown as a bold S with a 3.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    3,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Two are indicated by keynote 4; one is indicated by keynote 5.",
+   "evidence": [
+    {
+     "x": 0.346,
+     "y": 0.558,
+     "what": "Bold switch at west Assembly entrance, keynote 4"
+    },
+    {
+     "x": 0.655,
+     "y": 0.536,
+     "what": "Bold switch at east Assembly entrance, keynote 4"
+    },
+    {
+     "x": 0.329,
+     "y": 0.635,
+     "what": "Bold switch at Storage 113, keynote 5"
+    }
+   ],
+   "not_counted": "Adjacent light-line S3 switches, keynote bubbles, coincident text-layer numerals, and overlapping tile views.",
+   "confidence": "high",
+   "notes": "Only the two keynote 4 switches receive lockouts."
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "S4",
+   "description": "New 4-way toggle switch, shown as a bold S with a 4.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 4 calls for a new switch with a wall switch lockout.",
+   "evidence": [
+    {
+     "x": 0.53,
+     "y": 0.697,
+     "what": "South Assembly switch immediately below keynote 4"
+    }
+   ],
+   "not_counted": "Keynote bubble 4, nearby light-line switch, and overlapping tile view.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "BRADY 065392",
+   "description": "Wall switch lockout; basis of design Brady 065392.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    3,
+    3
+   ],
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 4 requires a lockout at each of the three switches it identifies.",
+   "evidence": [
+    {
+     "x": 0.356,
+     "y": 0.561,
+     "what": "West Assembly keynote 4"
+    },
+    {
+     "x": 0.645,
+     "y": 0.535,
+     "what": "East Assembly keynote 4"
+    },
+    {
+     "x": 0.529,
+     "y": 0.686,
+     "what": "South Assembly keynote 4"
+    },
+    {
+     "x": 0.795,
+     "y": 0.215,
+     "what": "Basis-of-design text"
+    }
+   ],
+   "not_counted": "The note text is not an additional unit; keynote 5 does not require a lockout.",
+   "confidence": "high",
+   "notes": "Accessory quantity, not additional switches."
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": null,
+   "description": "Untagged rectangular Assembly luminaires identified by keynote 1 for connection to new switches.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 1 requires circuiting these luminaires to new switches; it does not call for new luminaire supply.",
+   "evidence": [
+    {
+     "x": 0.438,
+     "y": 0.504,
+     "what": "West luminaire directly below keynote 1"
+    },
+    {
+     "x": 0.563,
+     "y": 0.504,
+     "what": "East luminaire directly below keynote 1"
+    }
+   ],
+   "not_counted": "Other Assembly luminaires, the keynote bubbles themselves, and overlapping tile views.",
+   "confidence": "high",
+   "notes": "Price as connections to retained luminaires."
+  },
+  {
+   "item_id": "I15",
+   "label_as_printed": null,
+   "description": "Lighting circuiting from the two keynote 1 luminaires to the new Assembly switches.",
+   "trade": "electrical",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Required by keynotes 1 and 4.",
+   "evidence": [
+    {
+     "x": 0.44,
+     "y": 0.493,
+     "what": "West keynote 1"
+    },
+    {
+     "x": 0.564,
+     "y": 0.493,
+     "what": "East keynote 1"
+    },
+    {
+     "x": 0.774,
+     "y": 0.114,
+     "what": "Circuit luminaires to new switches"
+    }
+   ],
+   "not_counted": "No separate run is drawn; do not count the two fixture connections again if included in this allowance.",
+   "confidence": "high",
+   "notes": "Route and length are not shown."
+  },
+  {
+   "item_id": "I16",
+   "label_as_printed": null,
+   "description": "Lighting circuit extensions and connections to existing circuits, including connections to new controls in keynote 2 areas and to existing controls in the keynote 3 area.",
+   "trade": "electrical",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Keynotes 2 and 3 require the extensions and connections.",
+   "evidence": [
+    {
+     "x": 0.439,
+     "y": 0.257,
+     "what": "Keynote 2 at Offices 1\u20134"
+    },
+    {
+     "x": 0.749,
+     "y": 0.603,
+     "what": "Keynote 2 at Office 5"
+    },
+    {
+     "x": 0.747,
+     "y": 0.483,
+     "what": "Keynote 3 at east-side lighting"
+    }
+   ],
+   "not_counted": "Dashed work-area and daylight-zone boundaries are not wiring routes.",
+   "confidence": "high",
+   "notes": "Three work areas are identified; number of branch circuits and route lengths are not shown."
+  },
+  {
+   "item_id": "I17",
+   "label_as_printed": null,
+   "description": "Extension of existing conduit to the new Storage 113 switch.",
+   "trade": "electrical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Required by keynote 5.",
+   "evidence": [
+    {
+     "x": 0.33,
+     "y": 0.625,
+     "what": "Keynote 5 switch location"
+    },
+    {
+     "x": 0.821,
+     "y": 0.227,
+     "what": "Conduit extension requirement"
+    }
+   ],
+   "not_counted": "No route or endpoint for the existing conduit is drawn.",
+   "confidence": "high",
+   "notes": "E101 is referenced for further information."
+  },
+  {
+   "item_id": "I18",
+   "label_as_printed": null,
+   "description": "Extension of existing conductors to the new Storage 113 switch.",
+   "trade": "electrical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Required by keynote 5.",
+   "evidence": [
+    {
+     "x": 0.33,
+     "y": 0.625,
+     "what": "Keynote 5 switch location"
+    },
+    {
+     "x": 0.792,
+     "y": 0.234,
+     "what": "Conductor extension requirement"
+    }
+   ],
+   "not_counted": "No conductor route or conductor count is drawn.",
+   "confidence": "high",
+   "notes": "E101 is referenced for further information."
+  },
+  {
+   "item_id": "I19",
+   "label_as_printed": "DAYLIGHT ZONE",
+   "description": "Daylight-control area on the window side of the dashed line in Office 5.",
+   "trade": "electrical",
+   "measure": "area",
+   "quantity": 410,
+   "quantity_range": [
+    400,
+    425
+   ],
+   "unit": "SF",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Control zoning reference, not a separately priced surface; devices and associated work are listed separately.",
+   "evidence": [
+    {
+     "x": 0.753,
+     "y": 0.591,
+     "what": "Daylight-zone label and leader"
+    },
+    {
+     "x": 0.699,
+     "y": 0.66,
+     "what": "Interior dashed zone edge"
+    },
+    {
+     "x": 0.735,
+     "y": 0.801,
+     "what": "Southeast work-area corner"
+    }
+   ],
+   "not_counted": "Repeated boundary segments in overlapping tiles and the area west of the daylight boundary.",
+   "confidence": "medium",
+   "notes": "Approximate area scaled using the sheet reference bar and stated plan scale; the east perimeter is taken at the inside window line."
+  },
+  {
+   "item_id": "I20",
+   "label_as_printed": "PANEL A",
+   "description": "Electrical panel identified by a leader in Elect. / Data 114.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Shown for electrical background reference; no panel work is called out on E201.",
+   "evidence": [
+    {
+     "x": 0.353,
+     "y": 0.674,
+     "what": "PANEL A label and leader"
+    }
+   ],
+   "not_counted": "Overlapping tile view and dashed clearance outline.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I21",
+   "label_as_printed": "PANEL B",
+   "description": "Electrical panel identified by a leader in Elect. / Data 114.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Shown for electrical background reference; no panel work is called out on E201.",
+   "evidence": [
+    {
+     "x": 0.353,
+     "y": 0.683,
+     "what": "PANEL B label and leader"
+    }
+   ],
+   "not_counted": "Overlapping tile view and dashed clearance outline.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I22",
+   "label_as_printed": "PANEL C",
+   "description": "Electrical panel identified by a leader at the southeast side of Assembly 112.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Shown for electrical background reference; no panel work is called out on E201.",
+   "evidence": [
+    {
+     "x": 0.634,
+     "y": 0.681,
+     "what": "PANEL C label and leader"
+    }
+   ],
+   "not_counted": "Overlapping tile view and dashed clearance outline.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I23",
+   "label_as_printed": "PANEL D",
+   "description": "Electrical panel identified by a leader in Supply 111.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Shown for electrical background reference; no panel work is called out on E201.",
+   "evidence": [
+    {
+     "x": 0.236,
+     "y": 0.424,
+     "what": "PANEL D label and leader"
+    }
+   ],
+   "not_counted": "Overlapping tile view and dashed clearance outline.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I24",
+   "label_as_printed": "ATS",
+   "description": "Rectangular electrical equipment tagged ATS in Elect. / Data 114.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Shown for electrical background reference; no ATS work is called out on E201.",
+   "evidence": [
+    {
+     "x": 0.275,
+     "y": 0.686,
+     "what": "ATS label and leader"
+    }
+   ],
+   "not_counted": "Overlapping tile views and dashed clearance outline.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I25",
+   "label_as_printed": "GCC",
+   "description": "Rectangular electrical equipment tagged GCC outside the west wall.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Shown for electrical background reference; no GCC work is called out on E201.",
+   "evidence": [
+    {
+     "x": 0.235,
+     "y": 0.732,
+     "what": "GCC label and leader"
+    }
+   ],
+   "not_counted": "Overlapping tile view and dashed clearance outline.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I26",
+   "label_as_printed": null,
+   "description": "Untagged, light-line broad rectangular luminaire symbols in ceiling grids; type name unknown.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 46,
+   "quantity_range": [
+    46,
+    46
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Shown as background lighting without a work keynote.",
+   "evidence": [
+    {
+     "x": 0.286,
+     "y": 0.306,
+     "what": "Supply 110: 8"
+    },
+    {
+     "x": 0.383,
+     "y": 0.441,
+     "what": "Assembly 112: 18 excluding the two keynote 1 luminaires"
+    },
+    {
+     "x": 0.286,
+     "y": 0.72,
+     "what": "Classroom 115: 8"
+    },
+    {
+     "x": 0.386,
+     "y": 0.723,
+     "what": "Office 116: 6"
+    },
+    {
+     "x": 0.452,
+     "y": 0.723,
+     "what": "Office 117: 6"
+    }
+   ],
+   "not_counted": "Two keynote 1 luminaires listed separately and repeat views in the tiles.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I27",
+   "label_as_printed": null,
+   "description": "Untagged, light-line long thin rectangular luminaire symbols; type name unknown.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 30,
+   "quantity_range": [
+    30,
+    30
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Background luminaires; the Storage 113 keynote calls out switch work, not new luminaires.",
+   "evidence": [
+    {
+     "x": 0.096,
+     "y": 0.3,
+     "what": "Supply 111: 8 columns of 3"
+    },
+    {
+     "x": 0.289,
+     "y": 0.578,
+     "what": "Storage 113: 4"
+    },
+    {
+     "x": 0.289,
+     "y": 0.672,
+     "what": "Elect. / Data 114: 2"
+    }
+   ],
+   "not_counted": "Repeat views in the tiles.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I28",
+   "label_as_printed": null,
+   "description": "Untagged, light-line narrow rectangular luminaire symbols; type name unknown.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 22,
+   "quantity_range": [
+    22,
+    22
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Background lighting without a work keynote.",
+   "evidence": [
+    {
+     "x": 0.678,
+     "y": 0.401,
+     "what": "Rooms 102\u2013104: 2 each"
+    },
+    {
+     "x": 0.687,
+     "y": 0.56,
+     "what": "Lobby 101: 1"
+    },
+    {
+     "x": 0.525,
+     "y": 0.721,
+     "what": "Kitchen 118: 3"
+    },
+    {
+     "x": 0.563,
+     "y": 0.721,
+     "what": "Women's Latrine 119: 6"
+    },
+    {
+     "x": 0.64,
+     "y": 0.721,
+     "what": "Men's Latrine 120: 6"
+    }
+   ],
+   "not_counted": "Tagged W2 and W2E luminaires and repeat views in the tiles.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I29",
+   "label_as_printed": "S",
+   "description": "Light-line wall switch symbols marked S without a readable numeral.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 20,
+   "quantity_range": [
+    19,
+    21
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Background switches not indicated for replacement or addition by a work keynote.",
+   "evidence": [
+    {
+     "x": 0.263,
+     "y": 0.404,
+     "what": "Three grouped S marks at Supply 111"
+    },
+    {
+     "x": 0.34,
+     "y": 0.422,
+     "what": "Supply 110 switch"
+    },
+    {
+     "x": 0.346,
+     "y": 0.553,
+     "what": "Light S in west Assembly switch group"
+    },
+    {
+     "x": 0.34,
+     "y": 0.589,
+     "what": "Storage 113 wall switch"
+    },
+    {
+     "x": 0.661,
+     "y": 0.41,
+     "what": "Office 104 switch"
+    },
+    {
+     "x": 0.71,
+     "y": 0.58,
+     "what": "Lobby switch pair"
+    },
+    {
+     "x": 0.346,
+     "y": 0.706,
+     "what": "Classroom switch"
+    },
+    {
+     "x": 0.529,
+     "y": 0.8,
+     "what": "Kitchen south switch pair"
+    },
+    {
+     "x": 0.578,
+     "y": 0.706,
+     "what": "Women's Latrine switch"
+    },
+    {
+     "x": 0.682,
+     "y": 0.781,
+     "what": "Janitor-room switch"
+    }
+   ],
+   "not_counted": "Bold new switches, separate S3 marks, and repeated tile views.",
+   "confidence": "medium",
+   "notes": "Several light-line switches are tightly grouped."
+  },
+  {
+   "item_id": "I30",
+   "label_as_printed": "S3",
+   "description": "Light-line wall switches marked S with a 3.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Background switches distinct from the bold new switches.",
+   "evidence": [
+    {
+     "x": 0.346,
+     "y": 0.555,
+     "what": "West Assembly switch group"
+    },
+    {
+     "x": 0.655,
+     "y": 0.54,
+     "what": "East Assembly switch group"
+    },
+    {
+     "x": 0.37,
+     "y": 0.741,
+     "what": "West side of Office 116"
+    },
+    {
+     "x": 0.432,
+     "y": 0.738,
+     "what": "East side of Office 116"
+    }
+   ],
+   "not_counted": "Three bold new S3 switches and duplicate numeral records.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I31",
+   "label_as_printed": null,
+   "description": "Untagged shaded rectangular wall symbol with a small triangle at each end; name unknown.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 6,
+   "quantity_range": [
+    6,
+    6
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Drawn as background symbols without installation or relocation instructions.",
+   "evidence": [
+    {
+     "x": 0.263,
+     "y": 0.313,
+     "what": "Supply 111 east wall"
+    },
+    {
+     "x": 0.444,
+     "y": 0.374,
+     "what": "Office 4 south wall"
+    },
+    {
+     "x": 0.528,
+     "y": 0.374,
+     "what": "Office 3 south wall"
+    },
+    {
+     "x": 0.612,
+     "y": 0.374,
+     "what": "Office 2 south wall"
+    },
+    {
+     "x": 0.674,
+     "y": 0.374,
+     "what": "Office 1 south wall"
+    },
+    {
+     "x": 0.547,
+     "y": 0.696,
+     "what": "Assembly south wall"
+    }
+   ],
+   "not_counted": "Repeated tile views and the separate round symbol variant.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I32",
+   "label_as_printed": null,
+   "description": "Untagged crossed-circle symbol with a pair of flanking triangles; name unknown.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 5,
+   "quantity_range": [
+    5,
+    5
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Drawn as background symbols without installation or relocation instructions.",
+   "evidence": [
+    {
+     "x": 0.135,
+     "y": 0.426,
+     "what": "Supply 111 south wall"
+    },
+    {
+     "x": 0.339,
+     "y": 0.405,
+     "what": "Supply 110 east wall"
+    },
+    {
+     "x": 0.349,
+     "y": 0.537,
+     "what": "Assembly west entrance"
+    },
+    {
+     "x": 0.652,
+     "y": 0.564,
+     "what": "Assembly east entrance"
+    },
+    {
+     "x": 0.707,
+     "y": 0.555,
+     "what": "Lobby east wall"
+    }
+   ],
+   "not_counted": "Repeated tile views.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I33",
+   "label_as_printed": null,
+   "description": "Untagged small shaded circular symbols near Assembly walls; name unknown.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Background symbols without associated work instructions.",
+   "evidence": [
+    {
+     "x": 0.347,
+     "y": 0.432,
+     "what": "Northwest Assembly"
+    },
+    {
+     "x": 0.655,
+     "y": 0.41,
+     "what": "Northeast Assembly"
+    },
+    {
+     "x": 0.346,
+     "y": 0.696,
+     "what": "Southwest Assembly"
+    },
+    {
+     "x": 0.655,
+     "y": 0.696,
+     "what": "Southeast Assembly"
+    }
+   ],
+   "not_counted": "Repeated tile views and tagged D1/D1E symbols.",
+   "confidence": "medium",
+   "notes": "Trade assignment is provisional because no legend is provided."
+  },
+  {
+   "item_id": "I34",
+   "label_as_printed": null,
+   "description": "Untagged open circle with a short stem at the wall in Mech. 115A; name unknown.",
+   "trade": "electrical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Background symbol with no work instruction.",
+   "evidence": [
+    {
+     "x": 0.282,
+     "y": 0.793,
+     "what": "Open-circle wall symbol in Mech. 115A"
+    }
+   ],
+   "not_counted": "No duplicates counted.",
+   "confidence": "medium",
+   "notes": "Trade assignment is provisional because no legend is provided."
+  },
+  {
+   "item_id": "I35",
+   "label_as_printed": null,
+   "description": "Water closet outlines in the two latrines.",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 10,
+   "quantity_range": [
+    10,
+    10
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Plumbing fixtures shown only in the plan background.",
+   "evidence": [
+    {
+     "x": 0.598,
+     "y": 0.719,
+     "what": "Women's Latrine: 5"
+    },
+    {
+     "x": 0.621,
+     "y": 0.719,
+     "what": "Men's Latrine: 5"
+    }
+   ],
+   "not_counted": "Stall outlines and repeated tile views.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I36",
+   "label_as_printed": null,
+   "description": "Round lavatory outlines in latrine counters.",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Plumbing fixtures shown only in the plan background.",
+   "evidence": [
+    {
+     "x": 0.576,
+     "y": 0.735,
+     "what": "Women's Latrine: 4 basins"
+    },
+    {
+     "x": 0.661,
+     "y": 0.736,
+     "what": "Men's Latrine: 4 basins"
+    }
+   ],
+   "not_counted": "Repeated tile views.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I37",
+   "label_as_printed": null,
+   "description": "Urinal outlines along the screened wall in the Men's Latrine.",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Plumbing fixtures shown only in the plan background.",
+   "evidence": [
+    {
+     "x": 0.652,
+     "y": 0.753,
+     "what": "Four wall fixture outlines opposite the lavatory row"
+    }
+   ],
+   "not_counted": "Divider panels and repeated tile views.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I38",
+   "label_as_printed": null,
+   "description": "Untagged triangular wall marks in the outer latrine compartments; fixture name unknown.",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Latrine background symbols with no work instruction on E201.",
+   "evidence": [
+    {
+     "x": 0.545,
+     "y": 0.757,
+     "what": "Women's Latrine outer compartments: 4 marks"
+    },
+    {
+     "x": 0.689,
+     "y": 0.757,
+     "what": "Men's Latrine outer compartments: 4 marks"
+    }
+   ],
+   "not_counted": "Compartment lines and repeated tile views.",
+   "confidence": "medium",
+   "notes": "Trade assignment is provisional because no legend is provided."
+  }
+ ],
+ "raw": null
+}

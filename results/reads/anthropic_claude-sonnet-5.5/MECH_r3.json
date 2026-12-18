@@ -1,0 +1,416 @@
+{
+ "sheet_id": "MECH",
+ "model": "anthropic/claude-sonnet-5.5",
+ "read": 3,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.13888,
+ "secs": 22.9,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "MZU-1",
+   "description": "New multi-zone air handling unit with 48x48 OA damper and 40x24 RA damper (keynote M01)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "new work per keynote M01",
+   "evidence": [
+    {
+     "x": 0.665,
+     "y": 0.411,
+     "what": "MZU-1 tag on enlarged plan"
+    }
+   ],
+   "not_counted": "small plan 1 copy of mech room",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "CH-1",
+   "description": "New chiller on existing concrete pad (keynote M03)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "keynote M03",
+   "evidence": [
+    {
+     "x": 0.269,
+     "y": 0.223,
+     "what": "CH-1 with M03"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "CWP-1 / CWP-2",
+   "description": "Chilled water pumps (shown side by side, stacked in the field per M12)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "new, keynote M12; not marked (E)",
+   "evidence": [
+    {
+     "x": 0.712,
+     "y": 0.394,
+     "what": "CWP-1"
+    },
+    {
+     "x": 0.711,
+     "y": 0.403,
+     "what": "CWP-2"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "M08",
+   "description": "New zone temperature sensor (thermostat) tied to zones Z1-Z9",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 9,
+   "quantity_range": [
+    9,
+    9
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "keynote M08",
+   "evidence": [
+    {
+     "x": 0.141,
+     "y": 0.697,
+     "what": "Z1"
+    },
+    {
+     "x": 0.177,
+     "y": 0.697,
+     "what": "Z2"
+    },
+    {
+     "x": 0.129,
+     "y": 0.872,
+     "what": "Z3"
+    },
+    {
+     "x": 0.263,
+     "y": 0.78,
+     "what": "Z4"
+    },
+    {
+     "x": 0.291,
+     "y": 0.848,
+     "what": "Z5"
+    },
+    {
+     "x": 0.293,
+     "y": 0.558,
+     "what": "Z6"
+    },
+    {
+     "x": 0.324,
+     "y": 0.488,
+     "what": "Z7"
+    },
+    {
+     "x": 0.429,
+     "y": 0.691,
+     "what": "Z8"
+    },
+    {
+     "x": 0.412,
+     "y": 0.732,
+     "what": "Z9"
+    }
+   ],
+   "not_counted": "1 keynote legend entry",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "M10",
+   "description": "New 14x12 balance dampers in zone supply ducts (base bid)",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "stated in keynote M10 (base bid four)",
+   "evidence": [
+    {
+     "x": 0.727,
+     "y": 0.433,
+     "what": "M10 tag on enlarged plan"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Locations are in the attic and not drawn."
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "M06",
+   "description": "New spiral duct (14 in dia SA, two runs) with wall infill, GYP board and paint",
+   "trade": "mechanical",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "keynote M06",
+   "evidence": [
+    {
+     "x": 0.168,
+     "y": 0.604,
+     "what": "M06 near 14\"\u00d8 SA"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": "Length not stated; about 2 runs, scalable at 1/8\" scale."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "M07",
+   "description": "Salvaged DP sensing plate reinstalled in ceiling, with tubing re-routed",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "keynote M07",
+   "evidence": [
+    {
+     "x": 0.219,
+     "y": 0.832,
+     "what": "S symbol with M07"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "M04",
+   "description": "Enlarge existing outside air opening to 48x48 and seal airtight",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "keynote M04",
+   "evidence": [
+    {
+     "x": 0.533,
+     "y": 0.425,
+     "what": "M04"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "M05",
+   "description": "New transition/mixing box with 12x24 access door",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "keynote M05",
+   "evidence": [
+    {
+     "x": 0.551,
+     "y": 0.449,
+     "what": "M05"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "M09",
+   "description": "Condensate line from MZU-1 to existing floor drain",
+   "trade": "mechanical",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "keynote M09",
+   "evidence": [
+    {
+     "x": 0.642,
+     "y": 0.513,
+     "what": "M09"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "M11",
+   "description": "Patch gypsum ceiling and paint",
+   "trade": "mechanical",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "keynote M11",
+   "evidence": [
+    {
+     "x": 0.259,
+     "y": 0.822,
+     "what": "M11"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": "The patch area is not stated."
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "M13",
+   "description": "Chilled water expansion tank mounted tight to structure above",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "keynote M13",
+   "evidence": [
+    {
+     "x": 0.776,
+     "y": 0.405,
+     "what": "M13 tank"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "2 1/2\" CHS/CHR/HWS/HWR piping",
+   "description": "New hot water and chilled water supply and return piping at MZU-1 and the mechanical room, sizes 2 1/2\", 2\", 1 1/2\", 1 1/4\", 3/4\"",
+   "trade": "mechanical",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "new vs. existing line types not clear",
+   "evidence": [
+    {
+     "x": 0.7,
+     "y": 0.45,
+     "what": "piping on enlarged plan"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": "Scalable at 1/2\"=1'-0\"; not measured."
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "Existing diffusers, ducts and fans (XEF, EF, H-1..3, AC-2, CU, BLR, HWP, WH-1)",
+   "description": "Existing equipment and ductwork shown for reference",
+   "trade": "mechanical",
+   "measure": "count",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "existing to remain",
+   "evidence": [
+    {
+     "x": 0.3,
+     "y": 0.6,
+     "what": "existing ductwork and grilles"
+    }
+   ],
+   "not_counted": "all (E) items",
+   "confidence": "medium",
+   "notes": ""
+  }
+ ],
+ "raw": null
+}

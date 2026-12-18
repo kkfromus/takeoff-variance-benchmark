@@ -1,0 +1,459 @@
+{
+ "sheet_id": "PLUMB",
+ "model": "anthropic/claude-sonnet-5.5",
+ "read": 2,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.131984,
+ "secs": 31.7,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "WCFV",
+   "description": "Water closet flush valve (keynote 3), replacement trim on existing fixtures",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 10,
+   "quantity_range": [
+    10,
+    10
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.438,
+     "y": 0.641,
+     "what": "WCFV tag"
+    },
+    {
+     "x": 0.438,
+     "y": 0.8,
+     "what": "WCFV tag"
+    },
+    {
+     "x": 0.485,
+     "y": 0.738,
+     "what": "WCFV tag"
+    }
+   ],
+   "not_counted": "keynote text",
+   "confidence": "medium",
+   "notes": "5 in the women's room, 5 in the men's room"
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "URFV",
+   "description": "Urinal flush valve (keynote 3)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.53,
+     "y": 0.687,
+     "what": "URFV"
+    },
+    {
+     "x": 0.53,
+     "y": 0.761,
+     "what": "URFV"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "SHV",
+   "description": "Shower head and mixing valve (keynote 4)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.312,
+     "y": 0.635,
+     "what": "SHV"
+    },
+    {
+     "x": 0.642,
+     "y": 0.751,
+     "what": "SHV"
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "4 on the west side, 4 on the east side"
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "TD",
+   "description": "Linear shower trench drain (keynote 2)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.353,
+     "y": 0.644
+    },
+    {
+     "x": 0.6,
+     "y": 0.746
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Length equals the shower stall width, to be scheduled in the PML"
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "FCO",
+   "description": "Floor cleanout (keynote 10)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.362,
+     "y": 0.622
+    },
+    {
+     "x": 0.59,
+     "y": 0.622
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "WH-1",
+   "description": "Gas-fired water heater with neutralization kit and concentric vent (keynote 5)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.35,
+     "y": 0.832
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Keynotes 7 and 8 cover water and gas piping modifications at the heater"
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "YCO-1",
+   "description": "Yard cleanout",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.368,
+     "y": 0.871
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": "Keynote 6: 4in SAN up to the yard cleanout"
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": "1",
+   "description": "2 in drain trap (keynote 1), underfloor plan",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.341,
+     "y": 0.16
+    },
+    {
+     "x": 0.612,
+     "y": 0.274
+    }
+   ],
+   "not_counted": "1 keynote entry; 1 tag at 0.432,0.782 on the Level 01 plan (the 1 1/2in HW label's 1) is a pipe size, not a keynote",
+   "confidence": "medium",
+   "notes": "4 on the west side, 4 on the east side"
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": "WC",
+   "description": "Underfloor sanitary connection at water closet (3in SAN typ. of 10)",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 10,
+   "quantity_range": [
+    10,
+    10
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.45,
+     "y": 0.161
+    },
+    {
+     "x": 0.485,
+     "y": 0.324
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "LT",
+   "description": "Lavatory sanitary connection, underfloor plan",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.386,
+     "y": 0.205
+    },
+    {
+     "x": 0.557,
+     "y": 0.286
+    }
+   ],
+   "not_counted": "8 LT tags on the Level 01 plan, which repeat the same lavatories",
+   "confidence": "medium",
+   "notes": "Level 01 plan shows 8 lavatories"
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "UR",
+   "description": "Urinal sanitary connection, underfloor plan",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.545,
+     "y": 0.199
+    },
+    {
+     "x": 0.545,
+     "y": 0.276
+    }
+   ],
+   "not_counted": "",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "WCO",
+   "description": "Wall cleanout",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    3,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.382,
+     "y": 0.659
+    },
+    {
+     "x": 0.477,
+     "y": 0.623
+    },
+    {
+     "x": 0.56,
+     "y": 0.656
+    }
+   ],
+   "not_counted": "underfloor-plan WCO labels (0.372,0.194; 0.478,0.149; 0.563,0.196)",
+   "confidence": "medium",
+   "notes": "3 on the Level 01 plan; the underfloor plan shows 3 more"
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "FD",
+   "description": "Floor drain, underfloor plan",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.339,
+     "y": 0.297
+    }
+   ],
+   "not_counted": "",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "3\"SAN",
+   "description": "3 in sanitary pipe, underfloor",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.368,
+     "y": 0.185
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": "Length not dimensioned"
+  },
+  {
+   "item_id": "I15",
+   "label_as_printed": "4\"SAN",
+   "description": "4 in sanitary pipe, underfloor",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.413,
+     "y": 0.395
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": "Length not dimensioned"
+  },
+  {
+   "item_id": "I16",
+   "label_as_printed": "CW/HW/V/G pipe",
+   "description": "Cold water, hot water, vent and gas piping on the Level 01 plan, in sizes from 1/2 in to 3 in",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "",
+   "evidence": [
+    {
+     "x": 0.452,
+     "y": 0.775
+    }
+   ],
+   "not_counted": "",
+   "confidence": "low",
+   "notes": "Length not dimensioned"
+  }
+ ],
+ "raw": null
+}

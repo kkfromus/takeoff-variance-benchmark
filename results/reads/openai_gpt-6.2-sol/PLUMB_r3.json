@@ -1,0 +1,1463 @@
+{
+ "sheet_id": "PLUMB",
+ "model": "openai/gpt-6.2-sol",
+ "read": 3,
+ "effort": "medium",
+ "attempts": 1,
+ "usd": 0.213914,
+ "secs": 130.2,
+ "error": null,
+ "items": [
+  {
+   "item_id": "I1",
+   "label_as_printed": "TD",
+   "description": "Linear shower drain, full width of stall, per keynote 2",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 2 directs provision.",
+   "evidence": [
+    {
+     "x": 0.353,
+     "y": 0.644,
+     "what": "TD tag"
+    },
+    {
+     "x": 0.353,
+     "y": 0.663,
+     "what": "TD tag"
+    },
+    {
+     "x": 0.353,
+     "y": 0.697,
+     "what": "TD tag"
+    },
+    {
+     "x": 0.353,
+     "y": 0.73,
+     "what": "TD tag"
+    },
+    {
+     "x": 0.6,
+     "y": 0.645,
+     "what": "TD tag"
+    },
+    {
+     "x": 0.6,
+     "y": 0.679,
+     "what": "TD tag"
+    },
+    {
+     "x": 0.6,
+     "y": 0.699,
+     "what": "TD tag"
+    },
+    {
+     "x": 0.6,
+     "y": 0.746,
+     "what": "TD tag"
+    }
+   ],
+   "not_counted": "Keynote text and underfloor drain connections.",
+   "confidence": "high",
+   "notes": "Four per latrine. Combined drawn length is approximately 28 LF at sheet scale, for sizing only; verify each stall width before ordering."
+  },
+  {
+   "item_id": "I2",
+   "label_as_printed": "1",
+   "description": "2-inch drain trap per keynote 1",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Eight underfloor connections are keyed to provide a trap.",
+   "evidence": [
+    {
+     "x": 0.341,
+     "y": 0.16,
+     "what": "Keyed west trap"
+    },
+    {
+     "x": 0.341,
+     "y": 0.192,
+     "what": "Keyed west trap"
+    },
+    {
+     "x": 0.341,
+     "y": 0.229,
+     "what": "Keyed west trap"
+    },
+    {
+     "x": 0.34,
+     "y": 0.268,
+     "what": "Keyed west trap"
+    },
+    {
+     "x": 0.612,
+     "y": 0.159,
+     "what": "Keyed east trap"
+    },
+    {
+     "x": 0.612,
+     "y": 0.194,
+     "what": "Keyed east trap"
+    },
+    {
+     "x": 0.612,
+     "y": 0.229,
+     "what": "Keyed east trap"
+    },
+    {
+     "x": 0.611,
+     "y": 0.274,
+     "what": "Keyed east trap"
+    }
+   ],
+   "not_counted": "Keynote list entry; the separate 1s in Level 01 mixed-fraction pipe sizes are not keynote bubbles.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I3",
+   "label_as_printed": "SHV",
+   "description": "Shower head and mixing valve set per keynote 4",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "SET",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 4 directs provision of both components at each location.",
+   "evidence": [
+    {
+     "x": 0.312,
+     "y": 0.635,
+     "what": "SHV tag and triangle"
+    },
+    {
+     "x": 0.312,
+     "y": 0.67,
+     "what": "SHV tag and triangle"
+    },
+    {
+     "x": 0.312,
+     "y": 0.706,
+     "what": "SHV tag and partly obscured triangle"
+    },
+    {
+     "x": 0.315,
+     "y": 0.759,
+     "what": "SHV tag and triangle"
+    },
+    {
+     "x": 0.643,
+     "y": 0.635,
+     "what": "SHV tag and triangle"
+    },
+    {
+     "x": 0.643,
+     "y": 0.67,
+     "what": "SHV tag and triangle"
+    },
+    {
+     "x": 0.643,
+     "y": 0.705,
+     "what": "SHV tag and triangle"
+    },
+    {
+     "x": 0.642,
+     "y": 0.751,
+     "what": "SHV tag and triangle"
+    }
+   ],
+   "not_counted": "The keynote list and the number 4 beside each tag are not additional sets.",
+   "confidence": "high",
+   "notes": "Eight shower heads and eight mixing valves."
+  },
+  {
+   "item_id": "I4",
+   "label_as_printed": "WCFV",
+   "description": "Water closet flush valve per keynote 3",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 10,
+   "quantity_range": [
+    10,
+    10
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Replacement flush valves are keyed at existing water closets.",
+   "evidence": [
+    {
+     "x": 0.438,
+     "y": 0.641,
+     "what": "WCFV tag"
+    },
+    {
+     "x": 0.438,
+     "y": 0.677,
+     "what": "WCFV tag"
+    },
+    {
+     "x": 0.438,
+     "y": 0.713,
+     "what": "WCFV tag"
+    },
+    {
+     "x": 0.438,
+     "y": 0.752,
+     "what": "WCFV tag"
+    },
+    {
+     "x": 0.438,
+     "y": 0.8,
+     "what": "WCFV tag"
+    },
+    {
+     "x": 0.488,
+     "y": 0.648,
+     "what": "WCFV tag"
+    },
+    {
+     "x": 0.485,
+     "y": 0.685,
+     "what": "WCFV tag"
+    },
+    {
+     "x": 0.485,
+     "y": 0.701,
+     "what": "WCFV tag"
+    },
+    {
+     "x": 0.485,
+     "y": 0.738,
+     "what": "WCFV tag"
+    },
+    {
+     "x": 0.496,
+     "y": 0.8,
+     "what": "WCFV tag"
+    }
+   ],
+   "not_counted": "Keynote 3 list entry and underfloor WC tags.",
+   "confidence": "high",
+   "notes": "Five per latrine."
+  },
+  {
+   "item_id": "I5",
+   "label_as_printed": "URFV",
+   "description": "Urinal flush valve per keynote 3",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Replacement flush valves are keyed at existing urinals.",
+   "evidence": [
+    {
+     "x": 0.53,
+     "y": 0.687,
+     "what": "URFV tag"
+    },
+    {
+     "x": 0.53,
+     "y": 0.705,
+     "what": "URFV tag"
+    },
+    {
+     "x": 0.53,
+     "y": 0.721,
+     "what": "URFV tag"
+    },
+    {
+     "x": 0.53,
+     "y": 0.761,
+     "what": "URFV tag"
+    }
+   ],
+   "not_counted": "Keynote 3 list entry and underfloor UR tags.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I6",
+   "label_as_printed": "LT",
+   "description": "Lavatory trim at the underlined Level 01 LT tags",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "SET",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Sheet note directs indicated trim replacement; the Level 01 LT tags are underlined, unlike their underfloor counterparts.",
+   "evidence": [
+    {
+     "x": 0.386,
+     "y": 0.681,
+     "what": "Underlined LT"
+    },
+    {
+     "x": 0.386,
+     "y": 0.705,
+     "what": "Underlined LT"
+    },
+    {
+     "x": 0.386,
+     "y": 0.728,
+     "what": "Underlined LT"
+    },
+    {
+     "x": 0.386,
+     "y": 0.752,
+     "what": "Underlined LT"
+    },
+    {
+     "x": 0.557,
+     "y": 0.682,
+     "what": "Underlined LT"
+    },
+    {
+     "x": 0.557,
+     "y": 0.707,
+     "what": "Underlined LT"
+    },
+    {
+     "x": 0.557,
+     "y": 0.735,
+     "what": "Underlined LT"
+    },
+    {
+     "x": 0.557,
+     "y": 0.762,
+     "what": "Underlined LT"
+    }
+   ],
+   "not_counted": "Underfloor LT fixture references and the existing bowls are not additional trim sets.",
+   "confidence": "medium",
+   "notes": "Confirm the trim components and the interpretation of LT against the PML."
+  },
+  {
+   "item_id": "I7",
+   "label_as_printed": "WH-1",
+   "description": "Gas-fired water heater per keynote 5",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 5 directs provision of the heater and required accessories.",
+   "evidence": [
+    {
+     "x": 0.35,
+     "y": 0.832,
+     "what": "WH-1 tag and equipment symbol in Mech. 119A"
+    }
+   ],
+   "not_counted": "Keynote 5 list entry and adjacent water and gas modification callouts.",
+   "confidence": "high",
+   "notes": "Carry the kit, vent and connection work in the following rows or in the heater package, not both."
+  },
+  {
+   "item_id": "I8",
+   "label_as_printed": null,
+   "description": "Neutralization kit for WH-1",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Required by keynote 5 for the one placed heater; not separately drawn.",
+   "evidence": [
+    {
+     "x": 0.804,
+     "y": 0.19,
+     "what": "Neutralization kit requirement in keynote 5"
+    },
+    {
+     "x": 0.35,
+     "y": 0.832,
+     "what": "Associated heater"
+    }
+   ],
+   "not_counted": "No separate kit symbol assumed.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I9",
+   "label_as_printed": null,
+   "description": "Concentric vent assembly for WH-1",
+   "trade": "plumbing",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Required by keynote 5; route and developed length are not shown.",
+   "evidence": [
+    {
+     "x": 0.848,
+     "y": 0.19,
+     "what": "Concentric vent requirement in keynote 5"
+    }
+   ],
+   "not_counted": "Sanitary vent piping is a separate system.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I10",
+   "label_as_printed": "7",
+   "description": "Water pipe and fittings to modify routing for WH-1",
+   "trade": "plumbing",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 7 requires modifications as needed for heater installation.",
+   "evidence": [
+    {
+     "x": 0.315,
+     "y": 0.786,
+     "what": "Keynote 7 at heater connections"
+    }
+   ],
+   "not_counted": "The two leaders at the heater are one modification allowance; adjacent pipe routes do not establish the new-work limits.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I11",
+   "label_as_printed": "8",
+   "description": "Natural gas pipe and fittings to modify routing for WH-1",
+   "trade": "plumbing",
+   "measure": "lump",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "LS",
+   "basis": "inferred",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 8 requires modifications as needed; flexible gas pipe is prohibited.",
+   "evidence": [
+    {
+     "x": 0.315,
+     "y": 0.801,
+     "what": "Keynote 8 at heater gas connection"
+    }
+   ],
+   "not_counted": "The full drawn building gas mains are not assumed to be part of this modification.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I12",
+   "label_as_printed": "FCO",
+   "description": "Floor cleanout with flush cover plate per keynote 10",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Keynote 10 directs provision at both Level 01 locations.",
+   "evidence": [
+    {
+     "x": 0.362,
+     "y": 0.622,
+     "what": "West FCO symbol and tag"
+    },
+    {
+     "x": 0.59,
+     "y": 0.622,
+     "what": "East FCO symbol and tag"
+    }
+   ],
+   "not_counted": "The two underfloor keynote 9 connections serve these same cleanouts.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I13",
+   "label_as_printed": "YCO-1",
+   "description": "Yard cleanout at the keynote 6 sanitary connection",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "in_scope",
+   "scope_reason": "Underlined Level 01 tag and corresponding keyed underfloor connection indicate work at this location.",
+   "evidence": [
+    {
+     "x": 0.368,
+     "y": 0.871,
+     "what": "YCO-1 tag and open-circle symbol"
+    },
+    {
+     "x": 0.345,
+     "y": 0.395,
+     "what": "Corresponding underfloor keynote 6"
+    }
+   ],
+   "not_counted": "Underfloor connection is not a second yard cleanout.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I14",
+   "label_as_printed": "WCO",
+   "description": "Wall cleanout",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 3,
+   "quantity_range": [
+    3,
+    3
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Shown as unkeyed reference cleanouts; no replacement is called out.",
+   "evidence": [
+    {
+     "x": 0.382,
+     "y": 0.659,
+     "what": "West lavatory bank WCO"
+    },
+    {
+     "x": 0.477,
+     "y": 0.623,
+     "what": "Central wall WCO"
+    },
+    {
+     "x": 0.56,
+     "y": 0.656,
+     "what": "East lavatory bank WCO"
+    }
+   ],
+   "not_counted": "Three underfloor WCO tags repeat these locations.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I15",
+   "label_as_printed": "WC",
+   "description": "Existing water closet bodies",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 10,
+   "quantity_range": [
+    10,
+    10
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing fixtures remain per sheet note 1; flush valves are priced separately.",
+   "evidence": [
+    {
+     "x": 0.45,
+     "y": 0.161,
+     "what": "WC tag"
+    },
+    {
+     "x": 0.45,
+     "y": 0.198,
+     "what": "WC tag"
+    },
+    {
+     "x": 0.45,
+     "y": 0.235,
+     "what": "WC tag"
+    },
+    {
+     "x": 0.45,
+     "y": 0.272,
+     "what": "WC tag"
+    },
+    {
+     "x": 0.45,
+     "y": 0.324,
+     "what": "WC tag"
+    },
+    {
+     "x": 0.485,
+     "y": 0.161,
+     "what": "WC tag"
+    },
+    {
+     "x": 0.485,
+     "y": 0.198,
+     "what": "WC tag"
+    },
+    {
+     "x": 0.485,
+     "y": 0.235,
+     "what": "WC tag"
+    },
+    {
+     "x": 0.485,
+     "y": 0.272,
+     "what": "WC tag"
+    },
+    {
+     "x": 0.485,
+     "y": 0.324,
+     "what": "WC tag"
+    }
+   ],
+   "not_counted": "Level 01 outlines repeat the same ten fixtures; the 3-inch SAN typical-of-ten note refers to branches.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I16",
+   "label_as_printed": "UR",
+   "description": "Existing urinal bodies",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 4,
+   "quantity_range": [
+    4,
+    4
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing fixtures remain; flush valves are priced separately.",
+   "evidence": [
+    {
+     "x": 0.545,
+     "y": 0.199,
+     "what": "UR tag"
+    },
+    {
+     "x": 0.545,
+     "y": 0.225,
+     "what": "UR tag"
+    },
+    {
+     "x": 0.545,
+     "y": 0.251,
+     "what": "UR tag"
+    },
+    {
+     "x": 0.545,
+     "y": 0.276,
+     "what": "UR tag"
+    }
+   ],
+   "not_counted": "Four corresponding Level 01 fixture outlines.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I17",
+   "label_as_printed": "LT",
+   "description": "Existing lavatory bowls at the two four-bowl banks",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 8,
+   "quantity_range": [
+    8,
+    8
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing fixture bodies remain per sheet note 1.",
+   "evidence": [
+    {
+     "x": 0.386,
+     "y": 0.205,
+     "what": "West LT"
+    },
+    {
+     "x": 0.386,
+     "y": 0.229,
+     "what": "West LT"
+    },
+    {
+     "x": 0.386,
+     "y": 0.252,
+     "what": "West LT"
+    },
+    {
+     "x": 0.386,
+     "y": 0.276,
+     "what": "West LT"
+    },
+    {
+     "x": 0.557,
+     "y": 0.205,
+     "what": "East LT"
+    },
+    {
+     "x": 0.557,
+     "y": 0.232,
+     "what": "East LT"
+    },
+    {
+     "x": 0.557,
+     "y": 0.259,
+     "what": "East LT"
+    },
+    {
+     "x": 0.557,
+     "y": 0.286,
+     "what": "East LT"
+    }
+   ],
+   "not_counted": "Eight Level 01 bowl outlines repeat the underfloor fixtures.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I18",
+   "label_as_printed": "DF",
+   "description": "Existing drinking fountain installation; paired fixture outlines at one tagged waste connection",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing fixtures remain; no replacement trim is called out here.",
+   "evidence": [
+    {
+     "x": 0.479,
+     "y": 0.137,
+     "what": "One DF tag and waste connection"
+    },
+    {
+     "x": 0.467,
+     "y": 0.6,
+     "what": "Two adjacent fountain outlines on Level 01"
+    }
+   ],
+   "not_counted": "Level 01 depiction is not an additional installation.",
+   "confidence": "medium",
+   "notes": "One tagged installation; the sheet does not establish whether the two outlets are separate units."
+  },
+  {
+   "item_id": "I19",
+   "label_as_printed": "MB",
+   "description": "Existing janitor-room mop basin connection",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "Existing fixture remains; no keyed fixture or trim replacement.",
+   "evidence": [
+    {
+     "x": 0.613,
+     "y": 0.332,
+     "what": "Underfloor MB waste connection"
+    },
+    {
+     "x": 0.619,
+     "y": 0.802,
+     "what": "Corresponding Level 01 MB tag"
+    }
+   ],
+   "not_counted": "One of the two views is a repeat of the same fixture.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I20",
+   "label_as_printed": "FD",
+   "description": "Existing tagged floor drain near the west mechanical room",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "out_of_scope",
+   "scope_reason": "No replacement called out; distinct from the new keyed linear shower drains.",
+   "evidence": [
+    {
+     "x": 0.339,
+     "y": 0.297,
+     "what": "FD tag at a sanitary branch endpoint"
+    }
+   ],
+   "not_counted": "Unlabeled symbols elsewhere are not assumed to be FD.",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "item_id": "I21",
+   "label_as_printed": null,
+   "description": "Paired small striped squares near the back-to-back toilet banks; name unknown",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "They align with open-circle sanitary endpoints underfloor, but there is no tag or keynote identifying the squares or directing work.",
+   "evidence": [
+    {
+     "x": 0.442,
+     "y": 0.768,
+     "what": "West striped square"
+    },
+    {
+     "x": 0.487,
+     "y": 0.768,
+     "what": "East striped square"
+    },
+    {
+     "x": 0.442,
+     "y": 0.291,
+     "what": "Aligned west 4-inch SAN branch endpoint"
+    },
+    {
+     "x": 0.492,
+     "y": 0.291,
+     "what": "Aligned east 4-inch SAN branch endpoint"
+    }
+   ],
+   "not_counted": "Underfloor endpoints are not separate devices in this row.",
+   "confidence": "low",
+   "notes": ""
+  },
+  {
+   "item_id": "I22",
+   "label_as_printed": null,
+   "description": "Small concentric-circle symbol at the north entry to Men's Latrine; name unknown",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 1,
+   "quantity_range": [
+    1,
+    1
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Untagged background symbol with no identified connection or work instruction; trade is unconfirmed.",
+   "evidence": [
+    {
+     "x": 0.554,
+     "y": 0.599,
+     "what": "Concentric-circle symbol on Level 01"
+    },
+    {
+     "x": 0.554,
+     "y": 0.123,
+     "what": "Same background symbol underfloor"
+    }
+   ],
+   "not_counted": "Repeated underfloor depiction.",
+   "confidence": "low",
+   "notes": ""
+  },
+  {
+   "item_id": "I23",
+   "label_as_printed": null,
+   "description": "Two opposed-triangle inline symbols on water linework beside Jan. 120A; exact name unknown",
+   "trade": "plumbing",
+   "measure": "count",
+   "quantity": 2,
+   "quantity_range": [
+    2,
+    2
+   ],
+   "unit": "EA",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "No valve type, legend entry or new-work keynote identifies these symbols.",
+   "evidence": [
+    {
+     "x": 0.636,
+     "y": 0.759,
+     "what": "Vertical inline bow-tie symbol"
+    },
+    {
+     "x": 0.632,
+     "y": 0.775,
+     "what": "Horizontal inline bow-tie symbol"
+    }
+   ],
+   "not_counted": "SHV triangles and pipe ends are not included.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I24",
+   "label_as_printed": "3\"SAN",
+   "description": "3-inch underfloor sanitary piping, including the ten typical WC branches",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": 110,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "The routes are drawn, but the sheet does not identify the full measured network as new; the floor-cleanout rises are keyed.",
+   "evidence": [
+    {
+     "x": 0.356,
+     "y": 0.251,
+     "what": "West shower collector"
+    },
+    {
+     "x": 0.369,
+     "y": 0.21,
+     "what": "West lavatory collector"
+    },
+    {
+     "x": 0.484,
+     "y": 0.262,
+     "what": "Typical WC branches, ten places"
+    },
+    {
+     "x": 0.565,
+     "y": 0.216,
+     "what": "East fixture collector"
+    },
+    {
+     "x": 0.584,
+     "y": 0.292,
+     "what": "East shower collector"
+    },
+    {
+     "x": 0.568,
+     "y": 0.314,
+     "what": "East lower run"
+    },
+    {
+     "x": 0.371,
+     "y": 0.158,
+     "what": "West cleanout rise, keynote 9"
+    },
+    {
+     "x": 0.582,
+     "y": 0.154,
+     "what": "East cleanout rise, keynote 9"
+    }
+   ],
+   "not_counted": "Repeated size labels, vertical rises and extensions beyond breaks.",
+   "confidence": "low",
+   "notes": "Approximate horizontal plan takeoff using the printed reference bar and view scale; not a new-work footage total."
+  },
+  {
+   "item_id": "I25",
+   "label_as_printed": "4\"SAN",
+   "description": "4-inch underfloor sanitary mains and branches",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": 108,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "The yard-cleanout rise is keyed, but the full measured network is not identified as new.",
+   "evidence": [
+    {
+     "x": 0.291,
+     "y": 0.322,
+     "what": "West main"
+    },
+    {
+     "x": 0.48,
+     "y": 0.221,
+     "what": "Central collector"
+    },
+    {
+     "x": 0.452,
+     "y": 0.286,
+     "what": "West short branch"
+    },
+    {
+     "x": 0.483,
+     "y": 0.286,
+     "what": "East short branch"
+    },
+    {
+     "x": 0.497,
+     "y": 0.314,
+     "what": "East cross-run"
+    },
+    {
+     "x": 0.356,
+     "y": 0.37,
+     "what": "West exterior leg"
+    },
+    {
+     "x": 0.413,
+     "y": 0.395,
+     "what": "Exterior cross-run"
+    },
+    {
+     "x": 0.468,
+     "y": 0.379,
+     "what": "Central exterior leg"
+    }
+   ],
+   "not_counted": "Vertical rise at YCO-1 and piping beyond continuation breaks.",
+   "confidence": "medium",
+   "notes": "Approximate horizontal plan takeoff using the printed reference bar and view scale."
+  },
+  {
+   "item_id": "I26",
+   "label_as_printed": "2\"V",
+   "description": "2-inch sanitary vent branches and rises; underfloor rise tags also read 2\"V UP",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "No clear new-work limits or developed lengths for the branches and rises.",
+   "evidence": [
+    {
+     "x": 0.482,
+     "y": 0.175,
+     "what": "Central north vent rise"
+    },
+    {
+     "x": 0.448,
+     "y": 0.31,
+     "what": "Central south vent rise"
+    },
+    {
+     "x": 0.639,
+     "y": 0.175,
+     "what": "East vent rise"
+    },
+    {
+     "x": 0.367,
+     "y": 0.675,
+     "what": "West Level 01 branch"
+    },
+    {
+     "x": 0.383,
+     "y": 0.77,
+     "what": "West lower branch"
+    },
+    {
+     "x": 0.478,
+     "y": 0.652,
+     "what": "Central Level 01 branch"
+    },
+    {
+     "x": 0.485,
+     "y": 0.787,
+     "what": "Central lower branch"
+    },
+    {
+     "x": 0.546,
+     "y": 0.674,
+     "what": "East fixture bank branch"
+    }
+   ],
+   "not_counted": "Underfloor rise markers are not added as separate Level 01 lengths.",
+   "confidence": "medium",
+   "notes": "Short branches share wall linework and several lengths are vertical; no reliable total by size from this sheet."
+  },
+  {
+   "item_id": "I27",
+   "label_as_printed": "3\"V",
+   "description": "3-inch sanitary vent runs across the latrines",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": 37,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "No clear new-work designation.",
+   "evidence": [
+    {
+     "x": 0.526,
+     "y": 0.66,
+     "what": "East cross-run tag"
+    },
+    {
+     "x": 0.414,
+     "y": 0.738,
+     "what": "West cross-run tag"
+    },
+    {
+     "x": 0.485,
+     "y": 0.724,
+     "what": "Central connection callout"
+    }
+   ],
+   "not_counted": "Unresolved connecting rises and offsets.",
+   "confidence": "medium",
+   "notes": "Approximate combined length of the two visible horizontal cross-runs only."
+  },
+  {
+   "item_id": "I28",
+   "label_as_printed": "2\"CW",
+   "description": "2-inch cold-water mains and header",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": 136,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Building routes are shown, but keynote 7 only directs modifications as required for WH-1.",
+   "evidence": [
+    {
+     "x": 0.654,
+     "y": 0.802,
+     "what": "2-inch CW continuation at east edge of plan"
+    },
+    {
+     "x": 0.452,
+     "y": 0.775,
+     "what": "2-inch CW header label"
+    }
+   ],
+   "not_counted": "Vertical and off-plan extensions; heater field modifications are carried separately.",
+   "confidence": "low",
+   "notes": "Approximate visible plan length, tracing the mains from the printed size labels; verify routing and size transitions."
+  },
+  {
+   "item_id": "I29",
+   "label_as_printed": "1 1/2\"CW",
+   "description": "1\u00bd-inch cold-water branches",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Extent of new piping and size transitions are not defined.",
+   "evidence": [
+    {
+     "x": 0.386,
+     "y": 0.799,
+     "what": "West branch at heater piping"
+    },
+    {
+     "x": 0.527,
+     "y": 0.73,
+     "what": "East fixture-bank branch"
+    }
+   ],
+   "not_counted": "Mixed-fraction numerator is not a keynote 1 callout.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I30",
+   "label_as_printed": "1\"CW",
+   "description": "1-inch cold-water branches",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Branch size is tagged, but complete endpoints and new-work limits are not explicit.",
+   "evidence": [
+    {
+     "x": 0.361,
+     "y": 0.692,
+     "what": "West CW branch label"
+    },
+    {
+     "x": 0.591,
+     "y": 0.734,
+     "what": "East CW branch label"
+    }
+   ],
+   "not_counted": "Untagged fixture drops are not assigned this size.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I31",
+   "label_as_printed": "3/4\"CW",
+   "description": "\u00be-inch cold-water branch near the north end of the central wall",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Full run, vertical extent and installation status are not indicated.",
+   "evidence": [
+    {
+     "x": 0.448,
+     "y": 0.627,
+     "what": "\u00be-inch CW tag"
+    }
+   ],
+   "not_counted": "Nearby \u00bd-inch CW lead is a separate size.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I32",
+   "label_as_printed": "1/2\"CW",
+   "description": "\u00bd-inch cold-water fixture branches",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "The leaders identify size, but the complete routes and vertical drops cannot be traced by size.",
+   "evidence": [
+    {
+     "x": 0.443,
+     "y": 0.605,
+     "what": "North fixture connection"
+    },
+    {
+     "x": 0.598,
+     "y": 0.785,
+     "what": "East shower-bank connection"
+    },
+    {
+     "x": 0.646,
+     "y": 0.796,
+     "what": "Janitor-room connection"
+    }
+   ],
+   "not_counted": "Mixed-fraction 1\u00bd-inch labels are excluded.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I33",
+   "label_as_printed": "1 1/2\"HW",
+   "description": "1\u00bd-inch hot-water piping at WH-1 and along the lower header",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Complete route and size transitions are not clear; keynote 7 defines heater modifications as required.",
+   "evidence": [
+    {
+     "x": 0.339,
+     "y": 0.773,
+     "what": "Hot-water connection near WH-1"
+    },
+    {
+     "x": 0.44,
+     "y": 0.782,
+     "what": "Hot-water header tag"
+    }
+   ],
+   "not_counted": "Mixed-fraction numerators are not keynote bubbles; heater modification allowance is separate.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I34",
+   "label_as_printed": "1\"HW",
+   "description": "1-inch hot-water branches",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Complete route by size and new-work limits are not explicit.",
+   "evidence": [
+    {
+     "x": 0.361,
+     "y": 0.698,
+     "what": "West HW branch label"
+    },
+    {
+     "x": 0.529,
+     "y": 0.741,
+     "what": "East fixture-bank HW branch label"
+    },
+    {
+     "x": 0.594,
+     "y": 0.728,
+     "what": "East shower-bank HW branch label"
+    }
+   ],
+   "not_counted": "Unlabeled drops are not assumed to be 1-inch.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I35",
+   "label_as_printed": "1/2\"HW",
+   "description": "\u00bd-inch hot-water fixture branches",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": null,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Full branch lengths and vertical drops are not shown by size.",
+   "evidence": [
+    {
+     "x": 0.603,
+     "y": 0.792,
+     "what": "East shower-bank connection"
+    },
+    {
+     "x": 0.646,
+     "y": 0.788,
+     "what": "Janitor-room connection"
+    }
+   ],
+   "not_counted": "Mixed-fraction 1\u00bd-inch labels are excluded.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "item_id": "I36",
+   "label_as_printed": "2\"G",
+   "description": "2-inch natural gas run on Level 01",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": 42,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "The main is drawn, but keynote 8 directs only the modifications necessary for the heater.",
+   "evidence": [
+    {
+     "x": 0.565,
+     "y": 0.575,
+     "what": "North 2-inch gas label"
+    },
+    {
+     "x": 0.579,
+     "y": 0.697,
+     "what": "2-inch gas label on east latrine leg"
+    },
+    {
+     "x": 0.653,
+     "y": 0.811,
+     "what": "East continuation label"
+    }
+   ],
+   "not_counted": "Repeated labels on the same route, off-plan extensions and heater tie-in allowance.",
+   "confidence": "medium",
+   "notes": "Approximate horizontal plan length between drawn breaks."
+  },
+  {
+   "item_id": "I37",
+   "label_as_printed": "4\"G",
+   "description": "4-inch natural gas main on Level 01",
+   "trade": "plumbing",
+   "measure": "length",
+   "quantity": 75,
+   "quantity_range": null,
+   "unit": "LF",
+   "basis": "explicit",
+   "scope": "unclear",
+   "scope_reason": "Through route shown; no instruction to replace the full main.",
+   "evidence": [
+    {
+     "x": 0.665,
+     "y": 0.807,
+     "what": "4-inch gas label at east continuation"
+    },
+    {
+     "x": 0.148,
+     "y": 0.806,
+     "what": "West continuation of lower through run"
+    }
+   ],
+   "not_counted": "Piping beyond plan breaks and WH-1 gas modification carried separately.",
+   "confidence": "medium",
+   "notes": "Approximate horizontal plan length of the visible through run."
+  }
+ ],
+ "raw": null
+}
